@@ -1,0 +1,517 @@
+{
+  "demo": true,
+  "title": "FISHER / LOST FUTURES — A Musical Archive",
+  "description": "Δοκιμαστική έκδοση εμφάνισης και λειτουργιών. Οι 9 καλλιτέχνες, οι 9 δίσκοι, τα 16 κομμάτια και οι συνδέσεις με τα κείμενα είναι φανταστικά. Τέσσερα πρωτότυπα instrumental δείγματα επαναχρησιμοποιούνται στις εγγραφές. Οι τίτλοι των 22 κειμένων λειτουργούν ως δομή πλοήγησης.",
+  "essays": [
+    {
+      "essay": "Η αργή ακύρωση του μέλλοντος",
+      "english_title": "The Slow Cancellation of the Future",
+      "source": "",
+      "section": "Εισαγωγή",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": [
+        {
+          "artist": "Morrow Circuit",
+          "genre": "Post-punk",
+          "themes": [
+            "Popular modernism",
+            "Class"
+          ],
+          "note": "Φανταστική εγγραφή · Σκληρές γωνίες, νυχτερινές βάρδιες, ένας παλμός πίσω από τον τοίχο.",
+          "album": {
+            "title": "Concrete Hours",
+            "year": 1978,
+            "image": "atlas:0",
+            "genre": "Post-punk",
+            "themes": [
+              "Popular modernism",
+              "Class"
+            ],
+            "note": "Φανταστική εγγραφή · Σκληρές γωνίες, νυχτερινές βάρδιες, ένας παλμός πίσω από τον τοίχο."
+          },
+          "songs": [
+            {
+              "title": "Floor Minus One",
+              "link": "assets/demo-2.wav",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 02/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            },
+            {
+              "title": "A Stairwell Broadcast",
+              "link": "assets/demo-2.wav",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 02/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            }
+          ]
+        },
+        {
+          "artist": "An Ocean Department",
+          "genre": "Ambient",
+          "themes": [
+            "Time",
+            "Hauntology"
+          ],
+          "note": "Φανταστική εγγραφή · Η μαγνητοταινία κρατά τον ήχο της θάλασσας και κάτι από τη σιωπή της.",
+          "album": {
+            "title": "Low Tide Archive",
+            "year": 1993,
+            "image": "atlas:8",
+            "genre": "Ambient",
+            "themes": [
+              "Time",
+              "Hauntology"
+            ],
+            "note": "Φανταστική εγγραφή · Η μαγνητοταινία κρατά τον ήχο της θάλασσας και κάτι από τη σιωπή της."
+          },
+          "songs": [
+            {
+              "title": "Water Beneath the Tape",
+              "link": "assets/demo-1.wav",
+              "year": 1993,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 01/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            },
+            {
+              "title": "The Far Shore",
+              "link": "assets/demo-1.wav",
+              "year": 1993,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 01/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "essay": "Η ιδιωτικοποίηση του άγχους",
+      "english_title": "The Privatisation of Stress",
+      "source": "",
+      "section": "Δυσφορία",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Κυριολεκτικά άχρηστος",
+      "english_title": "Good for Nothing",
+      "source": "",
+      "section": "Δυσφορία",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Κανείς δεν βαριέται, απλώς όλα είναι βαρετά",
+      "english_title": "No One Is Bored, Everything Is Boring",
+      "source": "",
+      "section": "Δυσφορία",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Αντι-ψυχοθεραπεία",
+      "english_title": "Anti-Therapy",
+      "source": "",
+      "section": "Δυσφορία",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Υποφέροντας με χαμόγελο",
+      "english_title": "Suffering With a Smile",
+      "source": "",
+      "section": "Δυσφορία",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Αισθητική φτώχεια",
+      "english_title": "Aesthetic Poverty",
+      "source": "",
+      "section": "Δυσφορία",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Φόβος και δυστυχία στη νεοφιλελεύθερη Βρετανία",
+      "english_title": "Fear and Misery in Neoliberal Britain",
+      "source": "",
+      "section": "Δυσφορία",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Πραγματικές αφαιρέσεις: Η εφαρμογή της θεωρίας στον σύγχρονο κόσμο",
+      "english_title": "Real Abstractions: The Application of Theory to the Modern World",
+      "source": "",
+      "section": "Κουλτούρα",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": [
+        {
+          "artist": "Cinder Correspondence",
+          "genre": "Ambient",
+          "themes": [
+            "Hauntology",
+            "Time"
+          ],
+          "note": "Φανταστική εγγραφή · Ένα φύλλο στο φωτοτυπικό, η ανάμνηση μιας εποχής που δεν ζήσαμε.",
+          "album": {
+            "title": "Botanical Static",
+            "year": 1981,
+            "image": "atlas:1",
+            "genre": "Ambient",
+            "themes": [
+              "Hauntology",
+              "Time"
+            ],
+            "note": "Φανταστική εγγραφή · Ένα φύλλο στο φωτοτυπικό, η ανάμνηση μιας εποχής που δεν ζήσαμε."
+          },
+          "songs": [
+            {
+              "title": "Field Recording for Nobody",
+              "link": "assets/demo-1.wav",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 01/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            },
+            {
+              "title": "Paper Skeleton",
+              "link": "assets/demo-1.wav",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 01/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "essay": "Με άδειο ντεπόζιτο",
+      "english_title": "Running on Empty",
+      "source": "",
+      "section": "Κουλτούρα",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": [
+        {
+          "artist": "Channel Isotope",
+          "genre": "Electronic",
+          "themes": [
+            "Lost futures",
+            "Popular modernism"
+          ],
+          "note": "Φανταστική εγγραφή · Μπλε φως πάνω στις πολυκατοικίες. Εκπομπή από έναν άλλο όροφο.",
+          "album": {
+            "title": "Estates in Blue",
+            "year": 1986,
+            "image": "atlas:2",
+            "genre": "Electronic",
+            "themes": [
+              "Lost futures",
+              "Popular modernism"
+            ],
+            "note": "Φανταστική εγγραφή · Μπλε φως πάνω στις πολυκατοικίες. Εκπομπή από έναν άλλο όροφο."
+          },
+          "songs": [
+            {
+              "title": "Signals from the Eighth Floor",
+              "link": "assets/demo-4.wav",
+              "year": 1986,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 04/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            },
+            {
+              "title": "No Future Tense",
+              "link": "assets/demo-4.wav",
+              "year": 1986,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 04/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "essay": "Άλλος ένας γκρίζος κόσμος: Η στοιχειοντολογία των πάρτι",
+      "english_title": "Another Grey World: Darkstar, James Blake, Kanye West, Drake and ‘Party Hauntology’",
+      "source": "",
+      "section": "Κουλτούρα",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": [
+        {
+          "artist": "Peripheral Weather",
+          "genre": "Electronic",
+          "themes": [
+            "Hauntology",
+            "Lost futures"
+          ],
+          "note": "Φανταστική εγγραφή · Βροχή στο τζάμι του τελευταίου λεωφορείου. Η πόλη συνεχίζει χωρίς εμάς.",
+          "album": {
+            "title": "Night Service",
+            "year": 2010,
+            "image": "atlas:6",
+            "genre": "Electronic",
+            "themes": [
+              "Hauntology",
+              "Lost futures"
+            ],
+            "note": "Φανταστική εγγραφή · Βροχή στο τζάμι του τελευταίου λεωφορείου. Η πόλη συνεχίζει χωρίς εμάς."
+          },
+          "songs": [
+            {
+              "title": "Rain on Channel Four",
+              "link": "assets/demo-4.wav",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 04/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            },
+            {
+              "title": "Last Bus, First Light",
+              "link": "assets/demo-4.wav",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 04/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "essay": "Η φτώχεια σκοτώνει τον έρωτα",
+      "english_title": "No Romance Without Finance",
+      "source": "",
+      "section": "Κουλτούρα",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": [
+        {
+          "artist": "The Unoccupied Rooms",
+          "genre": "Ambient",
+          "themes": [
+            "Class",
+            "Lost futures"
+          ],
+          "note": "Φανταστική εγγραφή · Άδειο δωμάτιο μετά τη δουλειά. Το φως μένει για λίγο ακόμη.",
+          "album": {
+            "title": "A Room After Work",
+            "year": 2006,
+            "image": "atlas:4",
+            "genre": "Ambient",
+            "themes": [
+              "Class",
+              "Lost futures"
+            ],
+            "note": "Φανταστική εγγραφή · Άδειο δωμάτιο μετά τη δουλειά. Το φως μένει για λίγο ακόμη."
+          },
+          "songs": [
+            {
+              "title": "Doorway at 18:07",
+              "link": "assets/demo-1.wav",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 01/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "essay": "Είναι η ποπ νεκροζώντανη;",
+      "english_title": "Is Pop Undead?",
+      "source": "",
+      "section": "Κουλτούρα",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": [
+        {
+          "artist": "Civic Interference",
+          "genre": "Dub",
+          "themes": [
+            "Hauntology",
+            "Time"
+          ],
+          "note": "Φανταστική εγγραφή · Η ηχώ επιστρέφει με καθυστέρηση, λίγο πιο φθαρμένη κάθε φορά.",
+          "album": {
+            "title": "Permanent Delay",
+            "year": 1995,
+            "image": "atlas:3",
+            "genre": "Dub",
+            "themes": [
+              "Hauntology",
+              "Time"
+            ],
+            "note": "Φανταστική εγγραφή · Η ηχώ επιστρέφει με καθυστέρηση, λίγο πιο φθαρμένη κάθε φορά."
+          },
+          "songs": [
+            {
+              "title": "Station Interval",
+              "link": "assets/demo-3.wav",
+              "year": 1995,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 03/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            },
+            {
+              "title": "Repeater Room",
+              "link": "assets/demo-3.wav",
+              "year": 1995,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 03/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "essay": "Βγαίνοντας στην επιφάνεια: Μεταξύ λαϊκισμού και λαϊκού μοντερνισμού",
+      "english_title": "Going Overground: The Jam between Populism and Popular Modernism",
+      "source": "",
+      "section": "Κουλτούρα",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": [
+        {
+          "artist": "Vellum Receiver",
+          "genre": "Post-punk",
+          "themes": [
+            "Popular modernism",
+            "Collective desire"
+          ],
+          "note": "Φανταστική εγγραφή · Κομμένα χαρτιά, ξεθωριασμένα σχήματα και μια ανοιχτή συλλογική υπόθεση.",
+          "album": {
+            "title": "Methods of Disappearance",
+            "year": 1982,
+            "image": "atlas:5",
+            "genre": "Post-punk",
+            "themes": [
+              "Popular modernism",
+              "Collective desire"
+            ],
+            "note": "Φανταστική εγγραφή · Κομμένα χαρτιά, ξεθωριασμένα σχήματα και μια ανοιχτή συλλογική υπόθεση."
+          },
+          "songs": [
+            {
+              "title": "An Empty Meeting",
+              "link": "assets/demo-2.wav",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 02/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "essay": "Αυτονομία στο Ηνωμένο Βασίλειο",
+      "english_title": "Autonomy in the UK",
+      "source": "",
+      "section": "Κουλτούρα",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Η πολιτική στράτευση τροφοδοτεί τη μουσική",
+      "english_title": "Militant Tendencies Feed Music",
+      "source": "",
+      "section": "Κουλτούρα",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Το μέλλον είναι ακόμα δικό μας: Αυτονομία και μετακαπιταλισμός",
+      "english_title": "The Future is Still Ours: Autonomy and Post-Capitalism",
+      "source": "",
+      "section": "Πολιτική",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Χρονοπόλεμοι: Προς μια εναλλακτική για τη νεοκαπιταλιστική εποχή",
+      "english_title": "Time-Wars: Towards an Alternative for the Neo-Capitalist Era",
+      "source": "",
+      "section": "Πολιτική",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Όχι για να αποτύχουμε καλύτερα, αλλά για να νικήσουμε",
+      "english_title": "Not Failing Better, but Fighting to Win",
+      "source": "",
+      "section": "Πολιτική",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Βγαίνοντας από το Κάστρο των Βρικολάκων",
+      "english_title": "Exiting the Vampire Castle",
+      "source": "",
+      "section": "Πολιτική",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Προς το παρόν, η επιθυμία μας δεν έχει όνομα",
+      "english_title": "For Now, Our Desire is Nameless",
+      "source": "",
+      "section": "Πολιτική",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": []
+    },
+    {
+      "essay": "Ψυχεδελικός κομμουνισμός (Μια ανολοκλήρωτη εισαγωγή)",
+      "english_title": "Acid Communism (Unfinished Introduction)",
+      "source": "",
+      "section": "Επίλογος",
+      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "music": [
+        {
+          "artist": "Tomorrow’s Small Committee",
+          "genre": "Dub",
+          "themes": [
+            "Collective desire",
+            "Lost futures"
+          ],
+          "note": "Φανταστική εγγραφή · Θραύσματα ενός κόκκινου ήλιου. Μια πιθανότητα που επιμένει.",
+          "album": {
+            "title": "A Future in Fragments",
+            "year": 2014,
+            "image": "atlas:7",
+            "genre": "Dub",
+            "themes": [
+              "Collective desire",
+              "Lost futures"
+            ],
+            "note": "Φανταστική εγγραφή · Θραύσματα ενός κόκκινου ήλιου. Μια πιθανότητα που επιμένει."
+          },
+          "songs": [
+            {
+              "title": "Half of a Sun",
+              "link": "assets/demo-3.wav",
+              "year": 2014,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 03/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            },
+            {
+              "title": "The Collective Dream",
+              "link": "assets/demo-3.wav",
+              "year": 2014,
+              "lyrics_link": "",
+              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 03/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
+              "demo": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

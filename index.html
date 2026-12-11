@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121211">
+  <meta name="description" content="FISHER / LOST FUTURES — A Musical Archive. An interactive listening companion to the writings of Mark Fisher.">
+  <title>FISHER / LOST FUTURES — A Musical Archive</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Μετάβαση στο περιεχόμενο</a>
+  <div class="app-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#store" data-view="store" aria-label="Fisher Lost Futures — αρχική"><span>FISHER <b>/</b></span><small>A MUSICAL ARCHIVE</small></a>
+      <div class="header-edition"><span>LOST FUTURES</span><span class="demo-label" id="demo-label">DEMO EDITION</span></div>
+      <div class="header-actions"><button class="icon-button" id="favorites-toggle" title="Τα αγαπημένα σου" aria-label="Εμφάνιση αγαπημένων" aria-pressed="false"><span data-icon="heart"></span><span id="favorite-count" class="count">0</span></button></div>
+    </header>
+
+    <div class="listening-strip" aria-label="Μόνιμος μουσικός player">
+      <div class="now-label"><span class="live-mark" id="live-mark"></span>NOW PLAYING</div>
+      <button class="transport-icon" id="player-prev" aria-label="Προηγούμενο τραγούδι"><span data-icon="previous"></span></button>
+      <button class="main-play" id="player-toggle" aria-label="Αναπαραγωγή"><span data-icon="play"></span></button>
+      <button class="transport-icon" id="player-next" aria-label="Επόμενο τραγούδι"><span data-icon="next"></span></button>
+      <div class="now-track"><strong id="now-title">Tune into lost futures</strong><span id="now-artist">Επίλεξε έναν δίσκο για να ξεκινήσεις</span></div>
+      <div class="strip-progress"><span id="current-time">0:00</span><input id="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Θέση αναπαραγωγής"><span id="duration">0:00</span></div>
+      <div class="strip-tools"><button class="transport-icon" id="player-shuffle" aria-label="Τυχαία σειρά" aria-pressed="false" title="Shuffle"><span data-icon="shuffle"></span></button><button class="transport-icon repeat-button" id="player-repeat" aria-label="Επανάληψη: ανενεργή" title="Repeat"><span data-icon="repeat"></span><small id="repeat-one" hidden>1</small></button><div class="volume-control"><span data-icon="volume"></span><input id="volume" type="range" min="0" max="1" value="0.65" step="0.01" aria-label="Ένταση ήχου"></div><button class="transport-icon" id="open-queue" aria-label="Άνοιγμα ουράς αναπαραγωγής" title="Queue"><span data-icon="queue"></span></button></div>
+    </div>
+
+    <nav class="main-nav" aria-label="Τρόποι εξερεύνησης">
+      <button data-view="store" class="active"><span data-icon="grid"></span>Record Store</button>
+      <button data-view="index"><span data-icon="list"></span>Music Index</button>
+      <button data-view="timeline"><span data-icon="timeline"></span>Timeline</button>
+      <button data-view="essays"><span data-icon="book"></span>Reading Companion</button>
+      <button data-view="radio"><span data-icon="radio"></span>Radio Fisher</button>
+    </nav>
+
+    <main id="main" tabindex="-1">
+      <section id="hero" class="hero"></section>
+      <section class="catalogue-shell">
+        <div class="section-heading"><div><p class="eyebrow" id="view-kicker">THE LISTENING ARCHIVE</p><h2 id="view-title">The record collection<span>.</span></h2></div><div class="section-side"><span id="result-summary"></span><button class="text-button" id="clear-filters" hidden>Καθαρισμός φίλτρων</button></div></div>
+        <div class="filter-bar" id="filter-bar">
+          <label class="search-field"><span data-icon="search"></span><input id="search" type="search" placeholder="Artist, record, track, idea…" aria-label="Αναζήτηση στο αρχείο" autocomplete="off"><span class="key-hint">/</span></label>
+          <label class="select-wrap"><span class="sr-only">Μουσικό είδος</span><select id="genre-filter"><option value="">All genres</option></select></label>
+          <label class="select-wrap"><span class="sr-only">Δεκαετία</span><select id="decade-filter"><option value="">All decades</option></select></label>
+          <button class="filter-toggle button quiet" id="more-filters" aria-expanded="false"><span data-icon="sliders"></span><span>Filters</span></button>
+          <label class="select-wrap sort-wrap"><span class="sr-only">Ταξινόμηση</span><select id="sort"><option value="book">Book order</option><option value="year-asc">Oldest first</option><option value="year-desc">Newest first</option><option value="artist">Artist A–Z</option><option value="album">Album A–Z</option><option value="title">Title A–Z</option></select></label>
+        </div>
+        <div class="extra-filters" id="extra-filters" hidden><label class="select-wrap"><span>Essay</span><select id="essay-filter"><option value="">All essays</option></select></label><label class="select-wrap"><span>Idea / theme</span><select id="theme-filter"><option value="">All themes</option></select></label><p>Ακολούθησε έναν ήχο, ένα κείμενο ή μια ιδέα.</p></div>
+        <div id="active-filters" class="active-filters"></div>
+        <div id="view-content"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-wordmark">FISHER <b>/</b> LOST FUTURES</div><p>Music. Culture. Politics.<br><span id="footer-note">Ενδεικτικά δεδομένα και πρωτότυπα demo sounds για τη δοκιμή του αρχείου.</span></p><button class="text-button" id="footer-about">About this edition</button></footer>
+  </div>
+
+  <aside class="embed-dock" id="embed-dock" hidden aria-label="Ενσωματωμένος player"><div class="embed-caption"><span id="embed-provider">PLAYER</span><span>Η αναπαραγωγή συνεχίζεται όσο περιηγείσαι.</span></div><div id="media-container"></div></aside>
+  <aside class="queue-panel" id="queue-panel" hidden aria-label="Ουρά αναπαραγωγής"><div class="panel-heading"><div><p class="eyebrow">KEEP LISTENING</p><h2>Up next</h2></div><button class="icon-button" id="close-queue" aria-label="Κλείσιμο ουράς"><span data-icon="close"></span></button></div><div id="queue-list"></div></aside>
+
+  <dialog id="record-dialog" class="record-dialog"><button class="dialog-close icon-button" id="close-record" aria-label="Κλείσιμο καρτέλας"><span data-icon="close"></span></button><div id="record-detail"></div></dialog>
+  <dialog id="about-dialog" class="info-dialog" aria-labelledby="about-title"><div class="panel-heading"><div><p class="eyebrow">SOUND / MEMORY / POSSIBILITY</p><h2 id="about-title">About the archive.</h2></div><button class="icon-button" id="close-about" aria-label="Κλείσιμο πληροφοριών"><span data-icon="close"></span></button></div><p class="about-status" id="about-status"></p><p class="about-copy" id="about-description"></p><p class="about-copy">Περιηγήσου στους δίσκους, ακολούθησε τις μουσικές αναφορές ενός κειμένου ή διάλεξε μια διαδρομή ακρόασης. Τα αγαπημένα σου αποθηκεύονται σε αυτόν τον browser.</p></dialog>
+  <dialog id="lyrics-dialog" class="info-dialog lyrics-dialog" aria-labelledby="lyrics-title"><div class="panel-heading"><div><p class="eyebrow">WORDS / VOICES</p><h2 id="lyrics-title">Lyrics</h2></div><button class="icon-button" id="close-lyrics" aria-label="Κλείσιμο στίχων"><span data-icon="close"></span></button></div><p id="lyrics-artist" class="detail-artist"></p><pre id="lyrics-text" class="lyrics-text"></pre><a id="lyrics-source" class="button quiet" target="_blank" rel="noopener noreferrer" hidden>Άνοιγμα πηγής στίχων <span data-icon="external"></span></a></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="no-script">Το διαδραστικό αρχείο χρειάζεται ενεργοποιημένη JavaScript.</p></noscript>
+  <script src="app.js" defer></script>
+</body>
+</html>
