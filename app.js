@@ -1457,6 +1457,7 @@
     $('player-repeat').title = 'Repeat: '+repeatLabel;
     $('repeat-one').hidden = current.repeat !== 'one';
     $('embed-dock').hidden = !current.needsEmbed;
+    document.body.classList.toggle('has-embed', Boolean(current.needsEmbed));
     $('embed-provider').textContent = {spotify:'SPOTIFY / USE THE PLAYER CONTROLS',soundcloud:current.embedOnly?'SOUNDCLOUD / USE THE PLAYER CONTROLS':'SOUNDCLOUD / LIVE PLAYER',youtube:'YOUTUBE / LIVE PLAYER'}[current.provider] || 'PLAYER';
     const providerName = {youtube:'YouTube',spotify:'Spotify',soundcloud:'SoundCloud'}[current.provider];
     $('embed-source').hidden = !(current.needsEmbed && current.sourceUrl && providerName);
@@ -1494,7 +1495,16 @@
     player.setQueue(queue,{startIndex:Math.min(index,queue.length-1),autoplay:true});
   }
   function revealExternalPlayer(track) {
-    if(['youtube','spotify','soundcloud'].includes(ArchivePlayer.sourceFor(track).type)) document.querySelectorAll('dialog[open]').forEach(dialog=>dialog.close());
+    if(!['youtube','spotify','soundcloud'].includes(ArchivePlayer.sourceFor(track).type)) return;
+    document.querySelectorAll('dialog[open]').forEach(dialog=>dialog.close());
+    // On narrow screens the player sits in the page below the navigation. After a click, scroll to it if it is out of view.
+    requestAnimationFrame(()=>{
+      const dock=$('embed-dock');
+      if(dock.hidden || window.matchMedia('(min-width:1200px)').matches) return;
+      const box=dock.getBoundingClientRect();
+      const stickyBottom=$('main').closest('.app-shell').querySelector('.main-nav').getBoundingClientRect().bottom;
+      if(box.top < stickyBottom || box.bottom > window.innerHeight) dock.scrollIntoView({block:'start',behavior:'smooth'});
+    });
   }
   function queueForContext(context) {
     if (context==='queue') return player.state.queue;
@@ -1526,7 +1536,9 @@
     state.radioMode=mode;
     player.setShuffle(mode==='shuffle');
     player.setRepeat('all');
-    player.setQueue(queue,{startIndex:mode==='shuffle'?Math.floor(Math.random()*queue.length):0,autoplay:true});
+    const startIndex=mode==='shuffle'?Math.floor(Math.random()*queue.length):0;
+    revealExternalPlayer(queue[startIndex]);
+    player.setQueue(queue,{startIndex,autoplay:true});
     render();
   }
   function renderQueue() {
