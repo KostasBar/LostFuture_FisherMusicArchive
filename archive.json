@@ -31,12 +31,12 @@
           },
           "songs": [
             {
-              "title": "Floor Minus One",
-              "link": "assets/demo-2.wav",
-              "year": 1978,
+              "title": "Sapphire and Steel - TV intro",
+              "link": "https://www.youtube.com/watch?v=_gjHmEUiaxo&t=35s",
+              "year": 1979,
               "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 02/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
+              "note": "",
+              "demo": false
             },
             {
               "title": "A Stairwell Broadcast",
