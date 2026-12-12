@@ -329,9 +329,53 @@
     return youtubePromise;
   }
 
+  // Official SoundCloud Widget API (https://developers.soundcloud.com/docs/api/html5-widget).
+  var soundcloudPromise = null;
+  function soundcloudAPI() {
+    if (window.SC && typeof window.SC.Widget === 'function') return Promise.resolve(window.SC);
+    if (soundcloudPromise) return soundcloudPromise;
+    soundcloudPromise = new Promise(function (resolve, reject) {
+      var finished = false;
+      var script = document.querySelector('script[data-lost-futures-soundcloud]');
+      var fail = function (message) {
+        if (finished) return;
+        finished = true;
+        clearTimeout(timeout);
+        soundcloudPromise = null;
+        if (script) script.remove();
+        reject(new Error(message));
+      };
+      var timeout = setTimeout(function () {
+        fail('Το SoundCloud δεν απάντησε. Ίσως μπλοκάρεται περιεχόμενο τρίτων.');
+      }, 12000);
+      var done = function () {
+        if (finished) return;
+        if (window.SC && typeof window.SC.Widget === 'function') {
+          finished = true;
+          clearTimeout(timeout);
+          resolve(window.SC);
+        } else fail('Το SoundCloud Widget API δεν είναι διαθέσιμο.');
+      };
+      if (!script) {
+        script = document.createElement('script');
+        script.src = 'https://w.soundcloud.com/player/api.js';
+        script.setAttribute('data-lost-futures-soundcloud', 'true');
+        script.async = true;
+        document.head.appendChild(script);
+      }
+      script.addEventListener('load', done);
+      script.addEventListener('error', function () {
+        fail('Δεν φορτώθηκε το SoundCloud Widget API. Ίσως μπλοκάρεται περιεχόμενο τρίτων.');
+      });
+    });
+    return soundcloudPromise;
+  }
+
   function secondsFrom(value) {
     if (!value) return 0;
     if (/^\d+(?:\.\d+)?$/.test(value)) return Math.max(0, Number(value));
+    var clock = String(value).match(/^(?:(\d+):)?(\d{1,2}):(\d{2})$/);
+    if (clock) return Number(clock[1] || 0) * 3600 + Number(clock[2]) * 60 + Number(clock[3]);
     var match = String(value).match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$/i);
     return match ? (Number(match[1] || 0) * 3600 + Number(match[2] || 0) * 60 + Number(match[3] || 0)) : 0;
   }
@@ -371,11 +415,49 @@
         return { type: 'spotify', kind: pathParts[0], id: pathParts[1], url: url.href };
       }
     }
+    var soundcloud = soundcloudSource(url);
+    if (soundcloud) return soundcloud;
     if (/\.(mp3|wav|ogg|m4a|aac|flac|opus|webm)$/i.test(url.pathname) || url.protocol === 'blob:') {
       return { type: 'audio', url: url.href };
     }
     if (['https:', 'http:'].includes(url.protocol)) return { type: 'external', url: url.href };
     return { type: 'invalid' };
+  }
+
+  // Only individual SoundCloud tracks are played inline. Profiles, sets (playlists/albums),
+  // short links and other pages fall through to an ordinary external link.
+  var soundcloudReservedUsers = ['discover', 'stream', 'search', 'upload', 'you', 'settings', 'charts', 'pages',
+    'mobile', 'terms-of-use', 'imprint', 'people', 'tags', 'popular', 'jobs', 'messages', 'notifications',
+    'signin', 'logout', 'connect', 'pro', 'creator', 'creators', 'artists', 'explore', 'feed', 'genres', 'premium',
+    'go', 'oembed', 'player', 'widget', 'apps', 'help', 'press', 'community-guidelines', 'stations', 'library'];
+  var soundcloudReservedPaths = ['sets', 'likes', 'tracks', 'albums', 'reposts', 'followers', 'following',
+    'comments', 'popular-tracks', 'playlists', 'spotlight', 'toptracks', 'recommended', 'stations', 'tags'];
+  function soundcloudSource(url) {
+    var host = url.hostname.toLowerCase();
+    if (!['https:', 'http:'].includes(url.protocol)) return null;
+    if (host === 'w.soundcloud.com' && /^\/player\/?$/.test(url.pathname)) {
+      var inner = url.searchParams.get('url');
+      if (!inner) return null;
+      try { return soundcloudSource(new URL(inner)); } catch (_) { return null; }
+    }
+    var hash = new URLSearchParams(url.hash.replace(/^#/, ''));
+    var start = secondsFrom(hash.get('t') || url.searchParams.get('t'));
+    if (host === 'api.soundcloud.com' || host === 'api-v2.soundcloud.com') {
+      var apiMatch = url.pathname.match(/^\/tracks\/(\d+)\/?$/);
+      if (!apiMatch) return null;
+      var secret = url.searchParams.get('secret_token');
+      return { type: 'soundcloud', kind: 'track', id: apiMatch[1], start: start,
+        url: 'https://api.soundcloud.com/tracks/' + apiMatch[1] + (secret && /^s-[A-Za-z0-9]+$/.test(secret) ? '?secret_token=' + secret : ''),
+        pageUrl: null };
+    }
+    if (!['soundcloud.com', 'www.soundcloud.com', 'm.soundcloud.com'].includes(host)) return null;
+    var parts = url.pathname.split('/').filter(Boolean);
+    var segment = /^[A-Za-z0-9_-]+$/;
+    if (parts.length !== 2 && !(parts.length === 3 && /^s-[A-Za-z0-9]+$/.test(parts[2]))) return null;
+    if (!segment.test(parts[0]) || !segment.test(parts[1])) return null;
+    if (soundcloudReservedUsers.includes(parts[0].toLowerCase()) || soundcloudReservedPaths.includes(parts[1].toLowerCase())) return null;
+    var canonical = 'https://soundcloud.com/' + parts.join('/');
+    return { type: 'soundcloud', kind: 'track', start: start, url: canonical, pageUrl: canonical };
   }
 
   function shuffled(indices) {
@@ -395,11 +477,15 @@
       this.onNotice = typeof options.onNotice === 'function' ? options.onNotice : function () {};
       this._state = { track: null, queue: [], queueIndex: -1, isPlaying: false, isLoading: false,
         currentTime: 0, duration: 0, volume: 0.65, shuffle: false, repeat: 'none',
-        provider: null, error: null, needsEmbed: false, canControl: false, canSeek: false };
+        provider: null, error: null, needsEmbed: false, canControl: false, canSeek: false, embedOnly: false, sourceUrl: null };
       this._audio = null;
       this._youtube = null;
       this._youtubeReady = false;
       this._spotifyFrame = null;
+      this._soundcloud = null;
+      this._soundcloudFrame = null;
+      this._soundcloudReady = false;
+      this._playTimeout = null;
       this._poll = null;
       this._retry = null;
       this._loadTimeout = null;
@@ -448,6 +534,20 @@
       }
       this._youtubeReady = false;
       this._spotifyFrame = null;
+      clearTimeout(this._playTimeout); this._playTimeout = null;
+      if (this._soundcloud) {
+        var widget = this._soundcloud; this._soundcloud = null;
+        var Events = window.SC && window.SC.Widget && window.SC.Widget.Events;
+        try { widget.pause(); } catch (_) { /* The iframe may already be gone. */ }
+        if (Events) Object.keys(Events).forEach(function (key) { try { widget.unbind(Events[key]); } catch (_) {} });
+      }
+      if (this._soundcloudFrame) {
+        // Removing the iframe ends any SoundCloud playback before the next provider starts.
+        this._soundcloudFrame.src = 'about:blank';
+        this._soundcloudFrame.remove();
+        this._soundcloudFrame = null;
+      }
+      this._soundcloudReady = false;
       if (this.container) this.container.replaceChildren();
     }
 
@@ -461,7 +561,8 @@
         ++this._token;
         this._disposeMedia(); this._wantedPlay = false;
         Object.assign(this._state, { track: null, queueIndex: -1, isPlaying: false, isLoading: false,
-          currentTime: 0, duration: 0, provider: null, error: null, needsEmbed: false, canControl: false, canSeek: false });
+          currentTime: 0, duration: 0, provider: null, error: null, needsEmbed: false, canControl: false, canSeek: false,
+          embedOnly: false, sourceUrl: null });
         this._bag = []; this._emit(); return;
       }
       var index = Math.floor(clamp(options.startIndex || 0, 0, queue.length - 1));
@@ -496,13 +597,15 @@
       this._source = sourceFor(track);
       var type = this._source.type;
       Object.assign(this._state, { track: track, queueIndex: index, isPlaying: false,
-        isLoading: ['audio', 'youtube'].includes(type), currentTime: 0, duration: 0,
-        provider: type, error: null, needsEmbed: ['youtube', 'spotify'].includes(type),
-        canControl: ['audio', 'youtube'].includes(type), canSeek: ['audio', 'youtube'].includes(type) });
+        isLoading: ['audio', 'youtube', 'soundcloud'].includes(type), currentTime: 0, duration: 0,
+        provider: type, error: null, needsEmbed: ['youtube', 'spotify', 'soundcloud'].includes(type),
+        canControl: ['audio', 'youtube', 'soundcloud'].includes(type), canSeek: ['audio', 'youtube'].includes(type),
+        embedOnly: type === 'spotify', sourceUrl: ['youtube', 'spotify', 'soundcloud'].includes(type) ? (this._source.pageUrl || this._source.url) : null });
       this._emit();
       if (type === 'audio') this._loadAudio(token);
       else if (type === 'youtube') this._loadYouTube(token);
       else if (type === 'spotify') this._loadSpotify(token);
+      else if (type === 'soundcloud') this._loadSoundCloud(token);
       else if (type === 'external') {
         this._wantedPlay = false;
         this._state.error = 'Η υπηρεσία ανοίγει από τον σύνδεσμο του κομματιού. Η αυτόματη αναπαραγωγή δεν είναι διαθέσιμη εδώ.';
@@ -670,9 +773,148 @@
       this._notice('Το Spotify ανοίγει στον δικό του player. Η αναπαραγωγή ελέγχεται από τα κουμπιά του embed.');
     }
 
+    _soundcloudFrameFor(token) {
+      var params = new URLSearchParams({
+        url: this._source.url, auto_play: 'false', visual: 'false', show_artwork: 'true',
+        hide_related: 'true', show_comments: 'false', show_reposts: 'false', show_teaser: 'false',
+        sharing: 'true', buying: 'true', download: 'false', single_active: 'true', color: '#c2412d'
+      });
+      var frame = document.createElement('iframe');
+      frame.id = 'lf-soundcloud-' + (++nextMountId);
+      frame.className = 'soundcloud-embed';
+      frame.src = 'https://w.soundcloud.com/player/?' + params.toString();
+      frame.title = 'SoundCloud — ' + String(this._state.track.title || 'Music player');
+      frame.width = '100%'; frame.height = '166';
+      frame.setAttribute('scrolling', 'no');
+      frame.setAttribute('frameborder', 'no');
+      frame.allow = 'autoplay; encrypted-media';
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.addEventListener('error', () => {
+        if (token === this._token && this._soundcloudFrame === frame) this._fail('Το SoundCloud embed δεν φορτώθηκε. Άνοιξε τον σύνδεσμο στο SoundCloud.', token);
+      });
+      this._soundcloudFrame = frame;
+      this.container.replaceChildren(frame);
+      return frame;
+    }
+
+    async _loadSoundCloud(token) {
+      if (!this.container) { this._fail('Δεν υπάρχει ορατός χώρος για τον player του SoundCloud.', token); return; }
+      var frame = this._soundcloudFrameFor(token);
+      var SC;
+      try {
+        SC = await soundcloudAPI();
+      } catch (error) {
+        if (token !== this._token || this._destroyed) return;
+        // Without the Widget API the visible embed still works with SoundCloud's own controls.
+        Object.assign(this._state, { isLoading: false, isPlaying: false, canControl: false, canSeek: false, embedOnly: true });
+        this._wantedPlay = false;
+        this._emit();
+        this._notice((error && error.message ? error.message + ' ' : '') + 'Χρησιμοποίησε τα χειριστήρια μέσα στο SoundCloud embed ή άνοιξε τον σύνδεσμο.');
+        return;
+      }
+      if (token !== this._token || this._destroyed || this._soundcloudFrame !== frame) return;
+      var widget;
+      try { widget = SC.Widget(frame); }
+      catch (_) { this._fail('Ο player του SoundCloud δεν ξεκίνησε.', token); return; }
+      this._soundcloud = widget;
+      var Events = SC.Widget.Events;
+      var active = () => token === this._token && this._soundcloud === widget && !this._destroyed;
+      var startApplied = !(this._source.start > 0);
+      this._loadTimeout = setTimeout(() => {
+        if (active() && !this._soundcloudReady) this._fail('Ο player του SoundCloud δεν αποκρίθηκε. Το κομμάτι μπορεί να μην επιτρέπει ενσωμάτωση ή να μπλοκάρεται περιεχόμενο τρίτων.', token);
+      }, 15000);
+      var readDuration = () => {
+        widget.getDuration((ms) => {
+          if (!active()) return;
+          var seconds = finite(ms) / 1000;
+          if (seconds) { this._state.duration = seconds; this._state.canSeek = true; this._emit(); }
+        });
+      };
+      var checkSound = (attempt) => {
+        widget.getCurrentSound((sound) => {
+          if (!active()) return;
+          if (!sound) {
+            if (attempt < 3) { this._retry = setTimeout(() => { if (active()) checkSound(attempt + 1); }, 700); return; }
+            this._fail('Το κομμάτι δεν είναι διαθέσιμο στο SoundCloud (αφαιρέθηκε, είναι ιδιωτικό ή περιορίζεται στην περιοχή σου).', token);
+            return;
+          }
+          if (sound.streamable === false || sound.embeddable_by === 'none') {
+            this._fail('Ο δημιουργός δεν επιτρέπει την αναπαραγωγή αυτού του κομματιού εκτός SoundCloud.', token);
+            return;
+          }
+          if (sound.policy === 'SNIP' || (sound.full_duration && sound.duration && sound.full_duration > sound.duration + 1000)) {
+            this._notice('Το SoundCloud επιτρέπει εδώ μόνο απόσπασμα αυτού του κομματιού.');
+          }
+          readDuration();
+          this._state.isLoading = this._wantedPlay;
+          this._emit();
+          if (this._wantedPlay) this._playSoundCloud(token);
+        });
+      };
+      widget.bind(Events.READY, () => {
+        if (!active() || this._soundcloudReady) return;
+        clearTimeout(this._loadTimeout); this._loadTimeout = null;
+        this._soundcloudReady = true;
+        try { widget.setVolume(Math.round(this._state.volume * 100)); } catch (_) {}
+        checkSound(0);
+      });
+      widget.bind(Events.PLAY, () => {
+        if (!active()) return;
+        clearTimeout(this._playTimeout); this._playTimeout = null;
+        Object.assign(this._state, { isPlaying: true, isLoading: false, error: null });
+        this._wantedPlay = true; this._endedHandled = false; this._failedIndices.clear();
+        if (!startApplied) { startApplied = true; try { widget.seekTo(this._source.start * 1000); } catch (_) {} }
+        if (!this._state.duration) readDuration();
+        this._emit();
+      });
+      widget.bind(Events.PLAY_PROGRESS, (event) => {
+        if (!active() || !event) return;
+        this._state.currentTime = Math.max(0, Number(event.currentPosition) || 0) / 1000;
+        this._emit();
+      });
+      widget.bind(Events.SEEK, (event) => {
+        if (!active() || !event) return;
+        this._state.currentTime = Math.max(0, Number(event.currentPosition) || 0) / 1000;
+        this._emit();
+      });
+      widget.bind(Events.PAUSE, () => {
+        if (!active()) return;
+        clearTimeout(this._playTimeout); this._playTimeout = null;
+        this._state.isPlaying = false; this._state.isLoading = false;
+        this._wantedPlay = false;
+        this._emit();
+      });
+      widget.bind(Events.FINISH, () => {
+        if (!active()) return;
+        clearTimeout(this._playTimeout); this._playTimeout = null;
+        this._state.isPlaying = false; this._state.isLoading = false;
+        if (this._state.duration) this._state.currentTime = this._state.duration;
+        this._emit(); this._onEnded();
+      });
+      widget.bind(Events.ERROR, () => {
+        if (!active()) return;
+        this._fail('Η αναπαραγωγή από το SoundCloud δεν είναι διαθέσιμη για αυτό το κομμάτι.', token);
+      });
+    }
+
+    _playSoundCloud(token) {
+      if (!this._soundcloud || !this._soundcloudReady) return;
+      this._state.isLoading = true; this._emit();
+      try { this._soundcloud.play(); }
+      catch (_) { this._fail('Ο player του SoundCloud δεν είναι έτοιμος.', token); return; }
+      clearTimeout(this._playTimeout);
+      // Browsers may refuse to start audio inside a third-party frame without a click there.
+      this._playTimeout = setTimeout(() => {
+        if (token !== this._token || this._state.isPlaying) return;
+        this._wantedPlay = false; this._state.isLoading = false; this._emit();
+        this._notice('Πάτησε Play στον ορατό player του SoundCloud για να ξεκινήσει η αναπαραγωγή.');
+      }, 8000);
+    }
+
     _fail(message, token) {
       if (token !== this._token || this._destroyed) return;
       clearTimeout(this._loadTimeout); this._loadTimeout = null;
+      clearTimeout(this._playTimeout); this._playTimeout = null;
       this._failedIndices.add(this._state.queueIndex);
       this._state.error = message; this._state.isPlaying = false; this._state.isLoading = false;
       this._wantedPlay = false;
@@ -693,7 +935,7 @@
         if (this._state.queue.length) this._select(0, true, false);
         return;
       }
-      if (this._state.error && ['audio', 'youtube'].includes(this._state.provider)) {
+      if (this._state.error && ['audio', 'youtube', 'soundcloud'].includes(this._state.provider)) {
         this._select(this._state.queueIndex, true, false); return;
       }
       this._wantedPlay = true; this._endedHandled = false;
@@ -703,6 +945,14 @@
           try { this._youtube.playVideo(); this._state.isLoading = true; this._emit(); }
           catch (_) { this._fail('Ο player του YouTube δεν είναι έτοιμος.', this._token); }
         }
+      } else if (this._state.provider === 'soundcloud' && !this._state.embedOnly) {
+        // Before READY the request is remembered and honoured when the widget is ready.
+        if (this._soundcloudReady) this._playSoundCloud(this._token);
+        else { this._state.isLoading = true; this._emit(); }
+      } else if (this._state.provider === 'soundcloud') {
+        this._wantedPlay = false;
+        if (this._soundcloudFrame) this._soundcloudFrame.focus();
+        this._notice('Χρησιμοποίησε το Play μέσα στο SoundCloud embed.');
       } else if (this._state.provider === 'spotify') {
         this._wantedPlay = false;
         if (this._spotifyFrame) this._spotifyFrame.focus();
@@ -718,6 +968,12 @@
       clearTimeout(this._retry); this._retry = null;
       if (this._audio) this._audio.pause();
       if (this._youtube && this._youtubeReady) { try { this._youtube.pauseVideo(); } catch (_) {} }
+      clearTimeout(this._playTimeout); this._playTimeout = null;
+      if (this._soundcloud && this._soundcloudReady) { try { this._soundcloud.pause(); } catch (_) {} }
+      else if (this._soundcloudFrame && this._state.embedOnly) {
+        // Without the Widget API, reloading the visible embed is the only way to stop it.
+        this._soundcloudFrame.src = this._soundcloudFrame.src;
+      }
       if (this._spotifyFrame) {
         // The basic embed has no observable playback state. Reloading stops its media.
         this._spotifyFrame.src = this._spotifyFrame.src;
@@ -799,6 +1055,7 @@
       try {
         if (this._audio) this._audio.currentTime = target;
         else if (this._youtube && this._youtubeReady) this._youtube.seekTo(target, true);
+        else if (this._soundcloud && this._soundcloudReady) this._soundcloud.seekTo(Math.round(target * 1000));
         else return;
         this._endedHandled = false; this._state.currentTime = target; this._emit();
       } catch (_) { this._notice('Η μετακίνηση δεν είναι ακόμη διαθέσιμη για αυτό το κομμάτι.'); }
@@ -809,6 +1066,9 @@
       if (this._audio) this._audio.volume = this._state.volume;
       if (this._youtube && this._youtubeReady) {
         try { this._youtube.setVolume(Math.round(this._state.volume * 100)); } catch (_) {}
+      }
+      if (this._soundcloud && this._soundcloudReady) {
+        try { this._soundcloud.setVolume(Math.round(this._state.volume * 100)); } catch (_) {}
       }
       this._emit();
     }
@@ -993,7 +1253,7 @@
       .sort((a,b) => compare(a.name,b.name));
   }
   function playable(tracks) {
-    return tracks.filter(track => ['audio','youtube','spotify'].includes(ArchivePlayer.sourceFor(track).type));
+    return tracks.filter(track => ['audio','youtube','spotify','soundcloud'].includes(ArchivePlayer.sourceFor(track).type));
   }
   function cover(item, extra = '') {
     const title = item?.title || item?.album || 'Untitled';
@@ -1110,7 +1370,7 @@
     const queue = player?.state.queue || [];
     const start = Math.max(0,player?.state.queueIndex || 0);
     const upcoming = queue.slice(start,start+6);
-    $('view-content').innerHTML = '<div class="radio-layout"><div><div class="radio-art-wrap"><span class="radio-label">TRANSMITTING FROM A LOST FUTURE</span>'+cover(current?(albumMap.get(current.albumId)||current):{title:'Radio Fisher'})+'</div><div class="radio-now"><p class="eyebrow" id="radio-status">'+(player?.state.isPlaying?'ON AIR':'READY WHEN YOU ARE')+'</p><h3>'+esc(current?.title || 'Tune into lost futures')+'</h3><p>'+esc(current?current.artist+' / '+trackYear(current):'Διάλεξε τη δική σου διαδρομή.')+'</p><div class="radio-controls"><button class="transport-icon" data-action="previous" aria-label="Προηγούμενο">'+icon('previous')+'</button><button class="main-play" data-action="toggle" aria-label="Αναπαραγωγή / παύση">'+icon(player?.state.isPlaying?'pause':'play')+'</button><button class="transport-icon" data-action="next" aria-label="Επόμενο">'+icon('next')+'</button><button class="transport-icon" data-action="shuffle-toggle" aria-label="Τυχαία σειρά">'+icon('shuffle')+'</button><button class="transport-icon" data-action="repeat-toggle" aria-label="Επανάληψη">'+icon('repeat')+'</button>'+(current?heartButton(current.id):'')+'</div></div></div><div class="radio-right"><h3>Choose a frequency.</h3><p>Διάλεξε μια διαδρομή. Χρησιμοποίησε τα φίλτρα για ένα μουσικό είδος, ένα κείμενο ή μια ιδέα.</p><div class="radio-modes">'+modes.map(([value,glyph,title,note]) => '<button class="radio-mode '+(state.radioMode===value?'active':'')+'" data-action="radio-mode" data-value="'+value+'" aria-pressed="'+(state.radioMode===value)+'">'+icon(glyph)+'<span><strong>'+title+'</strong><small>'+note+'</small></span></button>').join('')+'</div><div class="queue-section-heading"><h3>On this frequency</h3><span>'+queue.length+' TRACKS</span></div><div class="radio-queue">'+(upcoming.length?upcoming.map((track,index)=>trackRow(track,'queue',{index:start+index})).join(''):empty('No signal yet.','Διάλεξε μια διαδρομή με διαθέσιμα τραγούδια.',false))+'</div>'+(queue.length>6?'<button class="text-button" data-action="queue">View full queue '+icon('arrow')+'</button>':'')+'<p class="radio-demo-note">'+(catalog.isDemo?'DEMO SOUND / Οι 16 φανταστικοί τίτλοι χρησιμοποιούν 4 πρωτότυπα instrumental δείγματα διάρκειας 30–32 δευτερολέπτων. Οι μουσικές συνδέσεις με τα κείμενα είναι υποθετικές.':'Η μουσική συνεχίζεται όσο αλλάζεις όψεις. Οι σύνδεσμοι YouTube ανοίγουν σε ορατό player· το Spotify χρησιμοποιεί τα δικά του χειριστήρια.')+'</p></div></div>';
+    $('view-content').innerHTML = '<div class="radio-layout"><div><div class="radio-art-wrap"><span class="radio-label">TRANSMITTING FROM A LOST FUTURE</span>'+cover(current?(albumMap.get(current.albumId)||current):{title:'Radio Fisher'})+'</div><div class="radio-now"><p class="eyebrow" id="radio-status">'+(player?.state.isPlaying?'ON AIR':'READY WHEN YOU ARE')+'</p><h3>'+esc(current?.title || 'Tune into lost futures')+'</h3><p>'+esc(current?current.artist+' / '+trackYear(current):'Διάλεξε τη δική σου διαδρομή.')+'</p><div class="radio-controls"><button class="transport-icon" data-action="previous" aria-label="Προηγούμενο">'+icon('previous')+'</button><button class="main-play" data-action="toggle" aria-label="Αναπαραγωγή / παύση">'+icon(player?.state.isPlaying?'pause':'play')+'</button><button class="transport-icon" data-action="next" aria-label="Επόμενο">'+icon('next')+'</button><button class="transport-icon" data-action="shuffle-toggle" aria-label="Τυχαία σειρά">'+icon('shuffle')+'</button><button class="transport-icon" data-action="repeat-toggle" aria-label="Επανάληψη">'+icon('repeat')+'</button>'+(current?heartButton(current.id):'')+'</div></div></div><div class="radio-right"><h3>Choose a frequency.</h3><p>Διάλεξε μια διαδρομή. Χρησιμοποίησε τα φίλτρα για ένα μουσικό είδος, ένα κείμενο ή μια ιδέα.</p><div class="radio-modes">'+modes.map(([value,glyph,title,note]) => '<button class="radio-mode '+(state.radioMode===value?'active':'')+'" data-action="radio-mode" data-value="'+value+'" aria-pressed="'+(state.radioMode===value)+'">'+icon(glyph)+'<span><strong>'+title+'</strong><small>'+note+'</small></span></button>').join('')+'</div><div class="queue-section-heading"><h3>On this frequency</h3><span>'+queue.length+' TRACKS</span></div><div class="radio-queue">'+(upcoming.length?upcoming.map((track,index)=>trackRow(track,'queue',{index:start+index})).join(''):empty('No signal yet.','Διάλεξε μια διαδρομή με διαθέσιμα τραγούδια.',false))+'</div>'+(queue.length>6?'<button class="text-button" data-action="queue">View full queue '+icon('arrow')+'</button>':'')+'<p class="radio-demo-note">'+(catalog.isDemo?'DEMO SOUND / Οι 16 φανταστικοί τίτλοι χρησιμοποιούν 4 πρωτότυπα instrumental δείγματα διάρκειας 30–32 δευτερολέπτων. Οι μουσικές συνδέσεις με τα κείμενα είναι υποθετικές.':'Η μουσική συνεχίζεται όσο αλλάζεις όψεις. Οι σύνδεσμοι YouTube και SoundCloud ανοίγουν σε ορατό player που ακολουθεί τα χειριστήρια του Radio Fisher· το Spotify χρησιμοποιεί τα δικά του χειριστήρια.')+'</p></div></div>';
     $('result-summary').textContent = playable(filteredTracks()).length+' tracks available';
   }
   const views = {
@@ -1176,7 +1436,7 @@
   }
   function paintPlayer(current) {
     $('now-title').textContent = current.track?.title || 'Tune into lost futures';
-    $('now-artist').textContent = current.track ? current.track.artist+(current.isLoading?' · loading…':current.error?' · playback unavailable':current.provider==='spotify'?' · Spotify controls':current.track.isDemo?' · demo sound':'') : 'Επίλεξε έναν δίσκο για να ξεκινήσεις';
+    $('now-artist').textContent = current.track ? current.track.artist+(current.isLoading?' · loading…':current.error?' · playback unavailable':current.provider==='spotify'?' · Spotify controls':current.provider==='soundcloud'&&current.embedOnly?' · SoundCloud controls':current.provider==='soundcloud'?' · SoundCloud':current.track.isDemo?' · demo sound':'') : 'Επίλεξε έναν δίσκο για να ξεκινήσεις';
     $('player-toggle').innerHTML = icon(current.isPlaying?'pause':'play');
     $('player-toggle').setAttribute('aria-label',current.isPlaying?'Παύση':'Αναπαραγωγή');
     $('player-toggle').disabled = Boolean(current.track && !current.canControl && !current.isLoading);
@@ -1197,7 +1457,13 @@
     $('player-repeat').title = 'Repeat: '+repeatLabel;
     $('repeat-one').hidden = current.repeat !== 'one';
     $('embed-dock').hidden = !current.needsEmbed;
-    $('embed-provider').textContent = current.provider==='spotify'?'SPOTIFY / USE THE PLAYER CONTROLS':'YOUTUBE / LIVE PLAYER';
+    $('embed-provider').textContent = {spotify:'SPOTIFY / USE THE PLAYER CONTROLS',soundcloud:current.embedOnly?'SOUNDCLOUD / USE THE PLAYER CONTROLS':'SOUNDCLOUD / LIVE PLAYER',youtube:'YOUTUBE / LIVE PLAYER'}[current.provider] || 'PLAYER';
+    const providerName = {youtube:'YouTube',spotify:'Spotify',soundcloud:'SoundCloud'}[current.provider];
+    $('embed-source').hidden = !(current.needsEmbed && current.sourceUrl && providerName);
+    if (!$('embed-source').hidden) {
+      $('embed-source').href = current.sourceUrl;
+      $('embed-source-label').textContent = 'Άνοιγμα στο '+providerName;
+    }
     document.querySelectorAll('[data-track-id]').forEach(row=>{
       const active = row.dataset.trackId===current.track?.id;
       row.classList.toggle('is-current',active);
@@ -1228,7 +1494,7 @@
     player.setQueue(queue,{startIndex:Math.min(index,queue.length-1),autoplay:true});
   }
   function revealExternalPlayer(track) {
-    if(['youtube','spotify'].includes(ArchivePlayer.sourceFor(track).type)) document.querySelectorAll('dialog[open]').forEach(dialog=>dialog.close());
+    if(['youtube','spotify','soundcloud'].includes(ArchivePlayer.sourceFor(track).type)) document.querySelectorAll('dialog[open]').forEach(dialog=>dialog.close());
   }
   function queueForContext(context) {
     if (context==='queue') return player.state.queue;
