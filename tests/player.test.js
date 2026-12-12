@@ -301,6 +301,43 @@ async function main() {
     assert.match(await page.textContent('#now-artist'), /SoundCloud$/);
   });
 
+  await test('The YouTube/SoundCloud player never covers page content or buttons', async use => {
+    const page = use(await openPage());
+    for (const [width, height] of [[1600, 900], [1280, 800], [1024, 768], [390, 800]]) {
+      await page.setViewportSize({ width, height });
+      for (const title of ['Tube Track', 'Cloud Long']) {
+        await page.click('.main-nav [data-view="index"]');
+        await playRow(page, title);
+        await waitPlaying(page);
+        for (const view of ['store', 'index', 'timeline', 'essays', 'radio']) {
+          await page.click(`.main-nav [data-view="${view}"]`);
+          const covered = await page.evaluate(async () => {
+            const dock = document.getElementById('embed-dock');
+            const hits = [];
+            const max = document.documentElement.scrollHeight;
+            for (let y = 0; y <= max; y += Math.floor(innerHeight / 2)) {
+              window.scrollTo({ top: y, behavior: 'instant' });
+              await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+              for (const el of document.querySelectorAll('button, a, input, select, h1, h2, h3, h4, p, strong, small, time, td, label')) {
+                if (dock.contains(el) || el.closest('dialog, .queue-panel, .toast, [hidden]')) continue;
+                const r = el.getBoundingClientRect();
+                if (!r.width || !r.height) continue;
+                const x = r.left + r.width / 2, cy = r.top + r.height / 2;
+                if (x < 0 || x >= innerWidth || cy < 0 || cy >= innerHeight) continue;
+                const top = document.elementFromPoint(x, cy);
+                if (top && dock.contains(top)) hits.push(el.tagName + ':' + (el.textContent || el.getAttribute('aria-label') || '').trim().slice(0, 30));
+              }
+            }
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            return [...new Set(hits)];
+          });
+          assert.deepEqual(covered, [], `${width}px, ${title}, ${view}: covered by the player`);
+          assert.equal(await page.isHidden('#embed-dock'), false);
+        }
+      }
+    }
+  });
+
   await test('A widget that never becomes ready times out with a message', async use => {
     const catalogue = fixture.replace('https://soundcloud.com/test-artist/long-track?si=abc&utm_source=clipboard#t=0:05', 'https://soundcloud.com/test-artist/never-ready');
     const page = use(await openPage({ catalogue }));
