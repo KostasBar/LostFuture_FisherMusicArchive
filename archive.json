@@ -47,9 +47,153 @@
               "demo": false
             },
             {
-              "title": "Down on the Street",
-              "link": "https://open.spotify.com/embed/track/77cNhikwSwGJdls6slQy7k?utm_source=generator&si=00aa258978794b43",
+              "title": "T.V. Eye",
+              "link": "https://open.spotify.com/track/7mvN904TRvKl9CPQXFJ16t?si=f2db0b01886d4170",
               "year": 1970,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Dirt",
+              "link": "https://open.spotify.com/artist/4BFMTELQyWJU1SwqcXMBm3?si=8d15222eda9b484f",
+              "year": 1970,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "1970",
+              "link": "https://open.spotify.com/track/0L7F1blNNYj3AjIu4gCjhP?si=3bad4fabf6624d0e",
+              "year": 1970,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Fun House",
+              "link": "https://open.spotify.com/track/07qoAjE0wObVAAfyIevTNV?si=bcfcf3ff89d44ccb",
+              "year": 1970,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "L.A. Blues",
+              "link": "https://open.spotify.com/track/07qoAjE0wObVAAfyIevTNV?si=bcfcf3ff89d44ccb",
+              "year": 1970,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Sly & The Family Stone",
+          "genre": "",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "There's a Riot Goin' On",
+            "year": 1971,
+            "image": "atlas:0",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Luv N' Haight",
+              "link": "https://open.spotify.com/track/2SNjUokqJifysK3qsjyK4F?si=2269cf9aee2a4f90",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Just Like a Baby",
+              "link": "https://open.spotify.com/track/1aPFLpNNczxjY34qdKVJLg?si=46776ed248954a9b",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Poet",
+              "link": "https://open.spotify.com/track/6rQ7RXlfojwjHnUbAseB7D?si=6bba59b0ae8842b7",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Family Affair",
+              "link": "https://open.spotify.com/track/4f3u4Oy0JqJRIhMmTqRcxj?si=5cf1e597680b4df5",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Africa Talks To You ('The Asphalt Jungle')",
+              "link": "https://open.spotify.com/track/0L7F1blNNYj3AjIu4gCjhP?si=3bad4fabf6624d0e",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "There's a Riot Goin' On",
+              "link": "https://open.spotify.com/track/7chfEwFA6PrQzH7hc3gn9c?si=2a6ad09cead04502",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Brave And Strong",
+              "link": "https://open.spotify.com/track/2ONfhlZHOklTZHkhPkMpNF?si=45cba97e08d14018",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "(You Caught Me) Smilin'",
+              "link": "https://open.spotify.com/track/2Q2RWHHUWlrOcot38Q3OPI?si=000c566634d3497b",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Time",
+              "link": "https://open.spotify.com/track/61gONQzQueaaFrNE2aK8LP?si=f1f877f32d8c4372",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Spaced Cowboy",
+              "link": "https://open.spotify.com/track/170vA90PMD8UK1Vkx7G2LP?si=23a836c6a1aa4622",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Running Away",
+              "link": "https://open.spotify.com/track/2clHc3VGk2bITHsgPY7atj?si=6497e5e547d84d03",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Thank You for Talkin' to Me",
+              "link": "https://open.spotify.com/track/46WP0OdSspEBfJpHBFrcM0?si=651576315f994dfe",
+              "year": 1971,
               "lyrics_link": "",
               "note": "",
               "demo": false
@@ -79,107 +223,76 @@
               "demo": false
             }
           ]
-        }
-      ]
-    },
-    {
-      "essay": "Η ιδιωτικοποίηση του άγχους",
-      "english_title": "The Privatisation of Stress",
-      "source": "",
-      "section": "Δυσφορία",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
-      "music": []
-    },
-    {
-      "essay": "Κυριολεκτικά άχρηστος",
-      "english_title": "Good for Nothing",
-      "source": "",
-      "section": "Δυσφορία",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
-      "music": []
-    },
-    {
-      "essay": "Κανείς δεν βαριέται, απλώς όλα είναι βαρετά",
-      "english_title": "No One Is Bored, Everything Is Boring",
-      "source": "",
-      "section": "Δυσφορία",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
-      "music": []
-    },
-    {
-      "essay": "Αντι-ψυχοθεραπεία",
-      "english_title": "Anti-Therapy",
-      "source": "",
-      "section": "Δυσφορία",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
-      "music": []
-    },
-    {
-      "essay": "Υποφέροντας με χαμόγελο",
-      "english_title": "Suffering With a Smile",
-      "source": "",
-      "section": "Δυσφορία",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
-      "music": []
-    },
-    {
-      "essay": "Αισθητική φτώχεια",
-      "english_title": "Aesthetic Poverty",
-      "source": "",
-      "section": "Δυσφορία",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
-      "music": []
-    },
-    {
-      "essay": "Φόβος και δυστυχία στη νεοφιλελεύθερη Βρετανία",
-      "english_title": "Fear and Misery in Neoliberal Britain",
-      "source": "",
-      "section": "Δυσφορία",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
-      "music": []
-    },
-    {
-      "essay": "Πραγματικές αφαιρέσεις: Η εφαρμογή της θεωρίας στον σύγχρονο κόσμο",
-      "english_title": "Real Abstractions: The Application of Theory to the Modern World",
-      "source": "",
-      "section": "Κουλτούρα",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
-      "music": [
+        },
         {
-          "artist": "Cinder Correspondence",
-          "genre": "Ambient",
-          "themes": [
-            "Hauntology",
-            "Time"
-          ],
-          "note": "Φανταστική εγγραφή · Ένα φύλλο στο φωτοτυπικό, η ανάμνηση μιας εποχής που δεν ζήσαμε.",
+          "artist": "Artic Monkeys",
+          "genre": "",
+          "themes": [],
+          "note": "",
           "album": {
-            "title": "Botanical Static",
-            "year": 1981,
-            "image": "atlas:1",
-            "genre": "Ambient",
-            "themes": [
-              "Hauntology",
-              "Time"
-            ],
-            "note": "Φανταστική εγγραφή · Ένα φύλλο στο φωτοτυπικό, η ανάμνηση μιας εποχής που δεν ζήσαμε."
+            "title": "Whatever People Say I Am, That's What I'm Not",
+            "year": 2006,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
           },
           "songs": [
             {
-              "title": "Field Recording for Nobody",
-              "link": "assets/demo-1.wav",
-              "year": 1981,
+              "title": "I Bet You Look On The Dancefloor",
+              "link": "https://open.spotify.com/track/3DQVgcqaP3iSMbaKsd57l5?si=d8caf415b89a4c4d",
+              "year": 2006,
               "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 01/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
-            },
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Amy Winehouse",
+          "genre": "",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Version",
+            "year": 2007,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
             {
-              "title": "Paper Skeleton",
-              "link": "assets/demo-1.wav",
-              "year": 1981,
+              "title": "Valerie",
+              "link": "https://open.spotify.com/track/6kopmMZiyLmw7h66uXcXR7?si=2f403fbdf0634e27",
+              "year": 2007,
               "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 01/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Leyland Kirby",
+          "genre": "",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Sadly The Future is no Longer What It Was",
+            "year": 2009,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "When We Parted, My Heart Wanted To Die",
+              "link": "https://www.youtube.com/watch?v=-RaKT6-puLo",
+              "year": 2009,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
             }
           ]
         }
@@ -190,43 +303,29 @@
       "english_title": "Running on Empty",
       "source": "",
       "section": "Κουλτούρα",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "note": "",
       "music": [
         {
-          "artist": "Channel Isotope",
+          "artist": " Leyland Kirby",
           "genre": "Electronic",
-          "themes": [
-            "Lost futures",
-            "Popular modernism"
-          ],
-          "note": "Φανταστική εγγραφή · Μπλε φως πάνω στις πολυκατοικίες. Εκπομπή από έναν άλλο όροφο.",
+          "themes": [],
+          "note": "",
           "album": {
-            "title": "Estates in Blue",
+            "title": "The Death of Rave",
             "year": 1986,
             "image": "atlas:2",
-            "genre": "Electronic",
-            "themes": [
-              "Lost futures",
-              "Popular modernism"
-            ],
-            "note": "Φανταστική εγγραφή · Μπλε φως πάνω στις πολυκατοικίες. Εκπομπή από έναν άλλο όροφο."
+            "genre": "",
+            "themes": [],
+            "note": ""
           },
           "songs": [
             {
-              "title": "Signals from the Eighth Floor",
+              "title": "The Death Of Rave (Complete Album)",
               "link": "assets/demo-4.wav",
-              "year": 1986,
+              "year": 2006,
               "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 04/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
-            },
-            {
-              "title": "No Future Tense",
-              "link": "assets/demo-4.wav",
-              "year": 1986,
-              "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 04/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
+              "note": "",
+              "demo": false
             }
           ]
         }
