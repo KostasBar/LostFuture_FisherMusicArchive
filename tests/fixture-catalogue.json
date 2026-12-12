@@ -1,0 +1,27 @@
+{
+  "title": "Player test fixture (served only by tests/player.test.js through request interception)",
+  "essays": [
+    {
+      "essay": "Provider test essay",
+      "source": "",
+      "music": [
+        {
+          "artist": "Test Artist",
+          "album": { "title": "Provider Matrix", "year": 2000, "image": null },
+          "songs": [
+            { "title": "Audio One", "link": "assets/demo-1.wav", "demo": true },
+            { "title": "Cloud Long", "link": "https://soundcloud.com/test-artist/long-track?si=abc&utm_source=clipboard#t=0:05" },
+            { "title": "Tube Track", "link": "https://www.youtube.com/watch?v=_gjHmEUiaxo" },
+            { "title": "Spot Track", "link": "https://open.spotify.com/track/77cNhikwSwGJdls6slQy7k" },
+            { "title": "Cloud Short", "link": "https://soundcloud.com/test-artist/short-track" },
+            { "title": "Cloud Missing", "link": "https://soundcloud.com/test-artist/unavailable-track" },
+            { "title": "Audio Two", "link": "assets/demo-2.wav", "demo": true },
+            { "title": "Cloud Error", "link": "https://soundcloud.com/test-artist/player-error-track" },
+            { "title": "Cloud Private", "link": "https://soundcloud.com/test-artist/not-embeddable-track" },
+            { "title": "Cloud Set", "link": "https://soundcloud.com/test-artist/sets/an-album" }
+          ]
+        }
+      ]
+    }
+  ]
+}
