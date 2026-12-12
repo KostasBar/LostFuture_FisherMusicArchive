@@ -11,16 +11,16 @@
       "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
       "music": [
         {
-          "artist": "Morrow Circuit",
+          "artist": "The Stooges",
           "genre": "Post-punk",
           "themes": [
             "Popular modernism",
             "Class"
           ],
-          "note": "Φανταστική εγγραφή · Σκληρές γωνίες, νυχτερινές βάρδιες, ένας παλμός πίσω από τον τοίχο.",
+          "note": "",
           "album": {
-            "title": "Concrete Hours",
-            "year": 1978,
+            "title": "Funhouse",
+            "year": 1970,
             "image": "atlas:0",
             "genre": "Post-punk",
             "themes": [
@@ -31,58 +31,52 @@
           },
           "songs": [
             {
+              "title": "Down on the Street",
+              "link": "https://open.spotify.com/embed/track/77cNhikwSwGJdls6slQy7k?utm_source=generator&si=00aa258978794b43",
+              "year": 1970,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Loose",
+              "link": "https://open.spotify.com/track/4giZRI3pgupzawIJXLx7T9?si=e4102406b8404e0c",
+              "year": 1970,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Down on the Street",
+              "link": "https://open.spotify.com/embed/track/77cNhikwSwGJdls6slQy7k?utm_source=generator&si=00aa258978794b43",
+              "year": 1970,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Sci-Fi",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "",
+            "year": 1979,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
               "title": "Sapphire and Steel - TV intro",
               "link": "https://www.youtube.com/watch?v=_gjHmEUiaxo&t=35s",
               "year": 1979,
               "lyrics_link": "",
               "note": "",
               "demo": false
-            },
-            {
-              "title": "A Stairwell Broadcast",
-              "link": "assets/demo-2.wav",
-              "year": 1978,
-              "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 02/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
-            }
-          ]
-        },
-        {
-          "artist": "An Ocean Department",
-          "genre": "Ambient",
-          "themes": [
-            "Time",
-            "Hauntology"
-          ],
-          "note": "Φανταστική εγγραφή · Η μαγνητοταινία κρατά τον ήχο της θάλασσας και κάτι από τη σιωπή της.",
-          "album": {
-            "title": "Low Tide Archive",
-            "year": 1993,
-            "image": "atlas:8",
-            "genre": "Ambient",
-            "themes": [
-              "Time",
-              "Hauntology"
-            ],
-            "note": "Φανταστική εγγραφή · Η μαγνητοταινία κρατά τον ήχο της θάλασσας και κάτι από τη σιωπή της."
-          },
-          "songs": [
-            {
-              "title": "Water Beneath the Tape",
-              "link": "assets/demo-1.wav",
-              "year": 1993,
-              "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 01/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
-            },
-            {
-              "title": "The Far Shore",
-              "link": "assets/demo-1.wav",
-              "year": 1993,
-              "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 01/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
             }
           ]
         }
