@@ -1140,7 +1140,7 @@
   const state = {
     view: ['store','index','timeline','essays','radio'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'store',
     query:'', genre:'', decade:'', essay:'', theme:'', favorites:false,
-    sort:'book', indexTab:'tracks', selectedEssay:null, radioMode:'book',
+    sort:'book', tlPage:{}, indexTab:'tracks', selectedEssay:null, radioMode:'book',
     favoriteTracks:new Set(), favoriteAlbums:new Set()
   };
   let catalog;
@@ -1342,7 +1342,7 @@
     const items = [...albums.map(item=>({item,kind:'album'})),...singles.map(item=>({item,kind:'track'}))].sort((a,b)=>(a.item.year??Infinity)-(b.item.year??Infinity));
     const decades = new Map();
     items.forEach(entry => { const decade=entry.item.year==null?'UNDATED':String(Math.floor(entry.item.year/10)*10); if (!decades.has(decade)) decades.set(decade,[]); decades.get(decade).push(entry); });
-    $('view-content').innerHTML = items.length ? [...decades].map(([decade,entries]) => '<section class="decade-section"><div class="decade-marker"><h3>'+esc(decade)+(decade==='UNDATED'?'':'s')+'</h3><p>'+entries.length+' RELEASE'+(entries.length===1?'':'S')+'</p></div><div class="timeline-records">'+entries.map(({item,kind}) => '<article class="timeline-record"><button data-action="'+(kind==='album'?'record':'single')+'" data-id="'+item.id+'">'+cover(item)+'<time>'+trackYear(item)+'</time><h4>'+esc(item.title)+'</h4><p>'+esc(item.artist)+'</p></button></article>').join('')+'</div></section>').join('') : empty();
+    $('view-content').innerHTML = items.length ? [...decades].map(([decade,entries]) => { const PER=4, pages=Math.ceil(entries.length/PER), page=Math.min(state.tlPage[decade]||0,pages-1), more=page<pages-1; return '<section class="decade-section"><div class="decade-marker"><h3>'+esc(decade)+(decade==='UNDATED'?'':'s')+'</h3><p>'+entries.length+' RELEASE'+(entries.length===1?'':'S')+'</p></div><div class="timeline-row"><div class="timeline-view">'+(page>0?'<button class="tl-arrow tl-prev" data-action="tl-page" data-decade="'+esc(decade)+'" data-dir="-1" aria-label="Previous '+PER+'">'+icon('arrow')+'</button>':'')+'<div class="timeline-records">'+entries.slice(page*PER,page*PER+PER).map(({item,kind}) => '<article class="timeline-record"><button data-action="'+(kind==='album'?'record':'single')+'" data-id="'+item.id+'">'+cover(item)+'<time>'+trackYear(item)+'</time><h4>'+esc(item.title)+'</h4><p>'+esc(item.artist)+'</p></button></article>').join('')+'</div>'+(more?'<button class="tl-arrow tl-next" data-action="tl-page" data-decade="'+esc(decade)+'" data-dir="1" aria-label="Next '+PER+'">'+icon('arrow')+'</button>':'')+'</div></div>'+(pages>1?'<span class="tl-count">'+(page+1)+' / '+pages+'</span>':'')+'</section>'; }).join('') : empty();
     $('result-summary').textContent = items.length+' releases / '+decades.size+' periods';
   }
   function renderReading() {
@@ -1610,6 +1610,7 @@
       case 'favorite-track': changeFavorite(id,'track'); break;
       case 'favorite-album': changeFavorite(id,'album'); break;
       case 'essay': if($('record-dialog').open)$('record-dialog').close();state.selectedEssay=id;state.essay='';navigate('essays'); break;
+      case 'tl-page': {const dec=button.dataset.decade;state.tlPage[dec]=Math.max(0,(state.tlPage[dec]||0)+Number(button.dataset.dir));render();break;}
       case 'essay-select': state.selectedEssay=id;state.essay='';render();break;
       case 'artist': {const artist=catalog.artists.find(a=>a.id===id);if(artist){state.query=artist.name;state.indexTab=artist.albumIds.length?'albums':'artists';navigate('index');}break;}
       case 'theme': state.theme=value;if($('record-dialog').open)$('record-dialog').close();render();break;

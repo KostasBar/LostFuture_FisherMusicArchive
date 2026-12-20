@@ -72,3 +72,23 @@ html{scroll-padding-top:130px}
 
 /* Reading Companion: chapter list is sticky and runs to the bottom of the viewport */
 @media(min-width:901px){.essay-toc{position:sticky;top:calc(var(--header-height) + 62px);max-height:calc(100vh - var(--header-height) - 62px - 16px);height:calc(100vh - var(--header-height) - 62px - 16px)}}
+
+/* Timeline: 4 small squares per row, arrow at the row end pages to the next 4 */
+.timeline-row{min-width:0;padding:0 44px;display:flex;justify-content:flex-start}
+.timeline-view{position:relative;container-type:inline-size;min-width:0;width:min(100%,560px)}
+.timeline-view .timeline-records{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.timeline-record{padding:7px}
+.timeline-record .cover-art{margin-bottom:7px}
+.timeline-record h4{font-size:12px;margin:3px 0 1px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.timeline-record p{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timeline-record time{font-size:10px}
+/* centred on the cover squares: card padding 7px + half of the cover side ((card width - 14px) / 2) */
+.tl-arrow{--card:calc((100cqw - 36px) / 4);position:absolute;top:calc(7px + (var(--card) - 14px) / 2 - 16px);width:32px;height:32px;border:1px solid var(--line);border-radius:50%;background:#1b1b18;color:var(--cream);display:grid;place-items:center;padding:0;cursor:pointer}
+.tl-next{right:-44px}.tl-prev{left:-44px}
+.tl-arrow:hover{border-color:var(--red);color:var(--red)}
+.tl-arrow svg{width:16px;height:16px}
+.tl-prev svg{transform:scaleX(-1)}
+.tl-count{display:block;font:10px var(--mono);color:var(--muted);margin-top:8px;text-align:right;padding-right:44px}
+@media(max-width:600px){.timeline-row{padding:0 34px}.timeline-view .timeline-records{gap:6px}.timeline-record{padding:3px}.timeline-record h4,.timeline-record time,.timeline-record p{display:none}.tl-arrow{width:26px;height:26px;--card:calc((100cqw - 18px) / 4);top:calc(3px + (var(--card) - 6px) / 2 - 13px)}.tl-next{right:-34px}.tl-prev{left:-34px}.tl-count{padding-right:34px}}
+.decade-section .tl-count{grid-column:2;text-align:left;padding:0 0 0 0;margin-top:-14px}
+@media(max-width:600px){.decade-section .tl-count{grid-column:1;padding-left:34px;margin-top:0}}
