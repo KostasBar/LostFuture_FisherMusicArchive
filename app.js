@@ -1342,8 +1342,15 @@
     const items = [...albums.map(item=>({item,kind:'album'})),...singles.map(item=>({item,kind:'track'}))].sort((a,b)=>(a.item.year??Infinity)-(b.item.year??Infinity));
     const decades = new Map();
     items.forEach(entry => { const decade=entry.item.year==null?'UNDATED':String(Math.floor(entry.item.year/10)*10); if (!decades.has(decade)) decades.set(decade,[]); decades.get(decade).push(entry); });
-    $('view-content').innerHTML = items.length ? [...decades].map(([decade,entries]) => { const PER=4, pages=Math.ceil(entries.length/PER), page=Math.min(state.tlPage[decade]||0,pages-1), more=page<pages-1; return '<section class="decade-section"><div class="decade-marker"><h3>'+esc(decade)+(decade==='UNDATED'?'':'s')+'</h3><p>'+entries.length+' RELEASE'+(entries.length===1?'':'S')+'</p></div><div class="timeline-row"><div class="timeline-view">'+(page>0?'<button class="tl-arrow tl-prev" data-action="tl-page" data-decade="'+esc(decade)+'" data-dir="-1" aria-label="Previous '+PER+'">'+icon('arrow')+'</button>':'')+'<div class="timeline-records">'+entries.slice(page*PER,page*PER+PER).map(({item,kind}) => '<article class="timeline-record"><button data-action="'+(kind==='album'?'record':'single')+'" data-id="'+item.id+'">'+cover(item)+'<time>'+trackYear(item)+'</time><h4>'+esc(item.title)+'</h4><p>'+esc(item.artist)+'</p></button></article>').join('')+'</div>'+(more?'<button class="tl-arrow tl-next" data-action="tl-page" data-decade="'+esc(decade)+'" data-dir="1" aria-label="Next '+PER+'">'+icon('arrow')+'</button>':'')+'</div></div>'+(pages>1?'<span class="tl-count">'+(page+1)+' / '+pages+'</span>':'')+'</section>'; }).join('') : empty();
+    $('view-content').innerHTML = items.length ? [...decades].map(([decade,entries]) => { const PER=state.tlCap||4, pages=Math.ceil(entries.length/PER), page=Math.min(state.tlPage[decade]||0,pages-1), more=page<pages-1; return '<section class="decade-section"><div class="decade-marker"><h3>'+esc(decade)+(decade==='UNDATED'?'':'s')+'</h3><p>'+entries.length+' RELEASE'+(entries.length===1?'':'S')+'</p></div><div class="timeline-row"><div class="timeline-view" style="--cols:'+PER+'">'+(page>0?'<button class="tl-arrow tl-prev" data-action="tl-page" data-decade="'+esc(decade)+'" data-dir="-1" aria-label="Previous '+PER+'">'+icon('arrow')+'</button>':'')+'<div class="timeline-records">'+entries.slice(page*PER,page*PER+PER).map(({item,kind}) => '<article class="timeline-record"><button data-action="'+(kind==='album'?'record':'single')+'" data-id="'+item.id+'">'+cover(item)+'<time>'+trackYear(item)+'</time><h4>'+esc(item.title)+'</h4><p>'+esc(item.artist)+'</p></button></article>').join('')+'</div>'+(more?'<button class="tl-arrow tl-next" data-action="tl-page" data-decade="'+esc(decade)+'" data-dir="1" aria-label="Next '+PER+'">'+icon('arrow')+'</button>':'')+'</div></div>'+(pages>1?'<span class="tl-count">'+(page+1)+' / '+pages+'</span>':'')+'</section>'; }).join('') : empty();
     $('result-summary').textContent = items.length+' releases / '+decades.size+' periods';
+    // fit as many squares as the row can hold; re-render once if the capacity differs from the one used
+    const probe = document.querySelector('.timeline-view');
+    if (probe) {
+      const gap = window.matchMedia('(max-width:600px)').matches ? 6 : 12, min = window.matchMedia('(max-width:600px)').matches ? 62 : 112;
+      const cap = Math.max(1, Math.floor((probe.clientWidth + gap) / (min + gap)));
+      if (cap !== (state.tlCap||4)) { state.tlCap = cap; renderTimeline(); }
+    }
   }
   function renderReading() {
     let previousSection = null;
@@ -1409,6 +1416,8 @@
     $('demo-label').textContent = catalog.isDemo?'DEMO EDITION':'THE COLLECTION';
     $('footer-note').textContent = catalog.isDemo?'Ενδεικτικά δεδομένα και πρωτότυπα demo sounds για τη δοκιμή του αρχείου.':'Μουσικές αναφορές στα κείμενα του Mark Fisher.';
   }
+  let tlResizeTimer = null;
+  window.addEventListener('resize', () => { clearTimeout(tlResizeTimer); tlResizeTimer = setTimeout(() => { if (state.view === 'timeline') renderTimeline(); }, 150); });
   function render() {
     const config = views[state.view];
     $('hero').hidden = state.view !== 'store';

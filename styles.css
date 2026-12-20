@@ -92,3 +92,11 @@ html{scroll-padding-top:130px}
 @media(max-width:600px){.timeline-row{padding:0 34px}.timeline-view .timeline-records{gap:6px}.timeline-record{padding:3px}.timeline-record h4,.timeline-record time,.timeline-record p{display:none}.tl-arrow{width:26px;height:26px;--card:calc((100cqw - 18px) / 4);top:calc(3px + (var(--card) - 6px) / 2 - 13px)}.tl-next{right:-34px}.tl-prev{left:-34px}.tl-count{padding-right:34px}}
 .decade-section .tl-count{grid-column:2;text-align:left;padding:0 0 0 0;margin-top:-14px}
 @media(max-width:600px){.decade-section .tl-count{grid-column:1;padding-left:34px;margin-top:0}}
+
+/* Timeline v3: as many squares as fit; arrows only when more remain */
+.timeline-view{width:100%;--gap:12px}
+.timeline-view .timeline-records{grid-template-columns:repeat(var(--cols,4),minmax(0,1fr));gap:var(--gap)}
+.tl-arrow{--card:calc((100cqw - (var(--cols,4) - 1) * var(--gap)) / var(--cols,4))}
+@media(max-width:600px){.timeline-view{--gap:6px}.tl-arrow{--card:calc((100cqw - (var(--cols,4) - 1) * var(--gap)) / var(--cols,4))}}
+.timeline-view .timeline-record{display:block}
+.timeline-view .timeline-record>button{display:block;margin:0;vertical-align:top}
