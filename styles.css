@@ -100,3 +100,9 @@ html{scroll-padding-top:130px}
 @media(max-width:600px){.timeline-view{--gap:6px}.tl-arrow{--card:calc((100cqw - (var(--cols,4) - 1) * var(--gap)) / var(--cols,4))}}
 .timeline-view .timeline-record{display:block}
 .timeline-view .timeline-record>button{display:block;margin:0;vertical-align:top}
+
+/* v4: record dialog – track list scrolls inside its own frame */
+.record-dialog .track-list{max-height:min(46vh,430px);overflow-y:auto;overscroll-behavior:contain;margin-top:18px;padding-right:6px;border-top:1px solid #3a382f;border-bottom:1px solid #3a382f;scrollbar-width:thin;scrollbar-color:#6a665a #1a1a17}
+@media (max-width:600px){.record-dialog .track-list{max-height:38vh}}
+.record-dialog{overflow-y:auto;overscroll-behavior:contain}
+.record-dialog[open]:not(:modal) .track-list{max-height:clamp(150px,calc(100vh - 600px),430px)}
