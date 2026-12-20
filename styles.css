@@ -22,4 +22,50 @@ dialog[open]:not(:modal){position:fixed;top:18px;left:50%;right:auto;bottom:auto
 @media(max-width:600px){.hero h1{font-size:clamp(60px,19vw,108px)}.track-info strong{overflow-wrap:anywhere}.record-title-button{overflow-wrap:anywhere}.now-track strong,.now-track>span{line-height:1.55}}
 
 .about-status{font:12px/1.6 var(--mono);color:var(--red);margin:0 0 18px}.about-copy{font-size:16px;line-height:1.75;color:var(--muted);margin:0 0 18px}.empty-state[role="alert"] p{max-width:620px}.empty-state[role="status"]{min-height:320px}
-@media(min-width:1200px){body.has-embed{padding-right:408px}.embed-dock{position:fixed;top:calc(var(--header-height) + 10px);right:24px;width:360px;max-width:none;margin:0;z-index:35;box-shadow:0 10px 40px #000a;max-height:calc(100vh - var(--header-height) - 20px);overflow:auto}body.has-embed .queue-panel{right:432px}body.has-embed .toast{left:calc(50% - 204px)}body.has-embed dialog[open]:not(:modal){left:calc(50% - 204px);max-width:calc(100vw - 456px)}}
+
+
+/* ===== Compact player in the header (v2) ===== */
+:root{--header-height:54px;--strip-height:0px}
+body.has-embed{--header-height:140px}
+.site-header{position:sticky;top:0;height:var(--header-height);gap:14px;padding:0}
+.site-header .wordmark>span{font-size:22px;line-height:1}
+.site-header .wordmark small,.header-edition{display:none}
+.listening-strip{position:static;height:auto;flex:1 1 auto;min-width:0;background:none;border:0;padding:0;margin:0;gap:6px;justify-content:flex-start}
+.listening-strip .live-mark{flex:none}
+.listening-strip .transport-icon{width:26px;height:26px;padding:0}
+.listening-strip .main-play{width:30px;height:30px;min-width:30px;padding:0}
+.listening-strip .transport-icon svg,.listening-strip .main-play svg{width:14px;height:14px}
+.now-track{min-width:0;flex:0 1 230px;line-height:1.2;margin:0 4px}
+.now-track strong,.now-track>span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.25;font-size:11px}
+.now-track>span{font-size:10px;color:var(--muted)}
+.strip-progress{flex:0 1 190px;min-width:0;gap:5px;font-size:9px}
+.strip-progress input[type=range]{min-width:0;height:12px}
+#duration{display:none}
+.strip-tools{flex:none;gap:2px}
+.strip-tools #player-shuffle,.strip-tools #player-repeat{display:none}
+.strip-tools .volume-control{width:70px}
+.strip-tools .volume-control input{width:48px}
+.header-actions{flex:none;margin-left:auto}
+.header-actions .icon-button{width:30px;height:30px}
+/* the embed lives in the header row itself, at its right end, so it never covers page content */
+.embed-dock{position:static;flex:none;width:200px;max-width:none;margin:0;z-index:auto;box-shadow:none;overflow:hidden;align-self:center}
+.embed-caption{flex-direction:row;align-items:center;justify-content:space-between;gap:8px;padding:2px 8px;font-size:9px;white-space:nowrap}
+.embed-caption>span:nth-child(2){display:none}
+.embed-caption #embed-provider{overflow:hidden;text-overflow:ellipsis}
+.embed-source{flex:none}.embed-source #embed-source-label{display:none}
+#media-container{min-height:112px;height:112px}
+#media-container iframe,#media-container iframe.soundcloud-embed{min-height:112px;height:112px}
+#media-container:has(.soundcloud-embed){min-height:112px}
+.main-nav{top:var(--header-height)}
+html{scroll-padding-top:130px}
+@media(max-width:900px){.strip-progress{flex-basis:120px}.strip-tools .volume-control{display:none}.now-track{flex-basis:150px}}
+@media(max-width:700px){
+  :root{--header-height:84px}
+  body.has-embed{--header-height:218px}
+  .site-header{display:grid;grid-template-columns:1fr auto;grid-template-areas:"mark fav" "strip strip" "dock dock";align-content:center;justify-items:stretch;row-gap:4px;column-gap:8px;padding:6px 0}
+  .site-header .wordmark{grid-area:mark}.header-actions{grid-area:fav}
+  .site-header .listening-strip{grid-area:strip;margin:0;padding:0}
+  .site-header .embed-dock{grid-area:dock;justify-self:end}
+  .site-header .wordmark>span{font-size:20px}
+  .now-track{flex:1 1 0}.strip-progress{display:none}
+}

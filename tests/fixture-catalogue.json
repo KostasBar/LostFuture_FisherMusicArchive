@@ -12,7 +12,6 @@
             { "title": "Audio One", "link": "assets/demo-1.wav", "demo": true },
             { "title": "Cloud Long", "link": "https://soundcloud.com/test-artist/long-track?si=abc&utm_source=clipboard#t=0:05" },
             { "title": "Tube Track", "link": "https://www.youtube.com/watch?v=_gjHmEUiaxo" },
-            { "title": "Spot Track", "link": "https://open.spotify.com/track/77cNhikwSwGJdls6slQy7k" },
             { "title": "Cloud Short", "link": "https://soundcloud.com/test-artist/short-track" },
             { "title": "Cloud Missing", "link": "https://soundcloud.com/test-artist/unavailable-track" },
             { "title": "Audio Two", "link": "assets/demo-2.wav", "demo": true },

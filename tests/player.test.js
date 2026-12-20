@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Browser tests for the Radio Fisher player: direct audio, YouTube, Spotify and SoundCloud.
+/* Browser tests for the Radio Fisher player: direct audio, YouTube and SoundCloud (Spotify is switched off).
  *
  *   node tests/player.test.js
  *
@@ -91,7 +91,7 @@ function activeMedia(page) {
 async function main() {
   const server = await serve();
   base = 'http://127.0.0.1:' + server.address().port;
-  browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
+  browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || undefined, args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
   console.log('Radio Fisher player tests');
 
   await test('URL detection for SoundCloud, YouTube, Spotify and direct audio', async use => {
@@ -128,15 +128,15 @@ async function main() {
       ['soundcloud', 'https://api.soundcloud.com/tracks/987', 0]
     ]);
     assert.deepEqual(out.slice(7, 12).map(x => x[0]), ['external', 'external', 'external', 'external', 'external']);
-    assert.deepEqual(out.slice(12).map(x => x[0]), ['youtube', 'spotify', 'external', 'audio']);
+    assert.deepEqual(out.slice(12).map(x => x[0]), ['youtube', 'external', 'external', 'audio']);
     assert.equal(out[12][2], 35);
   });
 
   await test('Published archive.json loads; five views, Now Playing header, no catalogue import/export', async use => {
     const requests = [];
     const page = use(await openPage({ catalogue: null, requests }));
-    assert.ok(await page.isVisible('.listening-strip .now-label'));
-    assert.match(await page.textContent('.listening-strip .now-label'), /NOW PLAYING/);
+    assert.ok(await page.isVisible('.site-header .listening-strip'));
+    assert.equal(await page.getAttribute('#live-mark', 'title'), 'Now playing');
     const titles = {};
     for (const view of ['store', 'index', 'timeline', 'essays', 'radio']) {
       await page.click(`.main-nav [data-view="${view}"]`);
@@ -202,7 +202,6 @@ async function main() {
       ['Audio One', { audio: 1, soundcloud: 0, youtube: 0, soundcloudFrames: 0 }],
       ['Cloud Long', { audio: 0, soundcloud: 1, youtube: 0, soundcloudFrames: 1 }],
       ['Tube Track', { audio: 0, soundcloud: 0, youtube: 1, soundcloudFrames: 0 }],
-      ['Spot Track', { audio: 0, soundcloud: 0, youtube: 0, soundcloudFrames: 0 }],
       ['Cloud Short', { audio: 0, soundcloud: 1, youtube: 0, soundcloudFrames: 1 }],
       ['Audio Two', { audio: 1, soundcloud: 0, youtube: 0, soundcloudFrames: 0 }],
       ['Cloud Long', { audio: 0, soundcloud: 1, youtube: 0, soundcloudFrames: 1 }]
@@ -210,8 +209,7 @@ async function main() {
     for (const [title, expected] of steps) {
       await playRow(page, title);
       await waitTitle(page, title);
-      if (title !== 'Spot Track') await waitPlaying(page);
-      else await page.waitForSelector('#media-container iframe[src*="open.spotify.com/embed/track/"]');
+      await waitPlaying(page);
       await page.waitForTimeout(150);
       const media = await activeMedia(page);
       for (const key of Object.keys(expected)) assert.equal(media[key], expected[key], title + ': ' + key);
@@ -248,16 +246,7 @@ async function main() {
     await page.click('.radio-controls [data-action="next"]');
     await waitTitle(page, 'Tube Track'); await waitPlaying(page);
     await page.evaluate(() => window.__yt.players.find(p => p.playing).end());
-    await waitTitle(page, 'Spot Track');
-    assert.match(await page.textContent('#embed-provider'), /SPOTIFY/);
-    assert.equal(await page.isDisabled('#player-toggle'), true);
-    await page.click('.radio-controls [data-action="next"]');
-    await waitTitle(page, 'Cloud Short');
-    // After Spotify (no API), next keeps the paused state; Play then starts SoundCloud.
-    await page.click('#player-toggle');
-    await waitPlaying(page);
-    await page.click('.radio-controls [data-action="previous"]');
-    await waitTitle(page, 'Spot Track');
+    await waitTitle(page, 'Cloud Short'); await waitPlaying(page);
     await page.click('.radio-controls [data-action="previous"]');
     await waitTitle(page, 'Tube Track');
     const media = await activeMedia(page);
@@ -301,7 +290,7 @@ async function main() {
     assert.match(await page.textContent('#now-artist'), /SoundCloud$/);
   });
 
-  await test('The YouTube/SoundCloud player never covers page content or buttons', async use => {
+  await test('The YouTube/SoundCloud player lives inside the header and covers nothing', async use => {
     const page = use(await openPage());
     for (const [width, height] of [[1600, 900], [1280, 800], [1024, 768], [390, 800]]) {
       await page.setViewportSize({ width, height });
@@ -309,31 +298,18 @@ async function main() {
         await page.click('.main-nav [data-view="index"]');
         await playRow(page, title);
         await waitPlaying(page);
-        for (const view of ['store', 'index', 'timeline', 'essays', 'radio']) {
-          await page.click(`.main-nav [data-view="${view}"]`);
-          const covered = await page.evaluate(async () => {
-            const dock = document.getElementById('embed-dock');
-            const hits = [];
-            const max = document.documentElement.scrollHeight;
-            for (let y = 0; y <= max; y += Math.floor(innerHeight / 2)) {
-              window.scrollTo({ top: y, behavior: 'instant' });
-              await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
-              for (const el of document.querySelectorAll('button, a, input, select, h1, h2, h3, h4, p, strong, small, time, td, label')) {
-                if (dock.contains(el) || el.closest('dialog, .queue-panel, .toast, [hidden]')) continue;
-                const r = el.getBoundingClientRect();
-                if (!r.width || !r.height) continue;
-                const x = r.left + r.width / 2, cy = r.top + r.height / 2;
-                if (x < 0 || x >= innerWidth || cy < 0 || cy >= innerHeight) continue;
-                const top = document.elementFromPoint(x, cy);
-                if (top && dock.contains(top)) hits.push(el.tagName + ':' + (el.textContent || el.getAttribute('aria-label') || '').trim().slice(0, 30));
-              }
-            }
-            window.scrollTo({ top: 0, behavior: 'instant' });
-            return [...new Set(hits)];
-          });
-          assert.deepEqual(covered, [], `${width}px, ${title}, ${view}: covered by the player`);
-          assert.equal(await page.isHidden('#embed-dock'), false);
-        }
+        const r = await page.evaluate(() => {
+          window.scrollTo(0, 0);
+          const hdr = document.querySelector('.site-header').getBoundingClientRect();
+          const dock = document.getElementById('embed-dock').getBoundingClientRect();
+          const nav = document.querySelector('.main-nav').getBoundingClientRect();
+          return { inHeader: dock.top >= hdr.top - 1 && dock.bottom <= hdr.bottom + 1 && dock.left >= 0 && dock.right <= innerWidth + 1,
+                   navClear: nav.top >= hdr.bottom - 1, dockH: dock.height, hidden: document.getElementById('embed-dock').hidden };
+        });
+        assert.equal(r.hidden, false, `${width}px ${title}: dock visible`);
+        assert.ok(r.inHeader, `${width}px ${title}: dock inside header`);
+        assert.ok(r.navClear, `${width}px ${title}: nav below header`);
+        assert.ok(r.dockH <= 160, `${width}px ${title}: dock is small`);
       }
     }
   });

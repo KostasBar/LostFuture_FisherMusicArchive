@@ -380,11 +380,14 @@
     return match ? (Number(match[1] || 0) * 3600 + Number(match[2] || 0) * 60 + Number(match[3] || 0)) : 0;
   }
 
+  // Spotify is switched off for now. Set to true to play open.spotify.com links again.
+  var ENABLE_SPOTIFY = false;
+
   function sourceFor(track) {
     var raw = String(track && track.link || '').trim();
     if (!raw) return { type: 'missing' };
     if (/^data:audio\/[a-zA-Z0-9.+-]+(?:;[^,]*)?,/i.test(raw)) return { type: 'audio', url: raw };
-    if (/^spotify:(track|album|playlist):([A-Za-z0-9]+)$/.test(raw)) {
+    if (ENABLE_SPOTIFY && /^spotify:(track|album|playlist):([A-Za-z0-9]+)$/.test(raw)) {
       var parts = raw.split(':');
       return { type: 'spotify', kind: parts[1], id: parts[2], url: 'https://open.spotify.com/' + parts[1] + '/' + parts[2] };
     }
@@ -407,7 +410,7 @@
       return { type: 'youtube', id: id, url: 'https://www.youtube.com/watch?v=' + id,
         start: secondsFrom(url.searchParams.get('start') || url.searchParams.get('t') || hash.get('t')) };
     }
-    if (host === 'open.spotify.com') {
+    if (ENABLE_SPOTIFY && host === 'open.spotify.com') {
       var pathParts = url.pathname.split('/').filter(Boolean);
       if (pathParts[0] && /^intl-/.test(pathParts[0])) pathParts.shift();
       if (pathParts[0] === 'embed') pathParts.shift();
@@ -1500,7 +1503,7 @@
     // On narrow screens the player sits in the page below the navigation. After a click, scroll to it if it is out of view.
     requestAnimationFrame(()=>{
       const dock=$('embed-dock');
-      if(dock.hidden || window.matchMedia('(min-width:1200px)').matches) return;
+      return; if(dock.hidden) return; // the embed is fixed under the header, nothing to scroll to
       const box=dock.getBoundingClientRect();
       const stickyBottom=$('main').closest('.app-shell').querySelector('.main-nav').getBoundingClientRect().bottom;
       if(box.top < stickyBottom || box.bottom > window.innerHeight) dock.scrollIntoView({block:'start',behavior:'smooth'});
