@@ -1030,20 +1030,13 @@
           "genre": "Synth-pop",
           "themes": [],
           "album": {
-            "title": "",
-            "year": null,
+            "title": "Gold",
+            "year": 2013,
             "image": "",
             "genre": "",
             "themes": []
           },
-          "songs": [
-            {
-              "title": "Gold",
-              "link": "",
-              "year": null,
-              "lyrics_link": ""
-            }
-          ]
+          "songs": []
         },
         {
           "artist": "Orchestral Manoeuvres in the Dark",
@@ -1758,7 +1751,7 @@
             {
               "title": "Play Hard",
               "link": "https://www.youtube.com/watch?v=5dbEhBKGOtY",
-              "year": null,
+              "year": 2013,
               "lyrics_link": "",
               "image": "https://i.ytimg.com/vi/5dbEhBKGOtY/mqdefault.jpg"
             }
@@ -3165,9 +3158,9 @@
           "genre": "Detroit techno",
           "themes": [],
           "album": {
-            "title": "",
-            "year": null,
-            "image": "",
+            "title": "Electronic Warfare",
+            "year": 1995,
+            "image": "https://i.ytimg.com/vi/Fwc081G5-FM/mqdefault.jpg",
             "genre": "",
             "themes": []
           },
@@ -3175,7 +3168,7 @@
             {
               "title": "Electronic Warfare",
               "link": "https://www.youtube.com/watch?v=Fwc081G5-FM",
-              "year": null,
+              "year": 1995,
               "lyrics_link": "",
               "image": "https://i.ytimg.com/vi/Fwc081G5-FM/mqdefault.jpg"
             }
