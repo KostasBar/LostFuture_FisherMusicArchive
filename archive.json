@@ -1,7 +1,7 @@
 {
-  "demo": true,
+  "demo": false,
   "title": "FISHER / LOST FUTURES — A Musical Archive",
-  "description": "Δοκιμαστική έκδοση εμφάνισης και λειτουργιών. Οι 9 καλλιτέχνες, οι 9 δίσκοι, τα 16 κομμάτια και οι συνδέσεις με τα κείμενα είναι φανταστικά. Τέσσερα πρωτότυπα instrumental δείγματα επαναχρησιμοποιούνται στις εγγραφές. Οι τίτλοι των 22 κειμένων λειτουργούν ως δομή πλοήγησης.",
+  "description": "Αποδελτίωση των αναφορών σε μουσική, ταινίες και σειρές στα 22 κείμενα του «Η ακύρωση του μέλλοντος» (Αντίποδες). Χωρίς links· μόνο metadata.",
   "essays": [
     {
       "essay": "Η αργή ακύρωση του μέλλοντος",
@@ -299,6 +299,257 @@
       ]
     },
     {
+      "essay": "Η ιδιωτικοποίηση του άγχους",
+      "english_title": "The Privatisation of Stress",
+      "source": "Soundings, 48, 2011",
+      "section": "Δυσφορία",
+      "note": "Καμία μουσική αναφορά. Μόνο ταινία και τηλεοπτικές εκπομπές.",
+      "music": [
+        {
+          "artist": "-",
+          "genre": "Ταινία",
+          "themes": [],
+          "note": "Αντιπαράθεση: ο «θάνατος» της μπαλαρίνας από την έκσταση του χορού vs το banal άγχος των email.",
+          "album": {
+            "title": "",
+            "year": 1948,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "The Red Shoes - Film intro",
+              "link": "",
+              "year": 1948,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Σειρά/TV",
+          "themes": [],
+          "note": "Παράδειγμα τηλεόρασης «ψυχικής επιχειρηματικότητας»: το πρόβλημα είναι μέσα σου.",
+          "album": {
+            "title": "",
+            "year": 2007,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Mary, Queen of Shops - TV intro",
+              "link": "",
+              "year": 2007,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Σειρά/TV",
+          "themes": [],
+          "note": "Μαζί με το Mary, Queen of Shops· ίδιο μήνυμα αυτο-επανεφεύρεσης.",
+          "album": {
+            "title": "",
+            "year": 2010,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "The Fairy Jobmother - TV intro",
+              "link": "",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Σειρά/TV",
+          "themes": [],
+          "note": "Το πιο γνωστό παράδειγμα self-help ιδεολογίας στην τηλεόραση.",
+          "album": {
+            "title": "",
+            "year": 1986,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "The Oprah Winfrey Show - TV intro",
+              "link": "",
+              "year": 1986,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "essay": "Κυριολεκτικά άχρηστος",
+      "english_title": "Good For Nothing",
+      "source": "The Occupied Times, 19.3.2014",
+      "section": "Δυσφορία",
+      "note": "Καμία αναφορά σε μουσική, ταινία ή σειρά (μόνο γενικά «ειδικοί» του reality TV).",
+      "music": []
+    },
+    {
+      "essay": "Κανείς δεν βαριέται, όλα είναι βαρετά",
+      "english_title": "No One is Bored, Everything is Boring",
+      "source": "The Visual Artists' News Sheet, 21.7.2014",
+      "section": "Δυσφορία",
+      "note": "Δεν κατονομάζεται καλλιτέχνης. Γενική αναφορά στο punk ως κουλτούρα που έκανε την πλήξη πρόκληση.",
+      "music": []
+    },
+    {
+      "essay": "Αντι-ψυχοθεραπεία",
+      "english_title": "Anti-Therapy",
+      "source": "Zonen der Selbstoptimierung: Berichte aus der Leistungsgesellschaft, 2016",
+      "section": "Δυσφορία",
+      "note": "Το κείμενο δεν βρέθηκε ελεύθερα online. Οι αναφορές δεν έχουν καταγραφεί· χρειάζεται έλεγχος στο βιβλίο.",
+      "music": []
+    },
+    {
+      "essay": "Βάσανα με χαμόγελο",
+      "english_title": "Suffering with a Smile",
+      "source": "The Occupied Times, 22.6.2013",
+      "section": "Δυσφορία",
+      "note": "Καμία μουσική αναφορά. Δύο ταινίες.",
+      "music": [
+        {
+          "artist": "-",
+          "genre": "Ταινία",
+          "themes": [],
+          "note": "Παραλληλισμός με την αναζήτηση τρόπων να «κερδίσουμε» χρόνο (λιγότερος ύπνος, δουλειά στη μετακίνηση).",
+          "album": {
+            "title": "",
+            "year": 2011,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Limitless - Film intro",
+              "link": "",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Ταινία",
+          "themes": [],
+          "note": "Σχόλιο χαρακτήρα για το γιατί η Tyrell Corporation έφτιαξε replicants (μέσω του σίκουελ-μυθιστορήματος του K.W. Jeter).",
+          "album": {
+            "title": "",
+            "year": 1982,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Blade Runner - Film intro",
+              "link": "",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "essay": "Αισθητική φτώχεια",
+      "english_title": "Aesthetic Poverty",
+      "source": "The Visual Artists' News Sheet, 2011",
+      "section": "Δυσφορία",
+      "note": "Καμία αναφορά σε μουσική, ταινία ή σειρά. Διαβάστηκε από αναδημοσίευση (markfisherreblog).",
+      "music": []
+    },
+    {
+      "essay": "Φόβος και δυστυχία στη νεοφιλελεύθερη Βρετανία",
+      "english_title": "Fear and Misery in Neoliberal Britain",
+      "source": "k-punk, 18.11.2010",
+      "section": "Δυσφορία",
+      "note": "Καμία μουσική αναφορά. Μία κινηματογραφική υπαινικτική αναφορά (και το «Liberty City» του GTA IV, που δεν μπήκε).",
+      "music": [
+        {
+          "artist": "-",
+          "genre": "Ταινία",
+          "themes": [],
+          "note": "Υπαινιγμός: το κέντρο της επαρχιακής πόλης τη νύχτα. Ο τίτλος δεν κατονομάζεται ρητά.",
+          "album": {
+            "title": "",
+            "year": 1968,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Night of the Living Dead - Film intro",
+              "link": "",
+              "year": 1968,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "essay": "Πραγματικές αφαιρέσεις: Η εφαρμογή της θεωρίας στον σύγχρονο κόσμο",
+      "english_title": "Real Abstractions: The Application of Theory in the Modern World",
+      "source": "Frieze, 125, 2009",
+      "section": "Κουλτούρα",
+      "note": "Ξεκινά από συμπόσιο για dance music και θεωρία (UEL).",
+      "music": [
+        {
+          "artist": "Burial",
+          "genre": "Dubstep",
+          "themes": [],
+          "note": "Ο «απρόσωπος» μουσικός που αποκάλυψαν τα ταμπλόιντ· παράδειγμα ψυχοβιογραφικής αναγωγής.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        }
+      ]
+    },
+    {
       "essay": "Με άδειο ντεπόζιτο",
       "english_title": "Running on Empty",
       "source": "",
@@ -333,46 +584,936 @@
     },
     {
       "essay": "Άλλος ένας γκρίζος κόσμος: Η στοιχειοντολογία των πάρτι",
-      "english_title": "Another Grey World: Darkstar, James Blake, Kanye West, Drake and ‘Party Hauntology’",
-      "source": "",
+      "english_title": "Another Grey World: Darkstar, James Blake, Kanye West, Drake & Party Hauntology",
+      "source": "Ghosts of My Life: Writings on Depression, Hauntology and Lost Futures, 2014",
       "section": "Κουλτούρα",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "note": "Διαβάστηκε από αντίγραφο του κεφαλαίου (xenogothic.com). Αναφέρονται επίσης ο παραγωγός Martin Hannett και η Hyperdub, από την οποία απομακρύνθηκαν οι Darkstar.",
       "music": [
         {
-          "artist": "Peripheral Weather",
-          "genre": "Electronic",
+          "artist": "Darkstar",
+          "genre": "Electronic / Post-dubstep",
           "themes": [
             "Hauntology",
             "Lost futures"
           ],
-          "note": "Φανταστική εγγραφή · Βροχή στο τζάμι του τελευταίου λεωφορείου. Η πόλη συνεχίζει χωρίς εμάς.",
+          "note": "Κεντρικό θέμα: το North ως «άλλος ένας γκρίζος κόσμος» μετά την κρίση του 2008.",
           "album": {
-            "title": "Night Service",
+            "title": "North",
             "year": 2010,
-            "image": "atlas:6",
-            "genre": "Electronic",
-            "themes": [
-              "Hauntology",
-              "Lost futures"
-            ],
-            "note": "Φανταστική εγγραφή · Βροχή στο τζάμι του τελευταίου λεωφορείου. Η πόλη συνεχίζει χωρίς εμάς."
+            "image": "",
+            "genre": "Electronic / Post-dubstep",
+            "themes": [],
+            "note": ""
           },
           "songs": [
             {
-              "title": "Rain on Channel Four",
-              "link": "assets/demo-4.wav",
+              "title": "Gold",
+              "link": "",
               "year": 2010,
               "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 04/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
+              "note": "Διασκευή του κομματιού των Human League.",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Darkstar",
+          "genre": "Electronic / Post-dubstep",
+          "themes": [],
+          "note": "Παλαιότερο single τους στη Hyperdub.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Aidy's Girl Is a Computer",
+              "link": "",
+              "year": 2009,
+              "lyrics_link": "",
+              "note": "Single (Hyperdub).",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Brian Eno",
+          "genre": "Ambient / Art rock",
+          "themes": [],
+          "note": "Το North σαν το καταπράσινο δάσος του Another Green World έγινε στάχτη.",
+          "album": {
+            "title": "Another Green World",
+            "year": 1975,
+            "image": "",
+            "genre": "Ambient / Art rock",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Joy Division",
+          "genre": "Post-punk",
+          "themes": [],
+          "note": "Σύγκριση με τον ψυχρό κόσμο των Unknown Pleasures / Closer.",
+          "album": {
+            "title": "Unknown Pleasures",
+            "year": 1979,
+            "image": "",
+            "genre": "Post-punk",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Joy Division",
+          "genre": "Post-punk",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Closer",
+            "year": 1980,
+            "image": "",
+            "genre": "Post-punk",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Joy Division",
+          "genre": "Post-punk",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Atmosphere",
+              "link": "",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "Single.",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Cure",
+          "genre": "Post-punk / Gothic rock",
+          "themes": [],
+          "note": "Το γκρίζο της πρώιμης τριλογίας τους.",
+          "album": {
+            "title": "Faith",
+            "year": 1981,
+            "image": "",
+            "genre": "Post-punk / Gothic rock",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "All Cats Are Grey",
+              "link": "",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Cure",
+          "genre": "Post-punk / Gothic rock",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Seventeen Seconds",
+            "year": 1980,
+            "image": "",
+            "genre": "Post-punk / Gothic rock",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "The Cure",
+          "genre": "Post-punk / Gothic rock",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Pornography",
+            "year": 1982,
+            "image": "",
+            "genre": "Post-punk / Gothic rock",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Radiohead",
+          "genre": "Alternative rock",
+          "themes": [],
+          "note": "Τους άκουγαν οι Darkstar στην ηχογράφηση του North.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Burial",
+          "genre": "Dubstep",
+          "themes": [],
+          "note": "Επιρροή σε Darkstar και James Blake· η «κρυφή θλίψη» πίσω από την ευφορία.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "The Human League",
+          "genre": "Synth-pop",
+          "themes": [],
+          "note": "Το πρωτότυπο «Gold» που διασκεύασαν οι Darkstar.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Gold",
+              "link": "",
+              "year": null,
+              "lyrics_link": "",
+              "note": "Άλμπουμ/έτος του πρωτότυπου να επιβεβαιωθούν.",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Orchestral Manoeuvres in the Dark",
+          "genre": "Synth-pop",
+          "themes": [],
+          "note": "Το πρώτο τους άλμπουμ το άκουγαν οι Darkstar στην ηχογράφηση.",
+          "album": {
+            "title": "Orchestral Manoeuvres in the Dark",
+            "year": 1980,
+            "image": "",
+            "genre": "Synth-pop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "New Order",
+          "genre": "Synth-pop / Post-punk",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Movement",
+            "year": 1981,
+            "image": "",
+            "genre": "Synth-pop / Post-punk",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "New Order",
+          "genre": "Synth-pop / Post-punk",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Power, Corruption & Lies",
+            "year": 1983,
+            "image": "",
+            "genre": "Synth-pop / Post-punk",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "New Order",
+          "genre": "Synth-pop / Post-punk",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Blue Monday",
+              "link": "",
+              "year": 1983,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
             },
             {
-              "title": "Last Bus, First Light",
-              "link": "assets/demo-4.wav",
+              "title": "In a Lonely Place",
+              "link": "",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "B-side του «Ceremony».",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Kanye West",
+          "genre": "Hip hop / R&B",
+          "themes": [],
+          "note": "Το North μοιάζει με το 808s χωρίς τη γυαλάδα· ο Kanye θαυμαστής του Blake.",
+          "album": {
+            "title": "808s & Heartbreak",
+            "year": 2008,
+            "image": "",
+            "genre": "Hip hop / R&B",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Say You Will",
+              "link": "",
+              "year": 2008,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Pinocchio Story",
+              "link": "",
+              "year": 2008,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Kanye West",
+          "genre": "Hip hop",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "My Beautiful Dark Twisted Fantasy",
+            "year": 2010,
+            "image": "",
+            "genre": "Hip hop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Drake",
+          "genre": "Hip hop / R&B",
+          "themes": [],
+          "note": "Η μελαγχολία μέσα στο ίδιο το πάρτι.",
+          "album": {
+            "title": "Take Care",
+            "year": 2011,
+            "image": "",
+            "genre": "Hip hop / R&B",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Marvin's Room",
+              "link": "",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "James Blake",
+          "genre": "Electronic / Post-dubstep",
+          "themes": [],
+          "note": "Η μετάβαση από το dubstep στο τραγούδι.",
+          "album": {
+            "title": "James Blake",
+            "year": 2011,
+            "image": "",
+            "genre": "Electronic / Post-dubstep",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "James Blake",
+          "genre": "Electronic / Post-dubstep",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Overgrown",
+            "year": 2013,
+            "image": "",
+            "genre": "Electronic / Post-dubstep",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "James Blake",
+          "genre": "Electronic / Post-dubstep",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Klavierwerke (EP)",
+            "year": 2010,
+            "image": "",
+            "genre": "Electronic / Post-dubstep",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "I Only Know (What I Know Now)",
+              "link": "",
               "year": 2010,
               "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 04/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Cher",
+          "genre": "Pop",
+          "themes": [],
+          "note": "Εκλαΐκευσε το Auto-Tune ως εφέ.",
+          "album": {
+            "title": "Believe",
+            "year": 1998,
+            "image": "",
+            "genre": "Pop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Believe",
+              "link": "",
+              "year": 1998,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Britney Spears",
+          "genre": "Pop",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Blackout",
+            "year": 2007,
+            "image": "",
+            "genre": "Pop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Piece of Me",
+              "link": "",
+              "year": 2007,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Suicide",
+          "genre": "Synth-punk",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Suicide",
+            "year": 1977,
+            "image": "",
+            "genre": "Synth-punk",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Frankie Teardrop",
+              "link": "",
+              "year": 1977,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Steve Winwood",
+          "genre": "Rock / Soul",
+          "themes": [],
+          "note": "Σύγκριση με τον ήχο του Blake.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Swans",
+          "genre": "No wave / Post-punk",
+          "themes": [],
+          "note": "«Πρώιμοι Swans» ως σύγκριση για ένα επιβραδυμένο κομμάτι.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Katy Perry",
+          "genre": "Pop",
+          "themes": [],
+          "note": "Club pop της εποχής.",
+          "album": {
+            "title": "Teenage Dream",
+            "year": 2010,
+            "image": "",
+            "genre": "Pop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Last Friday Night (T.G.I.F.)",
+              "link": "",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "David Guetta",
+          "genre": "EDM",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Play Hard",
+              "link": "",
+              "year": null,
+              "lyrics_link": "",
+              "note": "Έτος/άλμπουμ να επιβεβαιωθούν.",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Kaoma",
+          "genre": "Lambada / Latin pop",
+          "themes": [],
+          "note": "Δείγμα στο «On the Floor».",
+          "album": {
+            "title": "Worldbeat",
+            "year": 1989,
+            "image": "",
+            "genre": "Lambada / Latin pop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Lambada",
+              "link": "",
+              "year": 1989,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Jennifer Lopez",
+          "genre": "Pop / Dance",
+          "themes": [],
+          "note": "Sample της «Lambada».",
+          "album": {
+            "title": "Love?",
+            "year": 2011,
+            "image": "",
+            "genre": "Pop / Dance",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "On the Floor",
+              "link": "",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Black Eyed Peas",
+          "genre": "Pop / Hip hop",
+          "themes": [],
+          "note": "Club pop με Auto-Tune.",
+          "album": {
+            "title": "The E.N.D.",
+            "year": 2009,
+            "image": "",
+            "genre": "Pop / Hip hop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "I Gotta Feeling",
+              "link": "",
+              "year": 2009,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Black Eyed Peas",
+          "genre": "Pop / Hip hop",
+          "themes": [],
+          "note": "Sample του «(I've Had) The Time of My Life».",
+          "album": {
+            "title": "The Beginning",
+            "year": 2010,
+            "image": "",
+            "genre": "Pop / Hip hop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "The Time (Dirty Bit)",
+              "link": "",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "will.i.am",
+          "genre": "Pop / Hip hop",
+          "themes": [],
+          "note": "Ως παραγωγός club pop και χρήστης Auto-Tune.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Jay-Z & Alicia Keys",
+          "genre": "Hip hop",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "The Blueprint 3",
+            "year": 2009,
+            "image": "",
+            "genre": "Hip hop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Empire State of Mind",
+              "link": "",
+              "year": 2009,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Kesha",
+          "genre": "Pop",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Animal",
+            "year": 2010,
+            "image": "",
+            "genre": "Pop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Tik Tok",
+              "link": "",
+              "year": 2009,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Flo Rida",
+          "genre": "Hip hop / Dance",
+          "themes": [],
+          "note": "Στο κείμενο με τον στίχο του ρεφρέν· επίσημος τίτλος «Club Can't Handle Me».",
+          "album": {
+            "title": "Only One Flo (Part 1)",
+            "year": 2010,
+            "image": "",
+            "genre": "Hip hop / Dance",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Club Can't Handle Me",
+              "link": "",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Pitbull",
+          "genre": "Pop / Hip hop",
+          "themes": [],
+          "note": "Ανάμεσα στους παραγωγούς club pop.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Calvin Harris",
+          "genre": "EDM",
+          "themes": [],
+          "note": "Ανάμεσα στους παραγωγούς club pop.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Lady Gaga & Beyoncé",
+          "genre": "Pop",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "The Fame Monster",
+            "year": 2009,
+            "image": "",
+            "genre": "Pop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Telephone",
+              "link": "",
+              "year": 2009,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Bill Medley & Jennifer Warnes",
+          "genre": "Pop",
+          "themes": [],
+          "note": "Από το Dirty Dancing· sample στο «The Time (Dirty Bit)».",
+          "album": {
+            "title": "Dirty Dancing (soundtrack)",
+            "year": 1987,
+            "image": "",
+            "genre": "Pop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "(I've Had) The Time of My Life",
+              "link": "",
+              "year": 1987,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Sparky's Magic Piano",
+          "genre": "Παιδικός δίσκος",
+          "themes": [],
+          "note": "Αναλογία για τη «μηχανική μελαγχολία». Ταύτιση: ο παιδικός δίσκος του 1947.",
+          "album": {
+            "title": "",
+            "year": 1947,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "-",
+          "genre": "Ταινία",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "",
+            "year": 2001,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "A.I. Artificial Intelligence - Film intro",
+              "link": "",
+              "year": 2001,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Ταινία",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "",
+            "year": 2010,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Inception - Film intro",
+              "link": "",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Ταινία",
+          "themes": [],
+          "note": "Υπαινιγμός μέσω της «Gold Room του Overlook Hotel»· ο τίτλος δεν κατονομάζεται.",
+          "album": {
+            "title": "",
+            "year": 1980,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "The Shining - Film intro",
+              "link": "",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
             }
           ]
         }
@@ -381,84 +1522,414 @@
     {
       "essay": "Η φτώχεια σκοτώνει τον έρωτα",
       "english_title": "No Romance Without Finance",
-      "source": "",
+      "source": "Bamn, 9.11.2015",
       "section": "Κουλτούρα",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "note": "Αναφέρονται και τα είδη disco, house, techno, rave, garage, gangster rap.",
       "music": [
         {
-          "artist": "The Unoccupied Rooms",
-          "genre": "Ambient",
+          "artist": "Gwen Guthrie",
+          "genre": "R&B / Boogie",
           "themes": [
-            "Class",
-            "Lost futures"
+            "Class"
           ],
-          "note": "Φανταστική εγγραφή · Άδειο δωμάτιο μετά τη δουλειά. Το φως μένει για λίγο ακόμη.",
+          "note": "Κεντρικό παράδειγμα: τραγούδι για την ανάγκη ασφάλειας μέσα στην αβεβαιότητα.",
           "album": {
-            "title": "A Room After Work",
-            "year": 2006,
-            "image": "atlas:4",
-            "genre": "Ambient",
-            "themes": [
-              "Class",
-              "Lost futures"
-            ],
-            "note": "Φανταστική εγγραφή · Άδειο δωμάτιο μετά τη δουλειά. Το φως μένει για λίγο ακόμη."
+            "title": "Good to Go Lover",
+            "year": 1986,
+            "image": "",
+            "genre": "R&B / Boogie",
+            "themes": [],
+            "note": ""
           },
           "songs": [
             {
-              "title": "Doorway at 18:07",
-              "link": "assets/demo-1.wav",
-              "year": 2006,
+              "title": "Ain't Nothin' Goin' On but the Rent",
+              "link": "",
+              "year": 1986,
               "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 01/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
+              "note": "",
+              "demo": false
             }
           ]
+        },
+        {
+          "artist": "TLC",
+          "genre": "R&B",
+          "themes": [],
+          "note": "Ανεξάρτητες οικονομικά γυναίκες κρίνουν άνεργους άντρες· ο Fisher το υπερασπίζεται.",
+          "album": {
+            "title": "FanMail",
+            "year": 1999,
+            "image": "",
+            "genre": "R&B",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "No Scrubs",
+              "link": "",
+              "year": 1999,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Destiny's Child",
+          "genre": "R&B",
+          "themes": [],
+          "note": "Μαζί με το «No Scrubs».",
+          "album": {
+            "title": "The Writing's on the Wall",
+            "year": 1999,
+            "image": "",
+            "genre": "R&B",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Bills, Bills, Bills",
+              "link": "",
+              "year": 1999,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The O'Jays",
+          "genre": "Soul",
+          "themes": [],
+          "note": "Μέσω Peter Shapiro: η νέα διάθεση καχυποψίας των early '70s.",
+          "album": {
+            "title": "Back Stabbers",
+            "year": 1972,
+            "image": "",
+            "genre": "Soul",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Back Stabbers",
+              "link": "",
+              "year": 1972,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Undisputed Truth",
+          "genre": "Psychedelic soul",
+          "themes": [],
+          "note": "Μέσω Shapiro, για την εικόνα του smiley. (Στο κείμενο: «Undisputable Truth».)",
+          "album": {
+            "title": "The Undisputed Truth",
+            "year": 1971,
+            "image": "",
+            "genre": "Psychedelic soul",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Smiling Faces Sometimes",
+              "link": "",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Sly & The Family Stone",
+          "genre": "Funk / Soul",
+          "themes": [],
+          "note": "Μέσω Greil Marcus: το τέλος της αισιοδοξίας των '60s.",
+          "album": {
+            "title": "There's a Riot Goin' On",
+            "year": 1971,
+            "image": "",
+            "genre": "Funk / Soul",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "(You Caught Me) Smilin'",
+              "link": "",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Temptations",
+          "genre": "Soul / Psychedelic soul",
+          "themes": [],
+          "note": "Μέσω Marcus: η πικρή, παρανοϊκή στιγμή των early '70s.",
+          "album": {
+            "title": "All Directions",
+            "year": 1972,
+            "image": "",
+            "genre": "Soul / Psychedelic soul",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Papa Was a Rollin' Stone",
+              "link": "",
+              "year": 1972,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Chic",
+          "genre": "Disco",
+          "themes": [],
+          "note": "Ο Nile Rodgers, βασικός παραγωγός και πρώην έφηβος Black Panther.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Miles Davis",
+          "genre": "Jazz",
+          "themes": [],
+          "note": "Ο Stuart Hall συνεπαρμένος από τον Davis τη δεκαετία του '50.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "2Pac",
+          "genre": "Hip hop / Gangster rap",
+          "themes": [],
+          "note": "Πλούσιοι, επιτυχημένοι, κι όμως δολοφονήθηκαν.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "The Notorious B.I.G.",
+          "genre": "Hip hop / Gangster rap",
+          "themes": [],
+          "note": "Μαζί με τον Tupac (στο κείμενο: «Biggie Smalls»).",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
         }
       ]
     },
     {
       "essay": "Είναι η ποπ νεκροζώντανη;",
       "english_title": "Is Pop Undead?",
-      "source": "",
+      "source": "k-punk, 31.1.2006",
       "section": "Κουλτούρα",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "note": "Αναφέρονται New Pop, indie, grime, hip hop, R&B. Οι δύο υπότιτλοι είναι στίχοι χωρίς απόδοση στο κείμενο· η ταύτιση έγινε από αναζήτηση στίχων.",
       "music": [
         {
-          "artist": "Civic Interference",
-          "genre": "Dub",
-          "themes": [
-            "Hauntology",
-            "Time"
-          ],
-          "note": "Φανταστική εγγραφή · Η ηχώ επιστρέφει με καθυστέρηση, λίγο πιο φθαρμένη κάθε φορά.",
+          "artist": "Arctic Monkeys",
+          "genre": "Indie rock",
+          "themes": [],
+          "note": "Το «ταχύτερα πουλημένο ντεμπούτο» και η κατάταξη του NME. Ο τίτλος δεν δίνεται· ταύτιση: το ντεμπούτο.",
           "album": {
-            "title": "Permanent Delay",
-            "year": 1995,
-            "image": "atlas:3",
-            "genre": "Dub",
-            "themes": [
-              "Hauntology",
-              "Time"
-            ],
-            "note": "Φανταστική εγγραφή · Η ηχώ επιστρέφει με καθυστέρηση, λίγο πιο φθαρμένη κάθε φορά."
+            "title": "Whatever People Say I Am, That's What I'm Not",
+            "year": 2006,
+            "image": "",
+            "genre": "Indie rock",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "James Blunt",
+          "genre": "Pop / Soft rock",
+          "themes": [],
+          "note": "Παράδειγμα της «Νέας Αυθεντικότητας».",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Coldplay",
+          "genre": "Alternative rock",
+          "themes": [],
+          "note": "Οι αγαπημένοι του NME σε αντίθεση με τον Blunt.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Rachel Stevens",
+          "genre": "Pop",
+          "themes": [],
+          "note": "Παράδειγμα «new New Pop».",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Girls Aloud",
+          "genre": "Pop",
+          "themes": [],
+          "note": "Παράδειγμα «new New Pop».",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Jack Johnson",
+          "genre": "Soft rock",
+          "themes": [],
+          "note": "Μαζί με τον Blunt στη «Νέα Αυθεντικότητα».",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Pete Doherty",
+          "genre": "Indie rock",
+          "themes": [],
+          "note": "Αναφέρεται μόνο ως «Doherty».",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "The Birthday Party",
+          "genre": "Post-punk",
+          "themes": [],
+          "note": "Μπάντα που ορίστηκε απέναντι στη New Pop.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Roxy Music",
+          "genre": "Art rock",
+          "themes": [],
+          "note": "Στίχος ως υπότιτλος. Ταύτιση από στίχους.",
+          "album": {
+            "title": "Flesh + Blood",
+            "year": 1980,
+            "image": "",
+            "genre": "Art rock",
+            "themes": [],
+            "note": ""
           },
           "songs": [
             {
-              "title": "Station Interval",
-              "link": "assets/demo-3.wav",
-              "year": 1995,
+              "title": "Same Old Scene",
+              "link": "",
+              "year": 1980,
               "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 03/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
-            },
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Fall",
+          "genre": "Post-punk",
+          "themes": [],
+          "note": "Στίχος ως υπότιτλος. Ταύτιση από στίχους.",
+          "album": {
+            "title": "Hex Enduction Hour",
+            "year": 1982,
+            "image": "",
+            "genre": "Post-punk",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
             {
-              "title": "Repeater Room",
-              "link": "assets/demo-3.wav",
-              "year": 1995,
+              "title": "Who Makes the Nazis?",
+              "link": "",
+              "year": 1982,
               "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 03/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
+              "note": "",
+              "demo": false
             }
           ]
         }
@@ -466,38 +1937,371 @@
     },
     {
       "essay": "Βγαίνοντας στην επιφάνεια: Μεταξύ λαϊκισμού και λαϊκού μοντερνισμού",
-      "english_title": "Going Overground: The Jam between Populism and Popular Modernism",
-      "source": "",
+      "english_title": "Going Overground: The Jam Between Populism and Popular Modernism",
+      "source": "Post-Punk Then and Now, 2016",
       "section": "Κουλτούρα",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "note": "Διαβάστηκε η αρχική εκδοχή στο k-punk (2014). Αναφέρονται Mod, Britpop, Northern Soul, Brit-funk, Red Wedge.",
       "music": [
         {
-          "artist": "Vellum Receiver",
-          "genre": "Post-punk",
+          "artist": "The Jam",
+          "genre": "Mod revival / Post-punk",
           "themes": [
             "Popular modernism",
-            "Collective desire"
+            "Class"
           ],
-          "note": "Φανταστική εγγραφή · Κομμένα χαρτιά, ξεθωριασμένα σχήματα και μια ανοιχτή συλλογική υπόθεση.",
+          "note": "Κεντρικό θέμα: οι αντιφάσεις του τίτλου.",
           "album": {
-            "title": "Methods of Disappearance",
-            "year": 1982,
-            "image": "atlas:5",
-            "genre": "Post-punk",
-            "themes": [
-              "Popular modernism",
-              "Collective desire"
-            ],
-            "note": "Φανταστική εγγραφή · Κομμένα χαρτιά, ξεθωριασμένα σχήματα και μια ανοιχτή συλλογική υπόθεση."
+            "title": "All Mod Cons",
+            "year": 1978,
+            "image": "",
+            "genre": "Mod revival / Post-punk",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "The Jam",
+          "genre": "Mod revival / Post-punk",
+          "themes": [],
+          "note": "Διαμαρτυρία και ταξική πάλη· του άρεσε του Cameron.",
+          "album": {
+            "title": "Setting Sons",
+            "year": 1979,
+            "image": "",
+            "genre": "Mod revival / Post-punk",
+            "themes": [],
+            "note": ""
           },
           "songs": [
             {
-              "title": "An Empty Meeting",
-              "link": "assets/demo-2.wav",
+              "title": "The Eton Rifles",
+              "link": "",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Jam",
+          "genre": "Mod revival / Post-punk",
+          "themes": [],
+          "note": "Ύμνος της απόσυρσης από τη δημόσια ζωή.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Going Underground",
+              "link": "",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "Single.",
+              "demo": false
+            },
+            {
+              "title": "When You're Young",
+              "link": "",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "Single.",
+              "demo": false
+            },
+            {
+              "title": "Absolute Beginners",
+              "link": "",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "Single.",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Jam",
+          "genre": "Mod revival / Post-punk",
+          "themes": [],
+          "note": "Single που συζητά «σε τι χρησιμεύει η ποπ».",
+          "album": {
+            "title": "Sound Affects",
+            "year": 1980,
+            "image": "",
+            "genre": "Mod revival / Post-punk",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Start!",
+              "link": "",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Jam",
+          "genre": "Mod revival / Post-punk",
+          "themes": [],
+          "note": "Motown απόηχοι και η παρακμή της θατσερικής εποχής· νούμερο ένα στο Top Forty.",
+          "album": {
+            "title": "The Gift",
+            "year": 1982,
+            "image": "",
+            "genre": "Mod revival / Post-punk",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Town Called Malice",
+              "link": "",
               "year": 1982,
               "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 02/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
+              "note": "",
+              "demo": false
+            },
+            {
+              "title": "Precious",
+              "link": "",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Paul Weller",
+          "genre": "Mod / Rock",
+          "themes": [],
+          "note": "Ο «Modfather»· η μετέπειτα «dad-rock» φάση.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Gang of Four",
+          "genre": "Post-punk",
+          "themes": [],
+          "note": "Λιγότερο ενδιαφέροντες πολιτικά από τους Jam.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "The Who",
+          "genre": "Mod / Rock",
+          "themes": [],
+          "note": "Προπομποί στην αυτοκαταστροφική ένταση των Jam.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "I Can't Explain",
+              "link": "",
+              "year": 1965,
+              "lyrics_link": "",
+              "note": "Single.",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Kinks",
+          "genre": "Rock",
+          "themes": [],
+          "note": "Γενεαλογία της βρετανικής ποπ που «διαλύει» τις τάξεις.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Joy Division",
+          "genre": "Post-punk",
+          "themes": [],
+          "note": "Σύγκριση με τους στίχους του Weller (και ο Ian Curtis).",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "The Beatles",
+          "genre": "Rock / Pop",
+          "themes": [],
+          "note": "Οι Jam επανεξετάζουν το «Taxman».",
+          "album": {
+            "title": "Revolver",
+            "year": 1966,
+            "image": "",
+            "genre": "Rock / Pop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Taxman",
+              "link": "",
+              "year": 1966,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Supremes",
+          "genre": "Motown / Soul",
+          "themes": [],
+          "note": "Ο Motown απόηχος στο «Town Called Malice».",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Blur",
+          "genre": "Britpop",
+          "themes": [],
+          "note": "Η δυάδα της Britpop.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Oasis",
+          "genre": "Britpop",
+          "themes": [],
+          "note": "Η δυάδα της Britpop.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "-",
+          "genre": "Σειρά/TV",
+          "themes": [],
+          "note": "Εκεί ο Fisher είδε πρώτη φορά τους Jam.",
+          "album": {
+            "title": "",
+            "year": 1964,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Top of the Pops - TV intro",
+              "link": "",
+              "year": 1964,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Σειρά/TV",
+          "themes": [],
+          "note": "Reality που ο Fisher βλέπει και απεχθάνεται.",
+          "album": {
+            "title": "",
+            "year": 2004,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "The X Factor - TV intro",
+              "link": "",
+              "year": 2004,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Ταινία",
+          "themes": [],
+          "note": "Ντοκιμαντέρ του John Akomfrah (το soundtrack βασίζεται σε Miles Davis).",
+          "album": {
+            "title": "",
+            "year": 2013,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "The Stuart Hall Project - Film intro",
+              "link": "",
+              "year": 2013,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
             }
           ]
         }
@@ -506,101 +2310,1056 @@
     {
       "essay": "Αυτονομία στο Ηνωμένο Βασίλειο",
       "english_title": "Autonomy in the UK",
-      "source": "",
+      "source": "Wire, 335, 2012",
       "section": "Κουλτούρα",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
-      "music": []
+      "note": "Αναφέρονται grime, dancehall, dubstep, reggae, post-punk. Το playlist της διαδήλωσης της 9/12 (Dan Hancox) δεν έχει τίτλους κομματιών.",
+      "music": [
+        {
+          "artist": "Lethal Bizzle",
+          "genre": "Grime",
+          "themes": [],
+          "note": "Στο playlist της διαδήλωσης της 9ης Δεκεμβρίου (στο κείμενο: «Lethal B»).",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Elephant Man",
+          "genre": "Dancehall",
+          "themes": [],
+          "note": "Στο ίδιο playlist.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Vybz Kartel",
+          "genre": "Dancehall",
+          "themes": [],
+          "note": "Στο ίδιο playlist.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Rihanna",
+          "genre": "Pop / R&B",
+          "themes": [],
+          "note": "Chart R&B στην ίδια διαδήλωση.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Nicki Minaj",
+          "genre": "Hip hop",
+          "themes": [],
+          "note": "Chart rap στην ίδια διαδήλωση.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Professor Green",
+          "genre": "Hip hop / Grime",
+          "themes": [],
+          "note": "Crossover από το grime· δήλωσε ότι οι ταραχές ήταν «εντελώς άσκοπες».",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Tinie Tempah",
+          "genre": "Grime / Hip hop",
+          "themes": [],
+          "note": "Crossover από το grime.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Wiley",
+          "genre": "Grime",
+          "themes": [],
+          "note": "Προέβλεψε ότι οι ταραχοποιοί θα κατέληγαν «στη φυλακή ή νεκροί».",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Scorcher",
+          "genre": "Grime",
+          "themes": [],
+          "note": "Το tweet του για τη γιαγιά του Cynthia Jarrett (Broadwater Farm 1985).",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Gang of Four",
+          "genre": "Post-punk",
+          "themes": [],
+          "note": "Post-punk δίσκος που μιλά ακόμη στο 2011.",
+          "album": {
+            "title": "Songs of the Free",
+            "year": 1982,
+            "image": "",
+            "genre": "Post-punk",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "He'd Send in the Army",
+              "link": "",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Mark Stewart & The Maffia",
+          "genre": "Post-punk / Industrial dub",
+          "themes": [],
+          "note": "Το ίδιο.",
+          "album": {
+            "title": "As the Veneer of Democracy Starts to Fade",
+            "year": 1985,
+            "image": "",
+            "genre": "Post-punk / Industrial dub",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "As the Veneer of Democracy Starts to Fade",
+              "link": "",
+              "year": 1985,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Test Dept",
+          "genre": "Industrial",
+          "themes": [],
+          "note": "Το ίδιο.",
+          "album": {
+            "title": "The Unacceptable Face of Freedom",
+            "year": 1986,
+            "image": "",
+            "genre": "Industrial",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "The Unacceptable Face of Freedom",
+              "link": "",
+              "year": 1986,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Green Gartside (Scritti Politti)",
+          "genre": "Post-punk / Pop",
+          "themes": [],
+          "note": "Συζήτηση στο Off The Page της Wire.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "U2",
+          "genre": "Rock",
+          "themes": [],
+          "note": "Headliners στο Glastonbury· το BBC αγνόησε τη διαμαρτυρία του Art Uncut.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Beyoncé",
+          "genre": "Pop / R&B",
+          "themes": [],
+          "note": "«Πολιτικές» χειρονομίες στο σετ του Glastonbury.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Underground Resistance",
+          "genre": "Detroit techno",
+          "themes": [],
+          "note": "«Πολιτική σαν το Electronic Warfare των UR» (μεταφορά).",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Electronic Warfare",
+              "link": "",
+              "year": null,
+              "lyrics_link": "",
+              "note": "Στο κείμενο ως μεταφορά· κυκλοφορία/έτος να επιβεβαιωθούν.",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Σειρά/TV",
+          "themes": [],
+          "note": "Το επεισόδιο «1974» και η σκηνή του πάρτι: μπάτσοι, δημοσιογράφοι, πλουτοκράτες.",
+          "album": {
+            "title": "",
+            "year": 2009,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Red Riding - TV intro",
+              "link": "",
+              "year": 2009,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Σειρά/TV",
+          "themes": [],
+          "note": "Τα ηθικά ζητήματα των κρυφά ηχογραφημένων τηλεφωνημάτων (Hackgate).",
+          "album": {
+            "title": "",
+            "year": 2002,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "The Wire - TV intro",
+              "link": "",
+              "year": 2002,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        }
+      ]
     },
     {
       "essay": "Η πολιτική στράτευση τροφοδοτεί τη μουσική",
       "english_title": "Militant Tendencies Feed Music",
-      "source": "",
+      "source": "New Statesman, 29.3.2010",
       "section": "Κουλτούρα",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
-      "music": []
+      "note": "Το κείμενο δεν βρέθηκε ελεύθερα. Οι παρακάτω αναφορές προκύπτουν από αποσπάσματα και είναι πιθανώς ελλιπείς· χρειάζεται έλεγχος στο βιβλίο.",
+      "music": [
+        {
+          "artist": "Public Enemy",
+          "genre": "Hip hop",
+          "themes": [],
+          "note": "Η αίσθηση «απαγωγής» στο πρώτο άκουσμα. (Από απόσπασμα.)",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Scritti Politti",
+          "genre": "Post-punk / Pop",
+          "themes": [],
+          "note": "Ο τίτλος της έκθεσης του Michael Wilkinson παραπέμπει στο κομμάτι. (Από απόσπασμα.)",
+          "album": {
+            "title": "Songs to Remember",
+            "year": 1982,
+            "image": "",
+            "genre": "Post-punk / Pop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Lions After Slumber",
+              "link": "",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Underground Resistance",
+          "genre": "Detroit techno",
+          "themes": [],
+          "note": "Μαζί με τους Public Enemy απέρριψαν τη μουσική ως διασκέδαση. (Από παράθεμα που αποδίδεται στον Fisher· να επιβεβαιωθεί.)",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        }
+      ]
     },
     {
       "essay": "Το μέλλον είναι ακόμα δικό μας: Αυτονομία και μετακαπιταλισμός",
-      "english_title": "The Future is Still Ours: Autonomy and Post-Capitalism",
-      "source": "",
+      "english_title": "The Future Is Still Ours: Autonomy and Post-Capitalism",
+      "source": "Auto Italia South East, 2011",
       "section": "Πολιτική",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "note": "Χωρίς μουσικές αναφορές (σύμφωνα με τον χρήστη).",
       "music": []
     },
     {
       "essay": "Χρονοπόλεμοι: Προς μια εναλλακτική για τη νεοκαπιταλιστική εποχή",
-      "english_title": "Time-Wars: Towards an Alternative for the Neo-Capitalist Era",
-      "source": "",
+      "english_title": "Time Wars: Towards an Alternative for the Neo-Capitalist Era",
+      "source": "Gonzo Circus, 110, 2012",
       "section": "Πολιτική",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "note": "Χωρίς μουσικές αναφορές (σύμφωνα με τον χρήστη).",
       "music": []
     },
     {
       "essay": "Όχι για να αποτύχουμε καλύτερα, αλλά για να νικήσουμε",
-      "english_title": "Not Failing Better, but Fighting to Win",
-      "source": "",
+      "english_title": "Not Failing Better, But Fighting to Win",
+      "source": "Weekly Worker, 1.11.2012",
       "section": "Πολιτική",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "note": "Χωρίς μουσικές αναφορές (σύμφωνα με τον χρήστη).",
       "music": []
     },
     {
       "essay": "Βγαίνοντας από το Κάστρο των Βρικολάκων",
       "english_title": "Exiting the Vampire Castle",
-      "source": "",
+      "source": "The North Star, 22.11.2013",
       "section": "Πολιτική",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
-      "music": []
+      "note": "Αναφέρεται και το stand-up show του Russell Brand «Messiah Complex».",
+      "music": [
+        {
+          "artist": "Johnny Rotten (Sex Pistols)",
+          "genre": "Punk",
+          "themes": [],
+          "note": "Η συνέντευξη Brand–Paxman σαν τις βρισιές του Rotten στον Bill Grundy: επιβεβαίωσαν τα ταξικά στερεότυπα.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "-",
+          "genre": "Σειρά/TV",
+          "themes": [],
+          "note": "Η συνέντευξη του Russell Brand με τον Jeremy Paxman.",
+          "album": {
+            "title": "",
+            "year": 1980,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Newsnight - TV intro",
+              "link": "",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Σειρά/TV",
+          "themes": [],
+          "note": "Οι νεο-αναρχικοί το βλέπουν και γκρινιάζουν στο Twitter.",
+          "album": {
+            "title": "",
+            "year": 1979,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Question Time - TV intro",
+              "link": "",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Ταινία",
+          "themes": [],
+          "note": "Ταινία του Akomfrah για την αξία των Cultural Studies (soundtrack: Miles Davis).",
+          "album": {
+            "title": "",
+            "year": 2013,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "The Stuart Hall Project - Film intro",
+              "link": "",
+              "year": 2013,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        }
+      ]
     },
     {
       "essay": "Προς το παρόν, η επιθυμία μας δεν έχει όνομα",
       "english_title": "For Now, Our Desire is Nameless",
-      "source": "",
+      "source": "European, 20.5.2015",
       "section": "Πολιτική",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "note": "Καμία αναφορά σε μουσική, ταινία ή σειρά (μόνο γενικά το reality TV).",
       "music": []
     },
     {
       "essay": "Ψυχεδελικός κομμουνισμός (Μια ανολοκλήρωτη εισαγωγή)",
       "english_title": "Acid Communism (Unfinished Introduction)",
-      "source": "",
+      "source": "2016",
       "section": "Επίλογος",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
+      "note": "Αναφέρονται ψυχεδέλεια, psychedelic soul, dub, extended dance track, house, techno, jungle, και το Radio Alice (Μπολόνια).",
       "music": [
         {
-          "artist": "Tomorrow’s Small Committee",
-          "genre": "Dub",
-          "themes": [
-            "Collective desire",
-            "Lost futures"
-          ],
-          "note": "Φανταστική εγγραφή · Θραύσματα ενός κόκκινου ήλιου. Μια πιθανότητα που επιμένει.",
+          "artist": "Ike & Tina Turner",
+          "genre": "Soul",
+          "themes": [],
+          "note": "Ο Danny Baker το ακούει σε τρανζίστορ το 1966.",
           "album": {
-            "title": "A Future in Fragments",
-            "year": 2014,
-            "image": "atlas:7",
-            "genre": "Dub",
-            "themes": [
-              "Collective desire",
-              "Lost futures"
-            ],
-            "note": "Φανταστική εγγραφή · Θραύσματα ενός κόκκινου ήλιου. Μια πιθανότητα που επιμένει."
+            "title": "River Deep – Mountain High",
+            "year": 1966,
+            "image": "",
+            "genre": "Soul",
+            "themes": [],
+            "note": ""
           },
           "songs": [
             {
-              "title": "Half of a Sun",
-              "link": "assets/demo-3.wav",
-              "year": 2014,
+              "title": "River Deep – Mountain High",
+              "link": "",
+              "year": 1966,
               "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 03/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Hollies",
+          "genre": "Pop / Beat",
+          "themes": [],
+          "note": "Το αγαπημένο κομμάτι του Baker εκείνης της εποχής.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Bus Stop",
+              "link": "",
+              "year": 1966,
+              "lyrics_link": "",
+              "note": "Single.",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Kinks",
+          "genre": "Rock / Pop",
+          "themes": [
+            "Collective desire"
+          ],
+          "note": "Κομμάτια που κοιτούν αφ' υψηλού τον καθημερινό μόχθο.",
+          "album": {
+            "title": "Face to Face",
+            "year": 1966,
+            "image": "",
+            "genre": "Rock / Pop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Sunny Afternoon",
+              "link": "",
+              "year": 1966,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Beatles",
+          "genre": "Rock / Psychedelia",
+          "themes": [
+            "Collective desire"
+          ],
+          "note": "",
+          "album": {
+            "title": "Revolver",
+            "year": 1966,
+            "image": "",
+            "genre": "Rock / Psychedelia",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "I'm Only Sleeping",
+              "link": "",
+              "year": 1966,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
             },
             {
-              "title": "The Collective Dream",
-              "link": "assets/demo-3.wav",
-              "year": 2014,
+              "title": "Tomorrow Never Knows",
+              "link": "",
+              "year": 1966,
               "lyrics_link": "",
-              "note": "Φανταστικό κομμάτι · ηχητικό δείγμα 03/04, instrumental. Η σύνδεση με το κείμενο είναι υποθετική.",
-              "demo": true
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Beatles",
+          "genre": "Rock / Psychedelia",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Sgt. Pepper's Lonely Hearts Club Band",
+            "year": 1967,
+            "image": "",
+            "genre": "Rock / Psychedelia",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "A Day in the Life",
+              "link": "",
+              "year": 1967,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Beatles",
+          "genre": "Beat / Pop",
+          "themes": [],
+          "note": "Το «πρώτο άλμπουμ», λίγους μήνες πριν τη δολοφονία Κένεντι. Ο τίτλος δεν δίνεται· ταύτιση.",
+          "album": {
+            "title": "Please Please Me",
+            "year": 1963,
+            "image": "",
+            "genre": "Beat / Pop",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Small Faces",
+          "genre": "Mod / Psychedelia",
+          "themes": [],
+          "note": "Μεταγενέστερο παράδειγμα της ίδιας ευαισθησίας.",
+          "album": {
+            "title": "Ogdens' Nut Gone Flake",
+            "year": 1968,
+            "image": "",
+            "genre": "Mod / Psychedelia",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Lazy Sunday",
+              "link": "",
+              "year": 1968,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Pink Floyd",
+          "genre": "Psychedelic rock",
+          "themes": [],
+          "note": "Μεσοαστοί «αποστάτες της τάξης τους».",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "John Foxx",
+          "genre": "Synth-pop",
+          "themes": [],
+          "note": "Σχόλιό του για το «Tomorrow Never Knows» (σημείωση 12).",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "The Temptations",
+          "genre": "Psychedelic soul",
+          "themes": [],
+          "note": "Το ψυχεδελικό soul του Whitfield.",
+          "album": {
+            "title": "Psychedelic Shack",
+            "year": 1970,
+            "image": "",
+            "genre": "Psychedelic soul",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Psychedelic Shack",
+              "link": "",
+              "year": 1969,
+              "lyrics_link": "",
+              "note": "Single (Δεκ. 1969).",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Temptations",
+          "genre": "Psychedelic soul",
+          "themes": [],
+          "note": "",
+          "album": {
+            "title": "Cloud Nine",
+            "year": 1969,
+            "image": "",
+            "genre": "Psychedelic soul",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Cloud Nine",
+              "link": "",
+              "year": 1968,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "The Temptations",
+          "genre": "Soul",
+          "themes": [],
+          "note": "Η προ-ψυχεδελική εποχή τους.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "My Girl",
+              "link": "",
+              "year": 1964,
+              "lyrics_link": "",
+              "note": "Single.",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "Norman Whitfield",
+          "genre": "Soul (παραγωγός)",
+          "themes": [],
+          "note": "Διαμόρφωσε τον ψυχεδελικό ήχο των Temptations.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "The Undisputed Truth",
+          "genre": "Psychedelic soul",
+          "themes": [],
+          "note": "Το «πειραματικό» γκρουπ στούντιο του Whitfield.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Sly & The Family Stone",
+          "genre": "Funk / Soul",
+          "themes": [],
+          "note": "Το πρότυπο για τον νέο ήχο των Temptations.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "James Brown",
+          "genre": "Funk / Soul",
+          "themes": [],
+          "note": "Επιρροή στον ήχο αυτό.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Jimi Hendrix",
+          "genre": "Psychedelic rock",
+          "themes": [],
+          "note": "Επιρροή στον ήχο αυτό.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Lee \"Scratch\" Perry",
+          "genre": "Dub / Reggae",
+          "themes": [],
+          "note": "Το dub στην Τζαμάικα σε σύγκριση με τη δουλειά του Whitfield στο στούντιο.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Miles Davis",
+          "genre": "Jazz",
+          "themes": [],
+          "note": "Ο Stuart Hall άκουγε στον Davis κάτι που διαμόρφωσε την εικόνα του για την αριστερά.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Keith Jarrett",
+          "genre": "Jazz",
+          "themes": [],
+          "note": "Τον άκουγαν στη Μπολόνια του 1977.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Ramones",
+          "genre": "Punk",
+          "themes": [],
+          "note": "Τους άκουγαν στη Μπολόνια του 1977.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Tom Moulton",
+          "genre": "Disco (παραγωγός)",
+          "themes": [],
+          "note": "Από τους εφευρέτες του extended dance track.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Larry Levan",
+          "genre": "Disco / Garage (DJ)",
+          "themes": [],
+          "note": "Από τους εφευρέτες του extended dance track.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "Walter Gibbons",
+          "genre": "Disco (DJ)",
+          "themes": [],
+          "note": "Από τους εφευρέτες του extended dance track.",
+          "album": {
+            "title": "",
+            "year": null,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": []
+        },
+        {
+          "artist": "-",
+          "genre": "Ταινία",
+          "themes": [],
+          "note": "Εκεί (στην τοποθεσία) ο Foucault πήρε LSD· ταινία του Antonioni για την αντικουλτούρα (ο τίτλος δεν δίνεται ρητά).",
+          "album": {
+            "title": "",
+            "year": 1970,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Zabriskie Point - Film intro",
+              "link": "",
+              "year": 1970,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Σειρά/TV",
+          "themes": [],
+          "note": "Η τηλεοπτική μεταφορά του Δεκ. 1966 αναλύεται εκτενώς (μουσική: Ravi Shankar, δεν αναφέρεται στο κείμενο).",
+          "album": {
+            "title": "",
+            "year": 1966,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "Alice in Wonderland (BBC, Jonathan Miller) - TV intro",
+              "link": "",
+              "year": 1966,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "artist": "-",
+          "genre": "Σειρά/TV",
+          "themes": [],
+          "note": "Μόνο ο χαρακτήρας Archie Bunker, σε παράθεμα του Jefferson Cowie· ο τίτλος της σειράς δεν αναφέρεται.",
+          "album": {
+            "title": "",
+            "year": 1971,
+            "image": "",
+            "genre": "",
+            "themes": [],
+            "note": ""
+          },
+          "songs": [
+            {
+              "title": "All in the Family - TV intro",
+              "link": "",
+              "year": 1971,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false
             }
           ]
         }
