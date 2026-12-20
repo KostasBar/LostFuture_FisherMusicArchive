@@ -1293,7 +1293,6 @@
     if (orphans.length) html += '<section class="orphan-section"><p class="eyebrow">BEYOND THE ALBUM</p><h3>Singles &amp; other transmissions</h3>'+orphans.map(track => trackRow(track,'view',{showAlbum:true,link:true})).join('')+'</section>';
     if (bareArtists.length) html += '<section class="orphan-section"><h3>Artist references</h3><div class="artist-chips">'+bareArtists.map(artist => '<button class="artist-chip" data-action="artist" data-id="'+artist.id+'">'+esc(artist.name)+'</button>').join('')+'</div></section>';
     if (!html) html = empty();
-    else html += '<div class="record-section-foot"><span>'+'THE COLLECTION / Ένα αρχείο που μεγαλώνει με κάθε ανάγνωση.'+'</span><button class="text-button" data-action="about">About the archive</button></div>';
     $('view-content').innerHTML = html;
     $('result-summary').textContent = albums.length+' records / '+filteredTracks().length+' tracks';
   }
@@ -1647,6 +1646,13 @@
     $('open-queue').addEventListener('click',openQueue);
     $('close-queue').addEventListener('click',()=>{$('queue-panel').hidden=true;$('open-queue').focus();});
     $('footer-about').addEventListener('click',openAbout);
+    document.addEventListener('pointerdown',event=>{
+      document.querySelectorAll('dialog[open]').forEach(dialog=>{
+        const r=dialog.getBoundingClientRect();
+        const inside=event.clientX>=r.left&&event.clientX<=r.right&&event.clientY>=r.top&&event.clientY<=r.bottom;
+        if(!inside) dialog.close();
+      });
+    });
     $('close-record').addEventListener('click',()=>$('record-dialog').close());
     $('close-about').addEventListener('click',()=>$('about-dialog').close());
     $('close-lyrics').addEventListener('click',()=>$('lyrics-dialog').close());
