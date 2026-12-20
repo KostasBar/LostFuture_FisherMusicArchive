@@ -1187,7 +1187,9 @@
     trackMap = new Map(catalog.tracks.map(item => [item.id, item]));
     albumMap = new Map(catalog.albums.map(item => [item.id, item]));
     essayMap = new Map(catalog.essays.map(item => [item.id, item]));
-    if (!essayMap.has(state.selectedEssay)) state.selectedEssay = catalog.essays[0]?.id || null;
+    // chapters with no records (no albums) are hidden from the reading view
+    catalog.readable = catalog.essays.filter(item => item.albumIds.length > 0);
+    if (!catalog.readable.some(item => item.id === state.selectedEssay)) state.selectedEssay = catalog.readable[0]?.id || null;
   }
   function saveFavorites() {
     try {
@@ -1296,7 +1298,7 @@
   }
   function renderHero() {
     const albums = catalog.albums.slice(0,3);
-    $('hero').innerHTML = '<div class="hero-text"><p class="eyebrow">MARK FISHER · SOUND / MEMORY / POSSIBILITY</p><h1><span>LOST</span><span>FUTURES<em>.</em></span></h1><p class="hero-copy">Μια διαδρομή μέσα από τη μουσική, τα κείμενα<br class="desktop-break"> και τα μέλλοντα που δεν ήρθαν ποτέ.</p><div class="hero-actions"><button class="button primary" data-action="play-all">'+icon('play')+'Start listening</button><button class="text-button" data-view="essays">Explore the essays '+icon('arrow')+'</button></div><div class="archive-stats"><span><strong>'+catalog.essays.length+'</strong>ESSAYS</span><span><strong>'+catalog.albums.length+'</strong>RECORDS</span><span><strong>'+catalog.tracks.length+'</strong>TRACKS</span></div></div><div class="hero-art" aria-hidden="true"><div class="record-stack">'+albums.map(album => '<div class="stack-record">'+cover(album)+'</div>').join('')+'<div class="stack-caption"><strong>THE FUTURE WAS HERE.</strong>LISTEN FOR THE TRACES.</div></div><span class="hero-side-label">FISHER / LOST FUTURES — VOL. 001</span></div>';
+    $('hero').innerHTML = '<div class="hero-text"><p class="eyebrow">MARK FISHER · SOUND / MEMORY / POSSIBILITY</p><h1><span>LOST</span><span>FUTURES<em>.</em></span></h1><p class="hero-copy">Μια διαδρομή μέσα από τη μουσική, τα κείμενα<br class="desktop-break"> και τα μέλλοντα που δεν ήρθαν ποτέ.</p><div class="hero-actions"><button class="button primary" data-action="play-all">'+icon('play')+'Start listening</button><button class="text-button" data-view="essays">Explore the essays '+icon('arrow')+'</button></div><div class="archive-stats"><span><strong>'+catalog.readable.length+'</strong>ESSAYS</span><span><strong>'+catalog.albums.length+'</strong>RECORDS</span><span><strong>'+catalog.tracks.length+'</strong>TRACKS</span></div></div><div class="hero-art" aria-hidden="true"><div class="record-stack">'+albums.map(album => '<div class="stack-record">'+cover(album)+'</div>').join('')+'<div class="stack-caption"><strong>THE FUTURE WAS HERE.</strong>LISTEN FOR THE TRACES.</div></div><span class="hero-side-label">FISHER / LOST FUTURES — VOL. 001</span></div>';
   }
   function renderStore() {
     const albums = filteredAlbums();
@@ -1345,10 +1347,10 @@
   }
   function renderReading() {
     let previousSection = null;
-    const toc = catalog.essays.map(essay => {
+    const toc = catalog.readable.map(essay => {
       let html = '';
       if (essay.section && essay.section !== previousSection) { previousSection = essay.section; html += '<p class="toc-section-label">'+esc(essay.section)+'</p>'; }
-      return html+'<button data-action="essay-select" data-id="'+essay.id+'" class="'+(state.selectedEssay===essay.id?'active':'')+'" aria-current="'+(state.selectedEssay===essay.id?'true':'false')+'">'+String(essay.order).padStart(2,'0')+' / '+esc(essay.title)+'<small>'+essay.trackIds.length+' TRACKS · '+essay.albumIds.length+' RECORDS</small></button>';
+      return html+'<button data-action="essay-select" data-id="'+essay.id+'" class="'+(state.selectedEssay===essay.id?'active':'')+'" aria-current="'+(state.selectedEssay===essay.id?'true':'false')+'">'+String(catalog.readable.indexOf(essay)+1).padStart(2,'0')+' / '+esc(essay.title)+'<small>'+essay.trackIds.length+' TRACKS · '+essay.albumIds.length+' RECORDS</small></button>';
     }).join('');
     const essay = essayMap.get(state.selectedEssay);
     if (!essay) { $('view-content').innerHTML = empty('No essays yet.','Δεν έχουν δημοσιευτεί ακόμη κείμενα στο αρχείο.',false); return; }
@@ -1359,13 +1361,13 @@
     const visibleAlbumIds = new Set(filteredAlbums().map(album=>album.id));
     const albums = essay.albumIds.filter(id=>visibleAlbumIds.has(id)).map(id=>albumMap.get(id));
     const bareArtists = catalog.artists.filter(artist => (!state.essay || state.essay===essay.id) && matchesBareArtist(artist,essay.id));
-    let content = '<p class="eyebrow">READING '+String(essay.order).padStart(2,'0')+' / '+String(catalog.essays.length).padStart(2,'0')+(essay.section?' — '+esc(essay.section):'')+'</p><h3>'+esc(essay.title)+'</h3><p class="essay-note">'+esc(essay.note || 'Οι μουσικές αναφορές με τη σειρά που συναντώνται στο κείμενο.')+'</p><div class="essay-actions"><button class="button primary" data-action="play-essay" data-id="'+essay.id+'"'+(!playable(tracks).length?' disabled':'')+'>'+icon('play')+'Listen to this essay</button>'+(essay.source?'<a href="'+esc(essay.source)+'" target="_blank" rel="noopener noreferrer">Διάβασε το πρωτότυπο '+icon('external')+'</a>':'<span class="small-note">'+(catalog.isDemo?'Δεν έχουν προστεθεί πηγές στο demo.':'Δεν έχει προστεθεί σύνδεσμος πρωτοτύπου.')+'</span>')+'</div>';
+    let content = '<p class="eyebrow">READING '+String(catalog.readable.indexOf(essay)+1).padStart(2,'0')+' / '+String(catalog.readable.length).padStart(2,'0')+(essay.section?' — '+esc(essay.section):'')+'</p><h3>'+esc(essay.title)+'</h3><p class="essay-note">'+esc(essay.note || 'Οι μουσικές αναφορές με τη σειρά που συναντώνται στο κείμενο.')+'</p><div class="essay-actions"><button class="button primary" data-action="play-essay" data-id="'+essay.id+'"'+(!playable(tracks).length?' disabled':'')+'>'+icon('play')+'Listen to this essay</button>'+(essay.source?'<a href="'+esc(essay.source)+'" target="_blank" rel="noopener noreferrer">Διάβασε το πρωτότυπο '+icon('external')+'</a>':'<span class="small-note">'+(catalog.isDemo?'Δεν έχουν προστεθεί πηγές στο demo.':'Δεν έχει προστεθεί σύνδεσμος πρωτοτύπου.')+'</span>')+'</div>';
     if (albums.length) content += '<div class="essay-albums">'+albums.map(album=>'<button class="essay-album" data-action="record" data-id="'+album.id+'">'+cover(album)+'<strong>'+esc(album.title)+'</strong></button>').join('')+'</div>';
     if (tracks.length) content += '<div class="track-list">'+tracks.map(track => trackRow(track,'essay',{lyrics:true,link:true})+((track.mentions||[]).find(m=>m.essayId===essay.id)?.note?'<p class="track-note">'+esc((track.mentions||[]).find(m=>m.essayId===essay.id).note)+'</p>':'')).join('')+'</div>';
     else if (!albums.length && !bareArtists.length) content += empty('A space for listening.',essay.trackIds.length || essay.albumIds.length ? 'Τα φίλτρα κρύβουν τις αναφορές αυτού του κειμένου.' : catalog.isDemo ? 'Δεν έχουν προστεθεί demo αναφορές για αυτό το κείμενο. Αυτό δεν σημαίνει ότι το πραγματικό κείμενο δεν περιέχει μουσική.' : 'Δεν έχουν προστεθεί ακόμη μουσικές αναφορές για αυτό το κείμενο.',Boolean(essay.trackIds.length || essay.albumIds.length));
     if (bareArtists.length) content += '<div class="artist-chips">'+bareArtists.map(artist=>'<span class="artist-chip">'+esc(artist.name)+'</span>').join('')+'</div>';
     $('view-content').innerHTML = '<div class="reading-layout"><nav class="essay-toc" aria-label="Περιεχόμενα κειμένων">'+toc+'</nav><article class="essay-content">'+content+'</article></div>';
-    $('result-summary').textContent = catalog.essays.length+' essays / in reading order';
+    $('result-summary').textContent = catalog.readable.length+' essays / in reading order';
   }
   function renderRadio() {
     const current = player?.state.track;
@@ -1403,7 +1405,7 @@
     $('genre-filter').innerHTML = options(unique([...items.flatMap(item=>item.genres||[item.genre]),...catalog.artists.flatMap(artist=>artist.genres)]).sort(compare),'All genres');
     $('theme-filter').innerHTML = options(unique(items.flatMap(item=>item.tags)).sort(compare),'All themes');
     $('decade-filter').innerHTML = '<option value="">All decades</option>'+unique(items.filter(item=>item.year!=null).map(item=>String(Math.floor(item.year/10)*10))).sort().map(decade=>'<option value="'+decade+'">'+decade+'s</option>').join('');
-    $('essay-filter').innerHTML = '<option value="">All essays</option>'+catalog.essays.map(essay=>'<option value="'+essay.id+'">'+String(essay.order).padStart(2,'0')+' / '+esc(essay.title)+'</option>').join('');
+    $('essay-filter').innerHTML = '<option value="">All essays</option>'+catalog.readable.map(essay=>'<option value="'+essay.id+'">'+String(essay.order).padStart(2,'0')+' / '+esc(essay.title)+'</option>').join('');
     $('demo-label').textContent = catalog.isDemo?'DEMO EDITION':'THE COLLECTION';
     $('footer-note').textContent = catalog.isDemo?'Ενδεικτικά δεδομένα και πρωτότυπα demo sounds για τη δοκιμή του αρχείου.':'Μουσικές αναφορές στα κείμενα του Mark Fisher.';
   }

@@ -26,7 +26,7 @@ dialog[open]:not(:modal){position:fixed;top:18px;left:50%;right:auto;bottom:auto
 
 /* ===== Compact player in the header (v2) ===== */
 :root{--header-height:54px;--strip-height:0px}
-body.has-embed{--header-height:140px}
+body.has-embed{--header-height:176px}
 .site-header{position:sticky;top:0;height:var(--header-height);gap:14px;padding:0}
 .site-header .wordmark>span{font-size:22px;line-height:1}
 .site-header .wordmark small,.header-edition{display:none}
@@ -48,20 +48,20 @@ body.has-embed{--header-height:140px}
 .header-actions{flex:none;margin-left:auto}
 .header-actions .icon-button{width:30px;height:30px}
 /* the embed lives in the header row itself, at its right end, so it never covers page content */
-.embed-dock{position:static;flex:none;width:200px;max-width:none;margin:0;z-index:auto;box-shadow:none;overflow:hidden;align-self:center}
+.embed-dock{position:static;flex:none;width:256px;max-width:none;margin:0;z-index:auto;box-shadow:none;overflow:hidden;align-self:center}
 .embed-caption{flex-direction:row;align-items:center;justify-content:space-between;gap:8px;padding:2px 8px;font-size:9px;white-space:nowrap}
 .embed-caption>span:nth-child(2){display:none}
 .embed-caption #embed-provider{overflow:hidden;text-overflow:ellipsis}
 .embed-source{flex:none}.embed-source #embed-source-label{display:none}
-#media-container{min-height:112px;height:112px}
-#media-container iframe,#media-container iframe.soundcloud-embed{min-height:112px;height:112px}
-#media-container:has(.soundcloud-embed){min-height:112px}
+#media-container{min-height:144px;height:144px}
+#media-container iframe,#media-container iframe.soundcloud-embed{min-height:144px;height:144px}
+#media-container:has(.soundcloud-embed){min-height:144px}
 .main-nav{top:var(--header-height)}
 html{scroll-padding-top:130px}
 @media(max-width:900px){.strip-progress{flex-basis:120px}.strip-tools .volume-control{display:none}.now-track{flex-basis:150px}}
 @media(max-width:700px){
   :root{--header-height:84px}
-  body.has-embed{--header-height:218px}
+  body.has-embed{--header-height:250px}
   .site-header{display:grid;grid-template-columns:1fr auto;grid-template-areas:"mark fav" "strip strip" "dock dock";align-content:center;justify-items:stretch;row-gap:4px;column-gap:8px;padding:6px 0}
   .site-header .wordmark{grid-area:mark}.header-actions{grid-area:fav}
   .site-header .listening-strip{grid-area:strip;margin:0;padding:0}
@@ -69,3 +69,6 @@ html{scroll-padding-top:130px}
   .site-header .wordmark>span{font-size:20px}
   .now-track{flex:1 1 0}.strip-progress{display:none}
 }
+
+/* Reading Companion: chapter list is sticky and runs to the bottom of the viewport */
+@media(min-width:901px){.essay-toc{position:sticky;top:calc(var(--header-height) + 62px);max-height:calc(100vh - var(--header-height) - 62px - 16px);height:calc(100vh - var(--header-height) - 62px - 16px)}}

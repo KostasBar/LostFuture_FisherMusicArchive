@@ -309,7 +309,7 @@ async function main() {
         assert.equal(r.hidden, false, `${width}px ${title}: dock visible`);
         assert.ok(r.inHeader, `${width}px ${title}: dock inside header`);
         assert.ok(r.navClear, `${width}px ${title}: nav below header`);
-        assert.ok(r.dockH <= 160, `${width}px ${title}: dock is small`);
+        assert.ok(r.dockH <= 200, `${width}px ${title}: dock is small`);
       }
     }
   });
