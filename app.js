@@ -1252,7 +1252,7 @@
     const title = item?.title || item?.album || 'Untitled';
     const art = item?.image;
     if (art) return '<div class="cover-art '+esc(extra)+'"><img src="'+esc(art)+'" alt="'+esc(title)+' — εξώφυλλο" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>';
-    return '<div class="cover-art cover-placeholder '+esc(extra)+'" role="img" aria-label="Δεν έχει προστεθεί εξώφυλλο"><strong>'+esc(title)+'</strong></div>';
+    return '<div class="cover-art cover-placeholder '+esc(extra)+'" role="img" aria-label="Δεν έχει προστεθεί εξώφυλλο"><strong data-text="'+esc(title)+'"></strong></div>';
   }
   function tags(item, limit = 2) {
     return (item.tags || []).slice(0,limit).map(tag => '<button class="tag" data-action="theme" data-value="'+esc(tag)+'">'+esc(tag)+'</button>').join('');
@@ -1289,7 +1289,7 @@
     const orphans = filteredTracks().filter(track => !track.albumId);
     const representedArtists=new Set([...albums.map(album=>album.artist),...orphans.map(track=>track.artist)]);
     const bareArtists = filteredArtists().filter(artist => !representedArtists.has(artist.name) && matchesBareArtist(artist));
-    let html = albums.length ? '<div class="record-grid">'+albums.map(album => '<article class="record-card"><div class="record-art-wrap"><button class="record-open" data-action="record" data-id="'+album.id+'" aria-label="Άνοιγμα δίσκου: '+esc(album.title)+'">'+cover(album)+'</button>'+heartButton(album.id,'album','art-heart')+'<button class="art-play" data-action="play-album" data-id="'+album.id+'" aria-label="Αναπαραγωγή δίσκου: '+esc(album.title)+'"'+(!playable(album.trackIds.map(id => trackMap.get(id))).length?' disabled':'')+'>'+icon('play')+'</button></div><div class="record-text"><h3><button class="record-title-button" data-action="record" data-id="'+album.id+'">'+esc(album.title)+'</button></h3><p class="record-artist">'+esc(album.artist)+'</p><div class="record-meta"><span>'+trackYear(album)+(album.genre?' / '+esc(album.genre):'')+'</span><span class="essay-count">'+album.essayIds.length+' ESSAY'+(album.essayIds.length===1?'':'S')+'</span></div><div class="record-tags">'+tags(album)+'</div></div></article>').join('')+'</div>' : '';
+    let html = albums.length ? '<div class="record-grid">'+albums.map(album => '<article class="record-card"><div class="record-art-wrap"><button class="record-open" data-action="record" data-id="'+album.id+'" aria-label="Άνοιγμα δίσκου: '+esc(album.title)+'"><span aria-hidden="true">'+cover(album)+'</span></button>'+heartButton(album.id,'album','art-heart')+'<button class="art-play" data-action="play-album" data-id="'+album.id+'" aria-label="Αναπαραγωγή δίσκου: '+esc(album.title)+'"'+(!playable(album.trackIds.map(id => trackMap.get(id))).length?' disabled':'')+'>'+icon('play')+'</button></div><div class="record-text"><h3><button class="record-title-button" data-action="record" data-id="'+album.id+'">'+esc(album.title)+'</button></h3><p class="record-artist">'+esc(album.artist)+'</p><div class="record-meta"><span>'+trackYear(album)+(album.genre?' / '+esc(album.genre):'')+'</span><span class="essay-count">'+album.essayIds.length+' ESSAY'+(album.essayIds.length===1?'':'S')+'</span></div><div class="record-tags">'+tags(album)+'</div></div></article>').join('')+'</div>' : '';
     if (orphans.length) html += '<section class="orphan-section"><p class="eyebrow">BEYOND THE ALBUM</p><h3>Singles &amp; other transmissions</h3>'+orphans.map(track => trackRow(track,'view',{showAlbum:true,link:true})).join('')+'</section>';
     if (bareArtists.length) html += '<section class="orphan-section"><h3>Artist references</h3><div class="artist-chips">'+bareArtists.map(artist => '<button class="artist-chip" data-action="artist" data-id="'+artist.id+'">'+esc(artist.name)+'</button>').join('')+'</div></section>';
     if (!html) html = empty();
@@ -1461,6 +1461,7 @@
     if (!$('embed-source').hidden) {
       $('embed-source').href = current.sourceUrl;
       $('embed-source-label').textContent = 'Άνοιγμα στο '+providerName;
+      $('embed-source').setAttribute('aria-label','Άνοιγμα στο '+providerName);
     }
     document.querySelectorAll('[data-track-id]').forEach(row=>{
       const active = row.dataset.trackId===current.track?.id;
@@ -1651,7 +1652,7 @@
     $('close-lyrics').addEventListener('click',()=>$('lyrics-dialog').close());
     document.querySelectorAll('dialog').forEach(dialog=>dialog.addEventListener('click',event=>{if(event.target===dialog){const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)dialog.close();}}));
     document.addEventListener('error',event=>{
-      if(event.target instanceof HTMLImageElement && event.target.closest('.cover-art')) {const parent=event.target.parentElement;parent.classList.add('cover-placeholder');parent.innerHTML='<strong>NO COVER<br>ON FILE</strong>';}
+      if(event.target instanceof HTMLImageElement && event.target.closest('.cover-art')) {const parent=event.target.parentElement;parent.classList.add('cover-placeholder');parent.innerHTML='<strong data-text="NO COVER\nON FILE"></strong>';}
     },true);
     document.addEventListener('keydown',event=>{
       const isEditing=event.target.closest('input,textarea,select,[contenteditable="true"]');
