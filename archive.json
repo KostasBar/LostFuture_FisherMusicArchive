@@ -647,12 +647,139 @@
           "album": {
             "title": "Another Green World",
             "year": 1975,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/bNwhtnaoVZU/mqdefault.jpg",
             "genre": "Ambient / Art rock",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "Sky Saw",
+              "link": "https://www.youtube.com/watch?v=bNwhtnaoVZU",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/bNwhtnaoVZU/mqdefault.jpg"
+            },
+            {
+              "title": "Over Fire Island",
+              "link": "https://www.youtube.com/watch?v=D9CEpxQq0ls",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/D9CEpxQq0ls/mqdefault.jpg"
+            },
+            {
+              "title": "St. Elmo's Fire",
+              "link": "https://www.youtube.com/watch?v=AZKch8dZ61w",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/AZKch8dZ61w/mqdefault.jpg"
+            },
+            {
+              "title": "In Dark Trees",
+              "link": "https://www.youtube.com/watch?v=OH4oeGU_o1U",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/OH4oeGU_o1U/mqdefault.jpg"
+            },
+            {
+              "title": "The Big Ship",
+              "link": "https://www.youtube.com/watch?v=2Tqy6be0Juc",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/2Tqy6be0Juc/mqdefault.jpg"
+            },
+            {
+              "title": "I'll Come Running",
+              "link": "https://www.youtube.com/watch?v=KY1Xxl9ZyfM",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/KY1Xxl9ZyfM/mqdefault.jpg"
+            },
+            {
+              "title": "Another Green World",
+              "link": "https://www.youtube.com/watch?v=X1GH9WN92s0",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/X1GH9WN92s0/mqdefault.jpg"
+            },
+            {
+              "title": "Sombre Reptiles",
+              "link": "https://www.youtube.com/watch?v=2n3_bLgx4l8",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/2n3_bLgx4l8/mqdefault.jpg"
+            },
+            {
+              "title": "Little Fishes",
+              "link": "https://www.youtube.com/watch?v=Rzkbu0pA71o",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/Rzkbu0pA71o/mqdefault.jpg"
+            },
+            {
+              "title": "Golden Hours",
+              "link": "https://www.youtube.com/watch?v=Xkwi8N7Ghw8",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/Xkwi8N7Ghw8/mqdefault.jpg"
+            },
+            {
+              "title": "Becalmed",
+              "link": "https://www.youtube.com/watch?v=DyLn_uFXBFw",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/DyLn_uFXBFw/mqdefault.jpg"
+            },
+            {
+              "title": "Zawinul/Lava",
+              "link": "https://www.youtube.com/watch?v=JCNdsm3YLAg",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/JCNdsm3YLAg/mqdefault.jpg"
+            },
+            {
+              "title": "Everything Merges with the Night",
+              "link": "https://www.youtube.com/watch?v=WQjrTh33gUs",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/WQjrTh33gUs/mqdefault.jpg"
+            },
+            {
+              "title": "Spirits Drifting",
+              "link": "https://www.youtube.com/watch?v=QqjF3xTpuaw",
+              "year": 1975,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/QqjF3xTpuaw/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "Joy Division",
@@ -662,12 +789,103 @@
           "album": {
             "title": "Unknown Pleasures",
             "year": 1979,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/TJ8rjndjJ8g/mqdefault.jpg",
             "genre": "Post-punk",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "Disorder",
+              "link": "https://www.youtube.com/watch?v=TJ8rjndjJ8g",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/TJ8rjndjJ8g/mqdefault.jpg"
+            },
+            {
+              "title": "Day of the Lords",
+              "link": "https://www.youtube.com/watch?v=nFgfQcCmbs0",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/nFgfQcCmbs0/mqdefault.jpg"
+            },
+            {
+              "title": "Candidate",
+              "link": "https://www.youtube.com/watch?v=10qIQjYmsNM",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/10qIQjYmsNM/mqdefault.jpg"
+            },
+            {
+              "title": "Insight",
+              "link": "https://www.youtube.com/watch?v=C3jp5YKrSrg",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/C3jp5YKrSrg/mqdefault.jpg"
+            },
+            {
+              "title": "New Dawn Fades",
+              "link": "https://www.youtube.com/watch?v=lBykvBKMeec",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/lBykvBKMeec/mqdefault.jpg"
+            },
+            {
+              "title": "She's Lost Control",
+              "link": "https://www.youtube.com/watch?v=4KyakbA43cI",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/4KyakbA43cI/mqdefault.jpg"
+            },
+            {
+              "title": "Shadowplay",
+              "link": "https://www.youtube.com/watch?v=dxDzCk7POOM",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/dxDzCk7POOM/mqdefault.jpg"
+            },
+            {
+              "title": "Wilderness",
+              "link": "https://www.youtube.com/watch?v=yIkP_l-HJvE",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/yIkP_l-HJvE/mqdefault.jpg"
+            },
+            {
+              "title": "Interzone",
+              "link": "https://www.youtube.com/watch?v=9QLrW6E1W9M",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/9QLrW6E1W9M/mqdefault.jpg"
+            },
+            {
+              "title": "I Remember Nothing",
+              "link": "https://www.youtube.com/watch?v=HlD3K51q8MU",
+              "year": 1979,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/HlD3K51q8MU/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "Joy Division",
@@ -677,12 +895,94 @@
           "album": {
             "title": "Closer",
             "year": 1980,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/iq_1sW0-3Ic/mqdefault.jpg",
             "genre": "Post-punk",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "Atrocity Exhibition",
+              "link": "https://www.youtube.com/watch?v=iq_1sW0-3Ic",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/iq_1sW0-3Ic/mqdefault.jpg"
+            },
+            {
+              "title": "Isolation",
+              "link": "https://www.youtube.com/watch?v=y2dOn5L1jPU",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/y2dOn5L1jPU/mqdefault.jpg"
+            },
+            {
+              "title": "Passover",
+              "link": "https://www.youtube.com/watch?v=EnZqDJ1QNvE",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/EnZqDJ1QNvE/mqdefault.jpg"
+            },
+            {
+              "title": "Colony",
+              "link": "https://www.youtube.com/watch?v=X_s3FBfmydo",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/X_s3FBfmydo/mqdefault.jpg"
+            },
+            {
+              "title": "A Means to an End",
+              "link": "https://www.youtube.com/watch?v=keB6csaUyXU",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/keB6csaUyXU/mqdefault.jpg"
+            },
+            {
+              "title": "Heart and Soul",
+              "link": "https://www.youtube.com/watch?v=1OcItcKy5vY",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/1OcItcKy5vY/mqdefault.jpg"
+            },
+            {
+              "title": "Twenty Four Hours",
+              "link": "https://www.youtube.com/watch?v=qQRrENPOwiI",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/qQRrENPOwiI/mqdefault.jpg"
+            },
+            {
+              "title": "The Eternal",
+              "link": "https://www.youtube.com/watch?v=eyqWdoTwGHw",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/eyqWdoTwGHw/mqdefault.jpg"
+            },
+            {
+              "title": "Decades",
+              "link": "https://www.youtube.com/watch?v=vUhiu4XcY9s",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/vUhiu4XcY9s/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "Joy Division",
@@ -742,12 +1042,103 @@
           "album": {
             "title": "Seventeen Seconds",
             "year": 1980,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/K1pIcF2E1LM/mqdefault.jpg",
             "genre": "Post-punk / Gothic rock",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "A Reflection",
+              "link": "https://www.youtube.com/watch?v=K1pIcF2E1LM",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/K1pIcF2E1LM/mqdefault.jpg"
+            },
+            {
+              "title": "Play for Today",
+              "link": "https://www.youtube.com/watch?v=zJ5iy2RRrR4",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/zJ5iy2RRrR4/mqdefault.jpg"
+            },
+            {
+              "title": "Secrets",
+              "link": "https://www.youtube.com/watch?v=GgVTmLz2GW0",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/GgVTmLz2GW0/mqdefault.jpg"
+            },
+            {
+              "title": "In Your House",
+              "link": "https://www.youtube.com/watch?v=JNy_hCQTQVg",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/JNy_hCQTQVg/mqdefault.jpg"
+            },
+            {
+              "title": "Three",
+              "link": "https://www.youtube.com/watch?v=-16W16D0HMo",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/-16W16D0HMo/mqdefault.jpg"
+            },
+            {
+              "title": "The Final Sound",
+              "link": "https://www.youtube.com/watch?v=LPvanmL9fYc",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/LPvanmL9fYc/mqdefault.jpg"
+            },
+            {
+              "title": "A Forest",
+              "link": "https://www.youtube.com/watch?v=SbAxbmAHgx4",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/SbAxbmAHgx4/mqdefault.jpg"
+            },
+            {
+              "title": "M",
+              "link": "https://www.youtube.com/watch?v=MXGd2jqDhos",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/MXGd2jqDhos/mqdefault.jpg"
+            },
+            {
+              "title": "At Night",
+              "link": "https://www.youtube.com/watch?v=cYvOfCo8nbE",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/cYvOfCo8nbE/mqdefault.jpg"
+            },
+            {
+              "title": "Seventeen Seconds",
+              "link": "https://www.youtube.com/watch?v=NRI5fDAtw5s",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/NRI5fDAtw5s/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "The Cure",
@@ -757,12 +1148,85 @@
           "album": {
             "title": "Pornography",
             "year": 1982,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/pHs9aEXGKPg/mqdefault.jpg",
             "genre": "Post-punk / Gothic rock",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "One Hundred Years",
+              "link": "https://www.youtube.com/watch?v=pHs9aEXGKPg",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/pHs9aEXGKPg/mqdefault.jpg"
+            },
+            {
+              "title": "A Short Term Effect",
+              "link": "https://www.youtube.com/watch?v=qSI2Nxjp3gs",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/qSI2Nxjp3gs/mqdefault.jpg"
+            },
+            {
+              "title": "The Hanging Garden",
+              "link": "https://www.youtube.com/watch?v=usnwN2Z5RGk",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/usnwN2Z5RGk/mqdefault.jpg"
+            },
+            {
+              "title": "Siamese Twins",
+              "link": "https://www.youtube.com/watch?v=BYFDRFv5g2Q",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/BYFDRFv5g2Q/mqdefault.jpg"
+            },
+            {
+              "title": "The Figurehead",
+              "link": "https://www.youtube.com/watch?v=pbrqsNgRa9Y",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/pbrqsNgRa9Y/mqdefault.jpg"
+            },
+            {
+              "title": "A Strange Day",
+              "link": "https://www.youtube.com/watch?v=SHsrOXiP15A",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/SHsrOXiP15A/mqdefault.jpg"
+            },
+            {
+              "title": "Cold",
+              "link": "https://www.youtube.com/watch?v=v_jm9Ga-U0w",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/v_jm9Ga-U0w/mqdefault.jpg"
+            },
+            {
+              "title": "Pornography",
+              "link": "https://www.youtube.com/watch?v=YSiSJejKl-M",
+              "year": 1982,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/YSiSJejKl-M/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "Radiohead",
@@ -826,12 +1290,103 @@
           "album": {
             "title": "Orchestral Manoeuvres in the Dark",
             "year": 1980,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/IRqfQcHI6EQ/mqdefault.jpg",
             "genre": "Synth-pop",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "Bunker Soldiers",
+              "link": "https://www.youtube.com/watch?v=IRqfQcHI6EQ",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/IRqfQcHI6EQ/mqdefault.jpg"
+            },
+            {
+              "title": "Almost",
+              "link": "https://www.youtube.com/watch?v=s0oGOVDMZOo",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/s0oGOVDMZOo/mqdefault.jpg"
+            },
+            {
+              "title": "Mystereality",
+              "link": "https://www.youtube.com/watch?v=Lfs2ZKPlU0Y",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/Lfs2ZKPlU0Y/mqdefault.jpg"
+            },
+            {
+              "title": "Electricity",
+              "link": "https://www.youtube.com/watch?v=SJpX-wNgZ00",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/SJpX-wNgZ00/mqdefault.jpg"
+            },
+            {
+              "title": "The Messerschmitt Twins",
+              "link": "https://www.youtube.com/watch?v=z_oVRJ088BE",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/z_oVRJ088BE/mqdefault.jpg"
+            },
+            {
+              "title": "Messages",
+              "link": "https://www.youtube.com/watch?v=6P4ELM0nB9M",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/6P4ELM0nB9M/mqdefault.jpg"
+            },
+            {
+              "title": "Julia's Song",
+              "link": "https://www.youtube.com/watch?v=M2irYat2wf4",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/M2irYat2wf4/mqdefault.jpg"
+            },
+            {
+              "title": "Red Frame/White Light",
+              "link": "https://www.youtube.com/watch?v=Jq3k1OTZjWY",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/Jq3k1OTZjWY/mqdefault.jpg"
+            },
+            {
+              "title": "Dancing",
+              "link": "https://www.youtube.com/watch?v=VVaDw5zU9do",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/VVaDw5zU9do/mqdefault.jpg"
+            },
+            {
+              "title": "Pretending to See the Future",
+              "link": "https://www.youtube.com/watch?v=1YXu7vRJ5tA",
+              "year": 1980,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/1YXu7vRJ5tA/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "New Order",
@@ -841,12 +1396,85 @@
           "album": {
             "title": "Movement",
             "year": 1981,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/qGHDPbDYJdY/mqdefault.jpg",
             "genre": "Synth-pop / Post-punk",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "Dreams Never End",
+              "link": "https://www.youtube.com/watch?v=qGHDPbDYJdY",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/qGHDPbDYJdY/mqdefault.jpg"
+            },
+            {
+              "title": "Truth",
+              "link": "https://www.youtube.com/watch?v=2gpAv-S3avE",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/2gpAv-S3avE/mqdefault.jpg"
+            },
+            {
+              "title": "Senses",
+              "link": "https://www.youtube.com/watch?v=992LC5cwxOw",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/992LC5cwxOw/mqdefault.jpg"
+            },
+            {
+              "title": "Chosen Time",
+              "link": "https://www.youtube.com/watch?v=jR1u_SsneNs",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/jR1u_SsneNs/mqdefault.jpg"
+            },
+            {
+              "title": "ICB",
+              "link": "https://www.youtube.com/watch?v=Z6Th0P0Y24o",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/Z6Th0P0Y24o/mqdefault.jpg"
+            },
+            {
+              "title": "The Him",
+              "link": "https://www.youtube.com/watch?v=QctavC281es",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/QctavC281es/mqdefault.jpg"
+            },
+            {
+              "title": "Doubts Even Here",
+              "link": "https://www.youtube.com/watch?v=-cRALur57P4",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/-cRALur57P4/mqdefault.jpg"
+            },
+            {
+              "title": "Denial",
+              "link": "https://www.youtube.com/watch?v=UNwFlESWHnE",
+              "year": 1981,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/UNwFlESWHnE/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "New Order",
@@ -856,12 +1484,85 @@
           "album": {
             "title": "Power, Corruption & Lies",
             "year": 1983,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/gG9fEaITgCk/mqdefault.jpg",
             "genre": "Synth-pop / Post-punk",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "Age of Consent",
+              "link": "https://www.youtube.com/watch?v=gG9fEaITgCk",
+              "year": 1983,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/gG9fEaITgCk/mqdefault.jpg"
+            },
+            {
+              "title": "We All Stand",
+              "link": "https://www.youtube.com/watch?v=KhA4gbgFG4Y",
+              "year": 1983,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/KhA4gbgFG4Y/mqdefault.jpg"
+            },
+            {
+              "title": "The Village",
+              "link": "https://www.youtube.com/watch?v=A3Pm1f4koNc",
+              "year": 1983,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/A3Pm1f4koNc/mqdefault.jpg"
+            },
+            {
+              "title": "5 8 6",
+              "link": "https://www.youtube.com/watch?v=lEmhfcoMiDo",
+              "year": 1983,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/lEmhfcoMiDo/mqdefault.jpg"
+            },
+            {
+              "title": "Your Silent Face",
+              "link": "https://www.youtube.com/watch?v=MEl0Chq36lc",
+              "year": 1983,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/MEl0Chq36lc/mqdefault.jpg"
+            },
+            {
+              "title": "Ultraviolence",
+              "link": "https://www.youtube.com/watch?v=st-XfDSg6NY",
+              "year": 1983,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/st-XfDSg6NY/mqdefault.jpg"
+            },
+            {
+              "title": "Ecstasy",
+              "link": "https://www.youtube.com/watch?v=sIZeIeBbIKI",
+              "year": 1983,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/sIZeIeBbIKI/mqdefault.jpg"
+            },
+            {
+              "title": "Leave Me Alone",
+              "link": "https://www.youtube.com/watch?v=2zpYieracgw",
+              "year": 1983,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/2zpYieracgw/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "New Order",
@@ -939,12 +1640,130 @@
           "album": {
             "title": "My Beautiful Dark Twisted Fantasy",
             "year": 2010,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/UTH1VNHLjng/mqdefault.jpg",
             "genre": "Hip hop",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "Dark Fantasy",
+              "link": "https://www.youtube.com/watch?v=UTH1VNHLjng",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/UTH1VNHLjng/mqdefault.jpg"
+            },
+            {
+              "title": "Gorgeous",
+              "link": "https://www.youtube.com/watch?v=miJAfs7jhak",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/miJAfs7jhak/mqdefault.jpg"
+            },
+            {
+              "title": "Power",
+              "link": "https://www.youtube.com/watch?v=k8JflBNovLE",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/k8JflBNovLE/mqdefault.jpg"
+            },
+            {
+              "title": "All of the Lights (Interlude)",
+              "link": "https://www.youtube.com/watch?v=WHxRd_va950",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/WHxRd_va950/mqdefault.jpg"
+            },
+            {
+              "title": "All of the Lights",
+              "link": "https://www.youtube.com/watch?v=DTq4XEliPag",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/DTq4XEliPag/mqdefault.jpg"
+            },
+            {
+              "title": "Monster",
+              "link": "https://www.youtube.com/watch?v=pS6HRKZQLFA",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/pS6HRKZQLFA/mqdefault.jpg"
+            },
+            {
+              "title": "So Appalled",
+              "link": "https://www.youtube.com/watch?v=0o9HzQ3zAcE",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/0o9HzQ3zAcE/mqdefault.jpg"
+            },
+            {
+              "title": "Devil in a New Dress",
+              "link": "https://www.youtube.com/watch?v=sk3rpYkiHe8",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/sk3rpYkiHe8/mqdefault.jpg"
+            },
+            {
+              "title": "Runaway",
+              "link": "https://www.youtube.com/watch?v=VhEoCOWUtcU",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/VhEoCOWUtcU/mqdefault.jpg"
+            },
+            {
+              "title": "Hell of a Life",
+              "link": "https://www.youtube.com/watch?v=tJKNcI6jC6A",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/tJKNcI6jC6A/mqdefault.jpg"
+            },
+            {
+              "title": "Blame Game",
+              "link": "https://www.youtube.com/watch?v=6mp72xUirfs",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/6mp72xUirfs/mqdefault.jpg"
+            },
+            {
+              "title": "Lost in the World",
+              "link": "https://www.youtube.com/watch?v=1nawiZsuFI8",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/1nawiZsuFI8/mqdefault.jpg"
+            },
+            {
+              "title": "Who Will Survive in America",
+              "link": "https://www.youtube.com/watch?v=6vEgMQuJn1A",
+              "year": 2010,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/6vEgMQuJn1A/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "Drake",
@@ -979,12 +1798,94 @@
           "album": {
             "title": "James Blake",
             "year": 2011,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/0O-1knMx54k/mqdefault.jpg",
             "genre": "Electronic / Post-dubstep",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "Unluck",
+              "link": "https://www.youtube.com/watch?v=0O-1knMx54k",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/0O-1knMx54k/mqdefault.jpg"
+            },
+            {
+              "title": "The Wilhelm Scream",
+              "link": "https://www.youtube.com/watch?v=F98lMA1p_IE",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/F98lMA1p_IE/mqdefault.jpg"
+            },
+            {
+              "title": "I Never Learnt to Share",
+              "link": "https://www.youtube.com/watch?v=BZSoMagoqtI",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/BZSoMagoqtI/mqdefault.jpg"
+            },
+            {
+              "title": "Lindisfarne I",
+              "link": "https://www.youtube.com/watch?v=a_nn5p36atk",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/a_nn5p36atk/mqdefault.jpg"
+            },
+            {
+              "title": "Lindisfarne II",
+              "link": "https://www.youtube.com/watch?v=qizKSsfwots",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/qizKSsfwots/mqdefault.jpg"
+            },
+            {
+              "title": "Limit to Your Love",
+              "link": "https://www.youtube.com/watch?v=oOT2-OTebx0",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/oOT2-OTebx0/mqdefault.jpg"
+            },
+            {
+              "title": "Why Don't You Call Me",
+              "link": "https://www.youtube.com/watch?v=MGkfwphzyA4",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/MGkfwphzyA4/mqdefault.jpg"
+            },
+            {
+              "title": "I Mind",
+              "link": "https://www.youtube.com/watch?v=AXEnnfZNkk4",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/AXEnnfZNkk4/mqdefault.jpg"
+            },
+            {
+              "title": "Measurements",
+              "link": "https://www.youtube.com/watch?v=KbvYyNkzNKM",
+              "year": 2011,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/KbvYyNkzNKM/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "James Blake",
@@ -994,12 +1895,103 @@
           "album": {
             "title": "Overgrown",
             "year": 2013,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/xpKF0KmuDp0/mqdefault.jpg",
             "genre": "Electronic / Post-dubstep",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "Overgrown",
+              "link": "https://www.youtube.com/watch?v=xpKF0KmuDp0",
+              "year": 2013,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/xpKF0KmuDp0/mqdefault.jpg"
+            },
+            {
+              "title": "I Am Sold",
+              "link": "https://www.youtube.com/watch?v=cDohRTUpW_E",
+              "year": 2013,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/cDohRTUpW_E/mqdefault.jpg"
+            },
+            {
+              "title": "Life Round Here",
+              "link": "https://www.youtube.com/watch?v=0JdGPwBXqfs",
+              "year": 2013,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/0JdGPwBXqfs/mqdefault.jpg"
+            },
+            {
+              "title": "Take a Fall for Me",
+              "link": "https://www.youtube.com/watch?v=FLb6CVyqtK4",
+              "year": 2013,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/FLb6CVyqtK4/mqdefault.jpg"
+            },
+            {
+              "title": "Retrograde",
+              "link": "https://www.youtube.com/watch?v=4texipD7faM",
+              "year": 2013,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/4texipD7faM/mqdefault.jpg"
+            },
+            {
+              "title": "DLM",
+              "link": "https://www.youtube.com/watch?v=Vi3_ultQxCI",
+              "year": 2013,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/Vi3_ultQxCI/mqdefault.jpg"
+            },
+            {
+              "title": "Digital Lion",
+              "link": "https://www.youtube.com/watch?v=zZnaLUySEcY",
+              "year": 2013,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/zZnaLUySEcY/mqdefault.jpg"
+            },
+            {
+              "title": "Voyeur",
+              "link": "https://www.youtube.com/watch?v=3sXlYO3UwuI",
+              "year": 2013,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/3sXlYO3UwuI/mqdefault.jpg"
+            },
+            {
+              "title": "To the Last",
+              "link": "https://www.youtube.com/watch?v=jsI53Q9Ghfk",
+              "year": 2013,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/jsI53Q9Ghfk/mqdefault.jpg"
+            },
+            {
+              "title": "Our Love Comes Back",
+              "link": "https://www.youtube.com/watch?v=WcTp1jtcDb8",
+              "year": 2013,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/WcTp1jtcDb8/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "James Blake",
@@ -1804,12 +2796,130 @@
           "album": {
             "title": "Whatever People Say I Am, That's What I'm Not",
             "year": 2006,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/Zw4WjFKZfI0/mqdefault.jpg",
             "genre": "Indie rock",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "The View from the Afternoon",
+              "link": "https://www.youtube.com/watch?v=Zw4WjFKZfI0",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/Zw4WjFKZfI0/mqdefault.jpg"
+            },
+            {
+              "title": "I Bet You Look Good on the Dancefloor",
+              "link": "https://www.youtube.com/watch?v=pK7egZaT3hs",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/pK7egZaT3hs/mqdefault.jpg"
+            },
+            {
+              "title": "Fake Tales of San Francisco",
+              "link": "https://www.youtube.com/watch?v=rMIGONn-Gxk",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/rMIGONn-Gxk/mqdefault.jpg"
+            },
+            {
+              "title": "Dancing Shoes",
+              "link": "https://www.youtube.com/watch?v=25xNOeXvQLY",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/25xNOeXvQLY/mqdefault.jpg"
+            },
+            {
+              "title": "You Probably Couldn't See for the Lights but You Were Staring Straight at Me",
+              "link": "https://www.youtube.com/watch?v=cfetybygLkk",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/cfetybygLkk/mqdefault.jpg"
+            },
+            {
+              "title": "Still Take You Home",
+              "link": "https://www.youtube.com/watch?v=OfG4UfH38Cs",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/OfG4UfH38Cs/mqdefault.jpg"
+            },
+            {
+              "title": "Riot Van",
+              "link": "https://www.youtube.com/watch?v=a62FZZa3fjE",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/a62FZZa3fjE/mqdefault.jpg"
+            },
+            {
+              "title": "Red Light Indicates Doors Are Secured",
+              "link": "https://www.youtube.com/watch?v=u8PjGQLO9mI",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/u8PjGQLO9mI/mqdefault.jpg"
+            },
+            {
+              "title": "Mardy Bum",
+              "link": "https://www.youtube.com/watch?v=dO368WjwyFs",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/dO368WjwyFs/mqdefault.jpg"
+            },
+            {
+              "title": "Perhaps Vampires Is a Bit Strong But…",
+              "link": "https://www.youtube.com/watch?v=53y82WWjea0",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/53y82WWjea0/mqdefault.jpg"
+            },
+            {
+              "title": "When the Sun Goes Down",
+              "link": "https://www.youtube.com/watch?v=EqkBRVukQmE",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/EqkBRVukQmE/mqdefault.jpg"
+            },
+            {
+              "title": "From the Ritz to the Rubble",
+              "link": "https://www.youtube.com/watch?v=H8bNHRVwzyA",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/H8bNHRVwzyA/mqdefault.jpg"
+            },
+            {
+              "title": "A Certain Romance",
+              "link": "https://www.youtube.com/watch?v=zMupng6KQeE",
+              "year": 2006,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/zMupng6KQeE/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "James Blunt",
@@ -1986,12 +3096,121 @@
           "album": {
             "title": "All Mod Cons",
             "year": 1978,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/UChgYxZ0_so/mqdefault.jpg",
             "genre": "Mod revival / Post-punk",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "All Mod Cons",
+              "link": "https://www.youtube.com/watch?v=UChgYxZ0_so",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/UChgYxZ0_so/mqdefault.jpg"
+            },
+            {
+              "title": "To Be Someone (Didn't We Have a Nice Time)",
+              "link": "https://www.youtube.com/watch?v=R57qzdafRoU",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/R57qzdafRoU/mqdefault.jpg"
+            },
+            {
+              "title": "Mr. Clean",
+              "link": "https://www.youtube.com/watch?v=j3u1LsoiL18",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/j3u1LsoiL18/mqdefault.jpg"
+            },
+            {
+              "title": "David Watts",
+              "link": "https://www.youtube.com/watch?v=5wRGnbqZBeE",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/5wRGnbqZBeE/mqdefault.jpg"
+            },
+            {
+              "title": "English Rose",
+              "link": "https://www.youtube.com/watch?v=Zve5DJn_9R8",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/Zve5DJn_9R8/mqdefault.jpg"
+            },
+            {
+              "title": "In the Crowd",
+              "link": "https://www.youtube.com/watch?v=b6pO2XkK88I",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/b6pO2XkK88I/mqdefault.jpg"
+            },
+            {
+              "title": "Billy Hunt",
+              "link": "https://www.youtube.com/watch?v=4A6GeBiHp1A",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/4A6GeBiHp1A/mqdefault.jpg"
+            },
+            {
+              "title": "It's Too Bad",
+              "link": "https://www.youtube.com/watch?v=KJiRsy7SBac",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/KJiRsy7SBac/mqdefault.jpg"
+            },
+            {
+              "title": "Fly",
+              "link": "https://www.youtube.com/watch?v=H7mOmYa--x0",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/H7mOmYa--x0/mqdefault.jpg"
+            },
+            {
+              "title": "The Place I Love",
+              "link": "https://www.youtube.com/watch?v=YPqcR2SHwko",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/YPqcR2SHwko/mqdefault.jpg"
+            },
+            {
+              "title": "'A' Bomb in Wardour Street",
+              "link": "https://www.youtube.com/watch?v=ZMhQNusfft8",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/ZMhQNusfft8/mqdefault.jpg"
+            },
+            {
+              "title": "Down in the Tube Station at Midnight",
+              "link": "https://www.youtube.com/watch?v=rKcc_I9NXvM",
+              "year": 1978,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/rKcc_I9NXvM/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "The Jam",
@@ -3006,12 +4225,139 @@
           "album": {
             "title": "Please Please Me",
             "year": 1963,
-            "image": "",
+            "image": "https://i.ytimg.com/vi/oxwAB3SECtc/mqdefault.jpg",
             "genre": "Beat / Pop",
             "themes": [],
             "note": ""
           },
-          "songs": []
+          "songs": [
+            {
+              "title": "I Saw Her Standing There",
+              "link": "https://www.youtube.com/watch?v=oxwAB3SECtc",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/oxwAB3SECtc/mqdefault.jpg"
+            },
+            {
+              "title": "Misery",
+              "link": "https://www.youtube.com/watch?v=qhbcN3ew9z0",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/qhbcN3ew9z0/mqdefault.jpg"
+            },
+            {
+              "title": "Anna (Go to Him)",
+              "link": "https://www.youtube.com/watch?v=b3zNKWyLfus",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/b3zNKWyLfus/mqdefault.jpg"
+            },
+            {
+              "title": "Chains",
+              "link": "https://www.youtube.com/watch?v=rJOhavaeJYk",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/rJOhavaeJYk/mqdefault.jpg"
+            },
+            {
+              "title": "Boys",
+              "link": "https://www.youtube.com/watch?v=Qr8OuW5JJgQ",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/Qr8OuW5JJgQ/mqdefault.jpg"
+            },
+            {
+              "title": "Ask Me Why",
+              "link": "https://www.youtube.com/watch?v=2ttGjtfQ7EA",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/2ttGjtfQ7EA/mqdefault.jpg"
+            },
+            {
+              "title": "Please Please Me",
+              "link": "https://www.youtube.com/watch?v=czw8eqepir8",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/czw8eqepir8/mqdefault.jpg"
+            },
+            {
+              "title": "Love Me Do",
+              "link": "https://www.youtube.com/watch?v=0pGOFX1D_jg",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/0pGOFX1D_jg/mqdefault.jpg"
+            },
+            {
+              "title": "P.S. I Love You",
+              "link": "https://www.youtube.com/watch?v=MA5DkiVKSlM",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/MA5DkiVKSlM/mqdefault.jpg"
+            },
+            {
+              "title": "Baby It's You",
+              "link": "https://www.youtube.com/watch?v=AWUTlM6hz0g",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/AWUTlM6hz0g/mqdefault.jpg"
+            },
+            {
+              "title": "Do You Want to Know a Secret",
+              "link": "https://www.youtube.com/watch?v=uRQ7ecvU56k",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/uRQ7ecvU56k/mqdefault.jpg"
+            },
+            {
+              "title": "A Taste of Honey",
+              "link": "https://www.youtube.com/watch?v=MkQ1eOcl5ug",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/MkQ1eOcl5ug/mqdefault.jpg"
+            },
+            {
+              "title": "There's a Place",
+              "link": "https://www.youtube.com/watch?v=vTsbYbN8VVI",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/vTsbYbN8VVI/mqdefault.jpg"
+            },
+            {
+              "title": "Twist and Shout",
+              "link": "https://www.youtube.com/watch?v=2RicaUqd9Hg",
+              "year": 1963,
+              "lyrics_link": "",
+              "note": "",
+              "demo": false,
+              "image": "https://i.ytimg.com/vi/2RicaUqd9Hg/mqdefault.jpg"
+            }
+          ]
         },
         {
           "artist": "Small Faces",
