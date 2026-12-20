@@ -58,7 +58,6 @@
     try { raw = JSON.parse(JSON.stringify(root)); }
     catch (_) { throw new Error('Τα δεδομένα πρέπει να μπορούν να αποθηκευτούν ως απλό JSON, χωρίς κυκλικές συνδέσεις.'); }
 
-    const topDemo = root.demo === true || root.isDemo === true || root.meta?.demo === true || root.meta?.is_demo === true;
     const warnings = [];
     const warningsSeen = new Set();
     const warn = message => {
@@ -72,15 +71,14 @@
     const albumMap = new Map();
     const trackMap = new Map();
 
-    function safeURL(value, { path, demo = false, image = false, localAudio = false } = {}) {
+    function safeURL(value, { path, image = false, localAudio = false } = {}) {
       if (value == null || value === '') return null;
       const candidate = text(isObject(value) ? value.url || value.image_url : value);
       if (!candidate) {
         warn(`${path}: ο σύνδεσμος πρέπει να είναι κείμενο ή null.`);
         return null;
       }
-      if (demo && image && /^atlas:[0-8]$/.test(candidate)) return candidate;
-      if (demo && localAudio && /^assets\/demo-[a-zA-Z0-9_-]+\.(wav|mp3|ogg|m4a)$/i.test(candidate)) return candidate;
+      if (localAudio && /^assets\/[a-zA-Z0-9_-]+\.(wav|mp3|ogg|m4a)$/i.test(candidate)) return candidate;
       try {
         const url = new URL(candidate);
         if (!['https:', 'http:'].includes(url.protocol) || url.username || url.password) throw new Error('unsafe');
@@ -104,7 +102,6 @@
       if (!isObject(sourceEssay)) throw new Error(`Το κείμενο ${essayIndex + 1} πρέπει να είναι αντικείμενο JSON.`);
       const title = text(sourceEssay.essay || sourceEssay.title || sourceEssay.title_el);
       if (!title) throw new Error(`Λείπει ο τίτλος «essay» από το κείμενο ${essayIndex + 1}.`);
-      const essayDemo = topDemo || sourceEssay.demo === true;
       const source = safeURL(sourceEssay.source || sourceEssay.source_url || sourceEssay.reading_url, { path: `«${title}» / πηγή` });
       const section = text(sourceEssay.section) || '';
       const essayKey = `${keyText(title)}|${source || ''}|${keyText(section)}`;
@@ -114,9 +111,7 @@
         essay = {
           id: 'essay-' + hash(essayKey), title, source, order: bookOrder, section,
           trackIds: [], albumIds: [], artistNames: [],
-          note: text(sourceEssay.note || sourceEssay.description || sourceEssay.note_el),
           tags: labels(sourceEssay.themes, sourceEssay.tags),
-          isDemo: essayDemo
         };
         essayMap.set(essayKey, essay);
       } else {
@@ -133,7 +128,6 @@
         if (typeof sourceMusic === 'string') sourceMusic = { artist: sourceMusic };
         if (!isObject(sourceMusic)) throw new Error(`Η μουσική αναφορά ${musicIndex + 1} στο «${title}» πρέπει να είναι αντικείμενο.`);
         const place = `«${title}», αναφορά ${musicIndex + 1}`;
-        const musicDemo = essayDemo || sourceMusic.demo === true;
         const artistName = text(sourceMusic.artist) || (Array.isArray(sourceMusic.artists) ? sourceMusic.artists.map(text).filter(Boolean).join(' & ') : '');
         const artistLabel = artistName || 'Unknown artist';
         const artistKey = keyText(artistName);
@@ -162,20 +156,17 @@
             album = {
               id: 'album-' + hash(albumKey), title: albumTitle, artist: artistLabel,
               year: albumYear,
-              image: safeURL(albumSource.image || albumSource.cover, { path: `${place} / εξώφυλλο`, demo: musicDemo, image: true }),
+              image: safeURL(albumSource.image || albumSource.cover, { path: `${place} / εξώφυλλο`, image: true }),
               genre: musicGenres[0] || '', genres: [...musicGenres], tags: [...musicTags],
               trackIds: [], essayIds: [],
-              note: text(albumSource.note || sourceMusic.note),
               edition: text(albumSource.edition || albumSource.version),
-              isDemo: musicDemo
             };
             albumMap.set(albumKey, album);
           } else {
             album.genres = labels(album.genres, musicGenres);
             album.tags = labels(album.tags, musicTags);
             if (!album.genre) album.genre = musicGenres[0] || '';
-            if (!album.image) album.image = safeURL(albumSource.image || albumSource.cover, { path: `${place} / εξώφυλλο`, demo: musicDemo, image: true });
-            if (!album.note) album.note = text(albumSource.note || sourceMusic.note);
+            if (!album.image) album.image = safeURL(albumSource.image || albumSource.cover, { path: `${place} / εξώφυλλο`, image: true });
           }
           add(album.essayIds, essay.id);
           add(essay.albumIds, album.id);
@@ -197,15 +188,13 @@
             return;
           }
           position += 1;
-          const songDemo = musicDemo || sourceSong.demo === true;
-          const link = safeURL(sourceSong.link || sourceSong.url, { path: `${artistLabel} / ${songTitle}`, demo: songDemo, localAudio: true });
+          const link = safeURL(sourceSong.link || sourceSong.url, { path: `${artistLabel} / ${songTitle}`, localAudio: true });
           const songVersion = text(sourceSong.version);
           const songKey = `${artistKey || essay.id + ':' + musicIndex}|${keyText(songTitle)}|${keyText(songVersion)}|${link || ''}`;
           const songGenres = labels(sourceSong.genre, sourceSong.genres, musicGenres);
           const songTags = labels(sourceSong.themes, sourceSong.tags, musicTags);
           let track = trackMap.get(songKey);
           const songYear = year(sourceSong.year, `${artistLabel} / ${songTitle} / έτος`);
-          const songNote = unique([text(sourceSong.note || sourceSong.context), text(sourceMusic.note)]).join('\n\n');
           const songLyrics = text(typeof sourceSong.lyrics === 'string' ? sourceSong.lyrics : isObject(sourceSong.lyrics) ? sourceSong.lyrics.text : null) || null;
           if (!track) {
             track = {
@@ -213,14 +202,14 @@
               album: album?.title || '', albumId: album?.id || null, albumIds: album ? [album.id] : [],
               year: songYear ?? album?.year ?? null,
               yearSource: songYear != null ? 'track' : album?.year != null ? 'album' : null,
-              image: safeURL(sourceSong.image || sourceSong.artwork, { path: `${artistLabel} / ${songTitle} / εικόνα`, demo: songDemo, image: true }) || album?.image || null,
+              image: safeURL(sourceSong.image || sourceSong.artwork, { path: `${artistLabel} / ${songTitle} / εικόνα`, image: true }) || album?.image || null,
               genre: songGenres[0] || '', genres: songGenres, tags: songTags,
               essayIds: [], essayTitles: [],
               firstOrder: essay.order * 1000000 + position,
               link,
               lyricsLink: safeURL(sourceSong.lyrics_link || sourceSong.lyrics_url || (isObject(sourceSong.lyrics) ? sourceSong.lyrics.url : null), { path: `${artistLabel} / ${songTitle} / στίχοι` }),
               lyrics: songLyrics,
-              note: songNote, version: songVersion, isDemo: songDemo,
+              version: songVersion,
               duration: Number.isFinite(sourceSong.duration_seconds) && sourceSong.duration_seconds > 0 ? sourceSong.duration_seconds : null,
               mentions: []
             };
@@ -233,8 +222,7 @@
               track.year = songYear ?? album?.year ?? null;
               track.yearSource = songYear != null ? 'track' : album?.year != null ? 'album' : null;
             }
-            if (!track.image) track.image = safeURL(sourceSong.image || sourceSong.artwork, { path: `${artistLabel} / ${songTitle} / εικόνα`, demo: songDemo, image: true }) || album?.image || null;
-            if (!track.note) track.note = songNote;
+            if (!track.image) track.image = safeURL(sourceSong.image || sourceSong.artwork, { path: `${artistLabel} / ${songTitle} / εικόνα`, image: true }) || album?.image || null;
             if (!track.genre) track.genre = songGenres[0] || '';
             if (!track.lyricsLink) track.lyricsLink = safeURL(sourceSong.lyrics_link || sourceSong.lyrics_url, { path: `${artistLabel} / ${songTitle} / στίχοι` });
             if (!track.lyrics) track.lyrics = songLyrics;
@@ -252,7 +240,7 @@
             artist.genres = labels(artist.genres, songGenres);
           }
           if (!track.mentions.some(mention => mention.essayId === essay.id && mention.order === position)) {
-            track.mentions.push({ essayId: essay.id, essayTitle: essay.title, source: essay.source, order: position, note: songNote });
+            track.mentions.push({ essayId: essay.id, essayTitle: essay.title, source: essay.source, order: position });
           }
         });
         if (artist) artist.genres = labels(artist.genres, musicGenres);
@@ -266,11 +254,11 @@
     const tracks = [...trackMap.values()].sort((a, b) => a.firstOrder - b.firstOrder);
     const missingLinks = tracks.filter(track => !track.link).length;
     const missingCovers = albums.filter(album => !album.image).length;
-    const missingSources = essays.filter(essay => !essay.source && !essay.isDemo).length;
+    const missingSources = essays.filter(essay => !essay.source ).length;
     if (missingLinks) warn(`${missingLinks} ${missingLinks === 1 ? 'τραγούδι δεν έχει' : 'τραγούδια δεν έχουν'} σύνδεσμο ακρόασης. Παραμένουν στο αρχείο.`);
     if (missingCovers) warn(`${missingCovers} ${missingCovers === 1 ? 'κυκλοφορία δεν έχει' : 'κυκλοφορίες δεν έχουν'} εξώφυλλο. Θα εμφανιστεί εναλλακτικό artwork.`);
     if (missingSources) warn(`${missingSources} ${missingSources === 1 ? 'κείμενο δεν έχει' : 'κείμενα δεν έχουν'} σύνδεσμο πηγής.`);
-    return { essays, artists, albums, tracks, warnings, raw, isDemo: topDemo || (tracks.length > 0 && tracks.every(track => track.isDemo)) };
+    return { essays, artists, albums, tracks, warnings, raw };
   }
 
   global.FisherData = Object.freeze({ normalize });
@@ -1263,10 +1251,6 @@
   function cover(item, extra = '') {
     const title = item?.title || item?.album || 'Untitled';
     const art = item?.image;
-    if (typeof art === 'string' && /^atlas:[0-8]$/.test(art)) {
-      const index = Number(art.slice(6));
-      return '<div class="cover-art atlas-art '+esc(extra)+'" role="img" aria-label="'+esc(title)+' — εξώφυλλο demo" style="--cover-x:'+((index%3)*50)+'%;--cover-y:'+Math.floor(index/3)*50+'%"></div>';
-    }
     if (art) return '<div class="cover-art '+esc(extra)+'"><img src="'+esc(art)+'" alt="'+esc(title)+' — εξώφυλλο" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>';
     return '<div class="cover-art cover-placeholder '+esc(extra)+'" role="img" aria-label="Δεν έχει προστεθεί εξώφυλλο"><strong>'+esc(title)+'</strong></div>';
   }
@@ -1283,7 +1267,7 @@
   }
   function lyricsControl(track) {
     if (track.lyrics || track.lyricsLink) return '<button class="lyrics-link" data-action="lyrics" data-id="'+esc(track.id)+'">LYRICS '+icon('lyrics')+'</button>';
-    return track.isDemo ? '<span class="lyrics-unavailable" title="Πρωτότυπο instrumental demo, χωρίς στίχους">INSTR.</span>' : '';
+    return '';
   }
   function trackRow(track, context = 'view', options = {}) {
     return '<div class="track-row" data-track-id="'+esc(track.id)+'">'+trackPlayButton(track, context, options.index ?? null)
@@ -1309,7 +1293,7 @@
     if (orphans.length) html += '<section class="orphan-section"><p class="eyebrow">BEYOND THE ALBUM</p><h3>Singles &amp; other transmissions</h3>'+orphans.map(track => trackRow(track,'view',{showAlbum:true,link:true})).join('')+'</section>';
     if (bareArtists.length) html += '<section class="orphan-section"><h3>Artist references</h3><div class="artist-chips">'+bareArtists.map(artist => '<button class="artist-chip" data-action="artist" data-id="'+artist.id+'">'+esc(artist.name)+'</button>').join('')+'</div></section>';
     if (!html) html = empty();
-    else html += '<div class="record-section-foot"><span>'+(catalog.isDemo?'DEMO COLLECTION / Φανταστικές εγγραφές για τη δοκιμή του αρχείου.':'THE COLLECTION / Ένα αρχείο που μεγαλώνει με κάθε ανάγνωση.')+'</span><button class="text-button" data-action="about">About the archive</button></div>';
+    else html += '<div class="record-section-foot"><span>'+'THE COLLECTION / Ένα αρχείο που μεγαλώνει με κάθε ανάγνωση.'+'</span><button class="text-button" data-action="about">About the archive</button></div>';
     $('view-content').innerHTML = html;
     $('result-summary').textContent = albums.length+' records / '+filteredTracks().length+' tracks';
   }
@@ -1368,10 +1352,10 @@
     const visibleAlbumIds = new Set(filteredAlbums().map(album=>album.id));
     const albums = essay.albumIds.filter(id=>visibleAlbumIds.has(id)).map(id=>albumMap.get(id));
     const bareArtists = catalog.artists.filter(artist => (!state.essay || state.essay===essay.id) && matchesBareArtist(artist,essay.id));
-    let content = '<p class="eyebrow">READING '+String(catalog.readable.indexOf(essay)+1).padStart(2,'0')+' / '+String(catalog.readable.length).padStart(2,'0')+(essay.section?' — '+esc(essay.section):'')+'</p><h3>'+esc(essay.title)+'</h3><p class="essay-note">'+esc(essay.note || 'Οι μουσικές αναφορές με τη σειρά που συναντώνται στο κείμενο.')+'</p><div class="essay-actions"><button class="button primary" data-action="play-essay" data-id="'+essay.id+'"'+(!playable(tracks).length?' disabled':'')+'>'+icon('play')+'Listen to this essay</button>'+(essay.source?'<a href="'+esc(essay.source)+'" target="_blank" rel="noopener noreferrer">Διάβασε το πρωτότυπο '+icon('external')+'</a>':'<span class="small-note">'+(catalog.isDemo?'Δεν έχουν προστεθεί πηγές στο demo.':'Δεν έχει προστεθεί σύνδεσμος πρωτοτύπου.')+'</span>')+'</div>';
+    let content = '<p class="eyebrow">READING '+String(catalog.readable.indexOf(essay)+1).padStart(2,'0')+' / '+String(catalog.readable.length).padStart(2,'0')+(essay.section?' — '+esc(essay.section):'')+'</p><h3>'+esc(essay.title)+'</h3><p class="essay-note">Οι μουσικές αναφορές με τη σειρά που συναντώνται στο κείμενο.</p><div class="essay-actions"><button class="button primary" data-action="play-essay" data-id="'+essay.id+'"'+(!playable(tracks).length?' disabled':'')+'>'+icon('play')+'Listen to this essay</button>'+(essay.source?'<a href="'+esc(essay.source)+'" target="_blank" rel="noopener noreferrer">Διάβασε το πρωτότυπο '+icon('external')+'</a>':'<span class="small-note">'+('Δεν έχει προστεθεί σύνδεσμος πρωτοτύπου.')+'</span>')+'</div>';
     if (albums.length) content += '<div class="essay-albums">'+albums.map(album=>'<button class="essay-album" data-action="record" data-id="'+album.id+'">'+cover(album)+'<strong>'+esc(album.title)+'</strong></button>').join('')+'</div>';
-    if (tracks.length) content += '<div class="track-list">'+tracks.map(track => trackRow(track,'essay',{lyrics:true,link:true})+((track.mentions||[]).find(m=>m.essayId===essay.id)?.note?'<p class="track-note">'+esc((track.mentions||[]).find(m=>m.essayId===essay.id).note)+'</p>':'')).join('')+'</div>';
-    else if (!albums.length && !bareArtists.length) content += empty('A space for listening.',essay.trackIds.length || essay.albumIds.length ? 'Τα φίλτρα κρύβουν τις αναφορές αυτού του κειμένου.' : catalog.isDemo ? 'Δεν έχουν προστεθεί demo αναφορές για αυτό το κείμενο. Αυτό δεν σημαίνει ότι το πραγματικό κείμενο δεν περιέχει μουσική.' : 'Δεν έχουν προστεθεί ακόμη μουσικές αναφορές για αυτό το κείμενο.',Boolean(essay.trackIds.length || essay.albumIds.length));
+    if (tracks.length) content += '<div class="track-list">'+tracks.map(track => trackRow(track,'essay',{lyrics:true,link:true})).join('')+'</div>';
+    else if (!albums.length && !bareArtists.length) content += empty('A space for listening.',essay.trackIds.length || essay.albumIds.length ? 'Τα φίλτρα κρύβουν τις αναφορές αυτού του κειμένου.' : 'Δεν έχουν προστεθεί ακόμη μουσικές αναφορές για αυτό το κείμενο.',Boolean(essay.trackIds.length || essay.albumIds.length));
     if (bareArtists.length) content += '<div class="artist-chips">'+bareArtists.map(artist=>'<span class="artist-chip">'+esc(artist.name)+'</span>').join('')+'</div>';
     $('view-content').innerHTML = '<div class="reading-layout"><nav class="essay-toc" aria-label="Περιεχόμενα κειμένων">'+toc+'</nav><article class="essay-content">'+content+'</article></div>';
     $('result-summary').textContent = catalog.readable.length+' essays / in reading order';
@@ -1382,7 +1366,7 @@
     const queue = player?.state.queue || [];
     const start = Math.max(0,player?.state.queueIndex || 0);
     const upcoming = queue.slice(start,start+6);
-    $('view-content').innerHTML = '<div class="radio-layout"><div><div class="radio-art-wrap"><span class="radio-label">TRANSMITTING FROM A LOST FUTURE</span>'+cover(current?(albumMap.get(current.albumId)||current):{title:'Radio Fisher'})+'</div><div class="radio-now"><p class="eyebrow" id="radio-status">'+(player?.state.isPlaying?'ON AIR':'READY WHEN YOU ARE')+'</p><h3>'+esc(current?.title || 'Tune into lost futures')+'</h3><p>'+esc(current?current.artist+' / '+trackYear(current):'Διάλεξε τη δική σου διαδρομή.')+'</p><div class="radio-controls"><button class="transport-icon" data-action="previous" aria-label="Προηγούμενο">'+icon('previous')+'</button><button class="main-play" data-action="toggle" aria-label="Αναπαραγωγή / παύση">'+icon(player?.state.isPlaying?'pause':'play')+'</button><button class="transport-icon" data-action="next" aria-label="Επόμενο">'+icon('next')+'</button><button class="transport-icon" data-action="shuffle-toggle" aria-label="Τυχαία σειρά">'+icon('shuffle')+'</button><button class="transport-icon" data-action="repeat-toggle" aria-label="Επανάληψη">'+icon('repeat')+'</button>'+(current?heartButton(current.id):'')+'</div></div></div><div class="radio-right"><h3>Choose a frequency.</h3><p>Διάλεξε μια διαδρομή. Χρησιμοποίησε τα φίλτρα για ένα μουσικό είδος, ένα κείμενο ή μια ιδέα.</p><div class="radio-modes">'+modes.map(([value,glyph,title,note]) => '<button class="radio-mode '+(state.radioMode===value?'active':'')+'" data-action="radio-mode" data-value="'+value+'" aria-pressed="'+(state.radioMode===value)+'">'+icon(glyph)+'<span><strong>'+title+'</strong><small>'+note+'</small></span></button>').join('')+'</div><div class="queue-section-heading"><h3>On this frequency</h3><span>'+queue.length+' TRACKS</span></div><div class="radio-queue">'+(upcoming.length?upcoming.map((track,index)=>trackRow(track,'queue',{index:start+index})).join(''):empty('No signal yet.','Διάλεξε μια διαδρομή με διαθέσιμα τραγούδια.',false))+'</div>'+(queue.length>6?'<button class="text-button" data-action="queue">View full queue '+icon('arrow')+'</button>':'')+'<p class="radio-demo-note">'+(catalog.isDemo?'DEMO SOUND / Οι 16 φανταστικοί τίτλοι χρησιμοποιούν 4 πρωτότυπα instrumental δείγματα διάρκειας 30–32 δευτερολέπτων. Οι μουσικές συνδέσεις με τα κείμενα είναι υποθετικές.':'Η μουσική συνεχίζεται όσο αλλάζεις όψεις. Οι σύνδεσμοι YouTube και SoundCloud ανοίγουν σε ορατό player που ακολουθεί τα χειριστήρια του Radio Fisher· το Spotify χρησιμοποιεί τα δικά του χειριστήρια.')+'</p></div></div>';
+    $('view-content').innerHTML = '<div class="radio-layout"><div><div class="radio-art-wrap"><span class="radio-label">TRANSMITTING FROM A LOST FUTURE</span>'+cover(current?(albumMap.get(current.albumId)||current):{title:'Radio Fisher'})+'</div><div class="radio-now"><p class="eyebrow" id="radio-status">'+(player?.state.isPlaying?'ON AIR':'READY WHEN YOU ARE')+'</p><h3>'+esc(current?.title || 'Tune into lost futures')+'</h3><p>'+esc(current?current.artist+' / '+trackYear(current):'Διάλεξε τη δική σου διαδρομή.')+'</p><div class="radio-controls"><button class="transport-icon" data-action="previous" aria-label="Προηγούμενο">'+icon('previous')+'</button><button class="main-play" data-action="toggle" aria-label="Αναπαραγωγή / παύση">'+icon(player?.state.isPlaying?'pause':'play')+'</button><button class="transport-icon" data-action="next" aria-label="Επόμενο">'+icon('next')+'</button><button class="transport-icon" data-action="shuffle-toggle" aria-label="Τυχαία σειρά">'+icon('shuffle')+'</button><button class="transport-icon" data-action="repeat-toggle" aria-label="Επανάληψη">'+icon('repeat')+'</button>'+(current?heartButton(current.id):'')+'</div></div></div><div class="radio-right"><h3>Choose a frequency.</h3><p>Διάλεξε μια διαδρομή. Χρησιμοποίησε τα φίλτρα για ένα μουσικό είδος, ένα κείμενο ή μια ιδέα.</p><div class="radio-modes">'+modes.map(([value,glyph,title,note]) => '<button class="radio-mode '+(state.radioMode===value?'active':'')+'" data-action="radio-mode" data-value="'+value+'" aria-pressed="'+(state.radioMode===value)+'">'+icon(glyph)+'<span><strong>'+title+'</strong><small>'+note+'</small></span></button>').join('')+'</div><div class="queue-section-heading"><h3>On this frequency</h3><span>'+queue.length+' TRACKS</span></div><div class="radio-queue">'+(upcoming.length?upcoming.map((track,index)=>trackRow(track,'queue',{index:start+index})).join(''):empty('No signal yet.','Διάλεξε μια διαδρομή με διαθέσιμα τραγούδια.',false))+'</div>'+(queue.length>6?'<button class="text-button" data-action="queue">View full queue '+icon('arrow')+'</button>':'')+'<p class="radio-note">'+'Η μουσική συνεχίζεται όσο αλλάζεις όψεις. Τα κομμάτια YouTube και SoundCloud παίζουν στον μικρό player της κεφαλίδας, που ακολουθεί τα χειριστήρια του Radio Fisher.'+'</p></div></div>';
     $('result-summary').textContent = playable(filteredTracks()).length+' tracks available';
   }
   const views = {
@@ -1413,8 +1397,7 @@
     $('theme-filter').innerHTML = options(unique(items.flatMap(item=>item.tags)).sort(compare),'All themes');
     $('decade-filter').innerHTML = '<option value="">All decades</option>'+unique(items.filter(item=>item.year!=null).map(item=>String(Math.floor(item.year/10)*10))).sort().map(decade=>'<option value="'+decade+'">'+decade+'s</option>').join('');
     $('essay-filter').innerHTML = '<option value="">All essays</option>'+catalog.readable.map(essay=>'<option value="'+essay.id+'">'+String(essay.order).padStart(2,'0')+' / '+esc(essay.title)+'</option>').join('');
-    $('demo-label').textContent = catalog.isDemo?'DEMO EDITION':'THE COLLECTION';
-    $('footer-note').textContent = catalog.isDemo?'Ενδεικτικά δεδομένα και πρωτότυπα demo sounds για τη δοκιμή του αρχείου.':'Μουσικές αναφορές στα κείμενα του Mark Fisher.';
+    $('footer-note').textContent = 'Μουσικές αναφορές στα κείμενα του Mark Fisher.';
   }
   let tlResizeTimer = null;
   window.addEventListener('resize', () => { clearTimeout(tlResizeTimer); tlResizeTimer = setTimeout(() => { if (state.view === 'timeline') renderTimeline(); }, 150); });
@@ -1450,7 +1433,7 @@
   }
   function paintPlayer(current) {
     $('now-title').textContent = current.track?.title || 'Tune into lost futures';
-    $('now-artist').textContent = current.track ? current.track.artist+(current.isLoading?' · loading…':current.error?' · playback unavailable':current.provider==='spotify'?' · Spotify controls':current.provider==='soundcloud'&&current.embedOnly?' · SoundCloud controls':current.provider==='soundcloud'?' · SoundCloud':current.track.isDemo?' · demo sound':'') : 'Επίλεξε έναν δίσκο για να ξεκινήσεις';
+    $('now-artist').textContent = current.track ? current.track.artist+(current.isLoading?' · loading…':current.error?' · playback unavailable':current.provider==='spotify'?' · Spotify controls':current.provider==='soundcloud'&&current.embedOnly?' · SoundCloud controls':current.provider==='soundcloud'?' · SoundCloud':'') : 'Επίλεξε έναν δίσκο για να ξεκινήσεις';
     $('player-toggle').innerHTML = icon(current.isPlaying?'pause':'play');
     $('player-toggle').setAttribute('aria-label',current.isPlaying?'Παύση':'Αναπαραγωγή');
     $('player-toggle').disabled = Boolean(current.track && !current.canControl && !current.isLoading);
@@ -1571,7 +1554,7 @@
     if (!album) return;
     recordId=id;
     const tracks=album.trackIds.map(trackId=>trackMap.get(trackId));
-    $('record-detail').innerHTML = '<div class="record-detail-layout"><div class="record-detail-art">'+cover(album)+'<div class="detail-meta"><span>'+trackYear(album)+'</span><span>'+esc(album.genre||'UNFILED')+'</span><span>'+tracks.length+' TRACKS</span></div><div class="record-tags">'+tags(album,8)+'</div></div><div class="record-detail-copy"><p class="eyebrow">'+(album.isDemo?'DEMO RECORD / FICTIONAL ENTRY':'FROM THE COLLECTION')+'</p><h2>'+esc(album.title)+'</h2><p class="detail-artist">'+esc(album.artist)+'</p><div class="detail-actions"><button class="button primary" data-action="play-album" data-id="'+album.id+'"'+(!playable(tracks).length?' disabled':'')+'>'+icon('play')+'Play record</button>'+(!playable(tracks).length?'<a class="button quiet" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/results?search_query='+encodeURIComponent(album.artist+' '+album.title+' full album')+'">'+icon('external')+'Search on YouTube</a>':'')+heartButton(album.id,'album')+'</div><div class="track-list">'+(tracks.length?tracks.map(track=>trackRow(track,'album',{noArt:true,lyrics:true,link:true})).join(''):'<p class="small-note">Δεν έχουν προστεθεί συγκεκριμένα τραγούδια για αυτή την αναφορά.</p>')+'</div><div class="detail-connection"><h3>'+(album.isDemo?'DEMO CONNECTIONS':'IN THE WRITING')+'</h3>'+(album.note?'<p>'+esc(album.note)+'</p>':'')+album.essayIds.map(essayId=>'<button class="essay-pill" data-action="essay" data-id="'+essayId+'">'+icon('book')+' '+esc(essayMap.get(essayId)?.title)+'</button>').join('')+(album.isDemo?'<p class="small-note">Οι συνδέσεις είναι υποθετικές, για τη δοκιμή της εμφάνισης.</p>':'')+'</div></div></div>';
+    $('record-detail').innerHTML = '<div class="record-detail-layout"><div class="record-detail-art">'+cover(album)+'<div class="detail-meta"><span>'+trackYear(album)+'</span><span>'+esc(album.genre||'UNFILED')+'</span><span>'+tracks.length+' TRACKS</span></div><div class="record-tags">'+tags(album,8)+'</div></div><div class="record-detail-copy"><p class="eyebrow">'+'FROM THE COLLECTION'+'</p><h2>'+esc(album.title)+'</h2><p class="detail-artist">'+esc(album.artist)+'</p><div class="detail-actions"><button class="button primary" data-action="play-album" data-id="'+album.id+'"'+(!playable(tracks).length?' disabled':'')+'>'+icon('play')+'Play record</button>'+(!playable(tracks).length?'<a class="button quiet" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/results?search_query='+encodeURIComponent(album.artist+' '+album.title+' full album')+'">'+icon('external')+'Search on YouTube</a>':'')+heartButton(album.id,'album')+'</div><div class="track-list">'+(tracks.length?tracks.map(track=>trackRow(track,'album',{noArt:true,lyrics:true,link:true})).join(''):'<p class="small-note">Δεν έχουν προστεθεί συγκεκριμένα τραγούδια για αυτή την αναφορά.</p>')+'</div><div class="detail-connection"><h3>'+'IN THE WRITING'+'</h3>'+album.essayIds.map(essayId=>'<button class="essay-pill" data-action="essay" data-id="'+essayId+'">'+icon('book')+' '+esc(essayMap.get(essayId)?.title)+'</button>').join('')+'</div></div></div>';
     showDialog($('record-dialog'));
     paintPlayer(player.state);
   }
@@ -1594,10 +1577,8 @@
     showDialog($('lyrics-dialog'));
   }
   function openAbout() {
-    $('about-status').textContent=(catalog.isDemo?'DEMO EDITION':'THE COLLECTION')+' / '+catalog.essays.length+' essays · '+catalog.albums.length+' records · '+catalog.tracks.length+' tracks';
-    $('about-description').textContent=catalog.isDemo
-      ? 'Δοκιμαστική έκδοση της εμφάνισης και των λειτουργιών. Οι καλλιτέχνες, οι δίσκοι, τα κομμάτια και οι συνδέσεις με τα κείμενα είναι φανταστικά. Τέσσερα πρωτότυπα instrumental δείγματα επαναχρησιμοποιούνται στις μουσικές εγγραφές.'
-      : 'Ένα μουσικό αρχείο γύρω από τα κείμενα του Mark Fisher. Οι δίσκοι, τα τραγούδια και οι καλλιτέχνες συνδέονται με τις αναφορές τους στα κείμενα.';
+    $('about-status').textContent='THE COLLECTION'+' / '+catalog.essays.length+' essays · '+catalog.albums.length+' records · '+catalog.tracks.length+' tracks';
+    $('about-description').textContent='Ένα μουσικό αρχείο γύρω από τα κείμενα του Mark Fisher. Οι δίσκοι, τα τραγούδια και οι καλλιτέχνες συνδέονται με τις αναφορές τους στα κείμενα.';
     showDialog($('about-dialog'));
   }
   function changeFavorite(id, type) {

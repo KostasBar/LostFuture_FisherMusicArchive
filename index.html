@@ -22,7 +22,7 @@
       <div class="strip-progress"><span id="current-time">0:00</span><input id="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Θέση αναπαραγωγής"><span id="duration">0:00</span></div>
       <div class="strip-tools"><button class="transport-icon" id="player-shuffle" aria-label="Τυχαία σειρά" aria-pressed="false" title="Shuffle"><span data-icon="shuffle"></span></button><button class="transport-icon repeat-button" id="player-repeat" aria-label="Επανάληψη: ανενεργή" title="Repeat"><span data-icon="repeat"></span><small id="repeat-one" hidden>1</small></button><div class="volume-control"><span data-icon="volume"></span><input id="volume" type="range" min="0" max="1" value="0.65" step="0.01" aria-label="Ένταση ήχου"></div><button class="transport-icon" id="open-queue" aria-label="Άνοιγμα ουράς αναπαραγωγής" title="Queue"><span data-icon="queue"></span></button></div>
     </div>
-      <div class="header-edition"><span>LOST FUTURES</span><span class="demo-label" id="demo-label">DEMO EDITION</span></div>
+      <div class="header-edition"><span>LOST FUTURES</span></div>
       <div class="header-actions"><button class="icon-button" id="favorites-toggle" title="Τα αγαπημένα σου" aria-label="Εμφάνιση αγαπημένων" aria-pressed="false"><span data-icon="heart"></span><span id="favorite-count" class="count">0</span></button></div>
       <aside class="embed-dock" id="embed-dock" hidden aria-label="Ενσωματωμένος player"><div class="embed-caption"><span id="embed-provider">PLAYER</span><span>Η αναπαραγωγή συνεχίζεται όσο περιηγείσαι.</span><a id="embed-source" class="embed-source" target="_blank" rel="noopener noreferrer" hidden><span id="embed-source-label">Άνοιγμα στην πηγή</span> <span data-icon="external"></span></a></div><div id="media-container"></div></aside>
     </header>
@@ -52,7 +52,7 @@
       </section>
     </main>
 
-    <footer class="site-footer"><div class="footer-wordmark">FISHER <b>/</b> LOST FUTURES</div><p>Music. Culture. Politics.<br><span id="footer-note">Ενδεικτικά δεδομένα και πρωτότυπα demo sounds για τη δοκιμή του αρχείου.</span></p><button class="text-button" id="footer-about">About this edition</button></footer>
+    <footer class="site-footer"><div class="footer-wordmark">FISHER <b>/</b> LOST FUTURES</div><p>Music. Culture. Politics.<br><span id="footer-note">Μουσικές αναφορές στα κείμενα του Mark Fisher.</span></p><button class="text-button" id="footer-about">About this edition</button></footer>
   </div>
 
   <aside class="queue-panel" id="queue-panel" hidden aria-label="Ουρά αναπαραγωγής"><div class="panel-heading"><div><p class="eyebrow">KEEP LISTENING</p><h2>Up next</h2></div><button class="icon-button" id="close-queue" aria-label="Κλείσιμο ουράς"><span data-icon="close"></span></button></div><div id="queue-list"></div></aside>

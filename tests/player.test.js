@@ -49,6 +49,12 @@ async function openPage({ catalogue = fixture, soundcloud = 'fake', requests } =
   await page.route('https://w.soundcloud.com/player/api.js', route => soundcloud === 'fake'
     ? route.fulfill({ contentType: 'text/javascript', body: fakes.soundcloudAPI })
     : route.abort('blockedbyclient'));
+  await page.route(base + '/assets/*.wav', route => {
+    const n = 8000 * 2, h = Buffer.alloc(44 + n);
+    h.write('RIFF', 0); h.writeUInt32LE(36 + n, 4); h.write('WAVEfmt ', 8); h.writeUInt32LE(16, 16); h.writeUInt16LE(1, 20); h.writeUInt16LE(1, 22);
+    h.writeUInt32LE(8000, 24); h.writeUInt32LE(16000, 28); h.writeUInt16LE(2, 32); h.writeUInt16LE(16, 34); h.write('data', 36); h.writeUInt32LE(n, 40);
+    route.fulfill({ contentType: 'audio/wav', body: h });
+  });
   if (catalogue !== null) await page.route(base + '/archive.json', route => route.fulfill({ contentType: 'application/json', body: catalogue }));
   if (requests) page.on('request', request => requests.push(request.url()));
   await page.goto(base + '/#index');
@@ -116,7 +122,7 @@ async function main() {
       'https://www.youtube.com/watch?v=_gjHmEUiaxo&t=35s',
       'https://open.spotify.com/embed/track/77cNhikwSwGJdls6slQy7k?utm_source=generator',
       'https://open.spotify.com/artist/4BFMTELQyWJU1SwqcXMBm3',
-      'assets/demo-1.wav'
+      'assets/test-1.wav'
     ]);
     assert.deepEqual(out.slice(0, 7), [
       ['soundcloud', 'https://soundcloud.com/thestooges/down-on-the-street', 0],

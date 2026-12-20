@@ -1,14 +1,11 @@
 {
-  "demo": false,
   "title": "FISHER / LOST FUTURES — A Musical Archive",
-  "description": "Αποδελτίωση των αναφορών σε μουσική, ταινίες και σειρές στα 22 κείμενα του «Η ακύρωση του μέλλοντος» (Αντίποδες). Χωρίς links· μόνο metadata.",
   "essays": [
     {
       "essay": "Η αργή ακύρωση του μέλλοντος",
       "english_title": "The Slow Cancellation of the Future",
       "source": "",
       "section": "Εισαγωγή",
-      "note": "Demo: οι συνδέσεις με τη μουσική είναι υποθετικές. Δεν πρόκειται για αποδελτίωση του κειμένου.",
       "music": [
         {
           "artist": "The Stooges",
@@ -17,7 +14,6 @@
             "Popular modernism",
             "Class"
           ],
-          "note": "",
           "album": {
             "title": "Funhouse",
             "year": 1970,
@@ -26,8 +22,7 @@
             "themes": [
               "Popular modernism",
               "Class"
-            ],
-            "note": "Φανταστική εγγραφή · Σκληρές γωνίες, νυχτερινές βάρδιες, ένας παλμός πίσω από τον τοίχο."
+            ]
           },
           "songs": [
             {
@@ -35,8 +30,6 @@
               "link": "https://www.youtube.com/watch?v=fkC2lauXCKU",
               "year": 1970,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/fkC2lauXCKU/mqdefault.jpg"
             },
             {
@@ -44,8 +37,6 @@
               "link": "https://www.youtube.com/watch?v=5xs8E9xxREc",
               "year": 1970,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/5xs8E9xxREc/mqdefault.jpg"
             },
             {
@@ -53,8 +44,6 @@
               "link": "https://www.youtube.com/watch?v=CsZ4XIOEKLY",
               "year": 1970,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/CsZ4XIOEKLY/mqdefault.jpg"
             },
             {
@@ -62,8 +51,6 @@
               "link": "https://www.youtube.com/watch?v=uEk3mcnavow",
               "year": 1970,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/uEk3mcnavow/mqdefault.jpg"
             },
             {
@@ -71,8 +58,6 @@
               "link": "https://www.youtube.com/watch?v=jzfEd-ZqN58",
               "year": 1970,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/jzfEd-ZqN58/mqdefault.jpg"
             },
             {
@@ -80,8 +65,6 @@
               "link": "https://www.youtube.com/watch?v=ZnjAeOea0Ig",
               "year": 1970,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/ZnjAeOea0Ig/mqdefault.jpg"
             },
             {
@@ -89,8 +72,6 @@
               "link": "https://www.youtube.com/watch?v=EfNDqgQkMgc",
               "year": 1970,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/EfNDqgQkMgc/mqdefault.jpg"
             }
           ]
@@ -99,14 +80,12 @@
           "artist": "Sly & The Family Stone",
           "genre": "",
           "themes": [],
-          "note": "",
           "album": {
             "title": "There's a Riot Goin' On",
             "year": 1971,
             "image": "https://i.ytimg.com/vi/hoPJZ4UMm7E/mqdefault.jpg",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -114,8 +93,6 @@
               "link": "https://www.youtube.com/watch?v=hoPJZ4UMm7E",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/hoPJZ4UMm7E/mqdefault.jpg"
             },
             {
@@ -123,8 +100,6 @@
               "link": "https://www.youtube.com/watch?v=EjBOjHWLDRQ",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/EjBOjHWLDRQ/mqdefault.jpg"
             },
             {
@@ -132,8 +107,6 @@
               "link": "https://www.youtube.com/watch?v=4iHZ9vAp6a4",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/4iHZ9vAp6a4/mqdefault.jpg"
             },
             {
@@ -141,8 +114,6 @@
               "link": "https://www.youtube.com/watch?v=xag5RKD0VHk",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/xag5RKD0VHk/mqdefault.jpg"
             },
             {
@@ -150,8 +121,6 @@
               "link": "https://www.youtube.com/watch?v=DyQenDEmhe4",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/DyQenDEmhe4/mqdefault.jpg"
             },
             {
@@ -159,8 +128,6 @@
               "link": "https://www.youtube.com/watch?v=IFXn7tblLdQ",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/IFXn7tblLdQ/mqdefault.jpg"
             },
             {
@@ -168,8 +135,6 @@
               "link": "https://www.youtube.com/watch?v=n6vPxlL8zuQ",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/n6vPxlL8zuQ/mqdefault.jpg"
             },
             {
@@ -177,8 +142,6 @@
               "link": "https://www.youtube.com/watch?v=5HLfsvErIC0",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/5HLfsvErIC0/mqdefault.jpg"
             },
             {
@@ -186,8 +149,6 @@
               "link": "https://www.youtube.com/watch?v=u9Eq8hacV9c",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/u9Eq8hacV9c/mqdefault.jpg"
             },
             {
@@ -195,8 +156,6 @@
               "link": "https://www.youtube.com/watch?v=XcQV0YK_mkc",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/XcQV0YK_mkc/mqdefault.jpg"
             },
             {
@@ -204,8 +163,6 @@
               "link": "https://www.youtube.com/watch?v=b7bvIIgQIJU",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/b7bvIIgQIJU/mqdefault.jpg"
             },
             {
@@ -213,8 +170,6 @@
               "link": "https://www.youtube.com/watch?v=uOlRX_MibFw",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/uOlRX_MibFw/mqdefault.jpg"
             }
           ]
@@ -223,14 +178,12 @@
           "artist": "-",
           "genre": "Sci-Fi",
           "themes": [],
-          "note": "",
           "album": {
             "title": "",
             "year": 1979,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -238,8 +191,6 @@
               "link": "https://www.youtube.com/watch?v=_gjHmEUiaxo&t=35s",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/_gjHmEUiaxo/mqdefault.jpg"
             }
           ]
@@ -248,14 +199,12 @@
           "artist": "Artic Monkeys",
           "genre": "",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Whatever People Say I Am, That's What I'm Not",
             "year": 2006,
             "image": "https://i.ytimg.com/vi/pK7egZaT3hs/mqdefault.jpg",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -263,8 +212,6 @@
               "link": "https://www.youtube.com/watch?v=pK7egZaT3hs",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/pK7egZaT3hs/mqdefault.jpg"
             }
           ]
@@ -273,14 +220,12 @@
           "artist": "Amy Winehouse",
           "genre": "",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Version",
             "year": 2007,
             "image": "https://i.ytimg.com/vi/LAJeuNT3snI/mqdefault.jpg",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -288,8 +233,6 @@
               "link": "https://www.youtube.com/watch?v=LAJeuNT3snI",
               "year": 2007,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/LAJeuNT3snI/mqdefault.jpg"
             }
           ]
@@ -298,14 +241,12 @@
           "artist": "Leyland Kirby",
           "genre": "",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Sadly The Future is no Longer What It Was",
             "year": 2009,
             "image": "https://i.ytimg.com/vi/-RaKT6-puLo/mqdefault.jpg",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -313,8 +254,6 @@
               "link": "https://www.youtube.com/watch?v=-RaKT6-puLo",
               "year": 2009,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/-RaKT6-puLo/mqdefault.jpg"
             }
           ]
@@ -326,20 +265,17 @@
       "english_title": "The Privatisation of Stress",
       "source": "Soundings, 48, 2011",
       "section": "Δυσφορία",
-      "note": "Καμία μουσική αναφορά. Μόνο ταινία και τηλεοπτικές εκπομπές.",
       "music": [
         {
           "artist": "-",
           "genre": "Ταινία",
           "themes": [],
-          "note": "Αντιπαράθεση: ο «θάνατος» της μπαλαρίνας από την έκσταση του χορού vs το banal άγχος των email.",
           "album": {
             "title": "",
             "year": 1948,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -347,8 +283,6 @@
               "link": "https://www.youtube.com/watch?v=umdQ8nuoBqY",
               "year": 1948,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/umdQ8nuoBqY/mqdefault.jpg"
             }
           ]
@@ -357,23 +291,19 @@
           "artist": "-",
           "genre": "Σειρά/TV",
           "themes": [],
-          "note": "Παράδειγμα τηλεόρασης «ψυχικής επιχειρηματικότητας»: το πρόβλημα είναι μέσα σου.",
           "album": {
             "title": "",
             "year": 2007,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
               "title": "Mary, Queen of Shops - TV intro",
               "link": "",
               "year": 2007,
-              "lyrics_link": "",
-              "note": "",
-              "demo": false
+              "lyrics_link": ""
             }
           ]
         },
@@ -381,23 +311,19 @@
           "artist": "-",
           "genre": "Σειρά/TV",
           "themes": [],
-          "note": "Μαζί με το Mary, Queen of Shops· ίδιο μήνυμα αυτο-επανεφεύρεσης.",
           "album": {
             "title": "",
             "year": 2010,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
               "title": "The Fairy Jobmother - TV intro",
               "link": "",
               "year": 2010,
-              "lyrics_link": "",
-              "note": "",
-              "demo": false
+              "lyrics_link": ""
             }
           ]
         },
@@ -405,14 +331,12 @@
           "artist": "-",
           "genre": "Σειρά/TV",
           "themes": [],
-          "note": "Το πιο γνωστό παράδειγμα self-help ιδεολογίας στην τηλεόραση.",
           "album": {
             "title": "",
             "year": 1986,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -420,8 +344,6 @@
               "link": "https://www.youtube.com/watch?v=E98q9JvyFXE",
               "year": 1986,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/E98q9JvyFXE/mqdefault.jpg"
             }
           ]
@@ -433,20 +355,17 @@
       "english_title": "Suffering with a Smile",
       "source": "The Occupied Times, 22.6.2013",
       "section": "Δυσφορία",
-      "note": "Καμία μουσική αναφορά. Δύο ταινίες.",
       "music": [
         {
           "artist": "-",
           "genre": "Ταινία",
           "themes": [],
-          "note": "Παραλληλισμός με την αναζήτηση τρόπων να «κερδίσουμε» χρόνο (λιγότερος ύπνος, δουλειά στη μετακίνηση).",
           "album": {
             "title": "",
             "year": 2011,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -454,8 +373,6 @@
               "link": "https://www.youtube.com/watch?v=p93iSom-1Lk",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/p93iSom-1Lk/mqdefault.jpg"
             }
           ]
@@ -464,14 +381,12 @@
           "artist": "-",
           "genre": "Ταινία",
           "themes": [],
-          "note": "Σχόλιο χαρακτήρα για το γιατί η Tyrell Corporation έφτιαξε replicants (μέσω του σίκουελ-μυθιστορήματος του K.W. Jeter).",
           "album": {
             "title": "",
             "year": 1982,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -479,8 +394,6 @@
               "link": "https://www.youtube.com/watch?v=AbWNZkoQHuE",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/AbWNZkoQHuE/mqdefault.jpg"
             }
           ]
@@ -492,20 +405,17 @@
       "english_title": "Fear and Misery in Neoliberal Britain",
       "source": "k-punk, 18.11.2010",
       "section": "Δυσφορία",
-      "note": "Καμία μουσική αναφορά. Μία κινηματογραφική υπαινικτική αναφορά (και το «Liberty City» του GTA IV, που δεν μπήκε).",
       "music": [
         {
           "artist": "-",
           "genre": "Ταινία",
           "themes": [],
-          "note": "Υπαινιγμός: το κέντρο της επαρχιακής πόλης τη νύχτα. Ο τίτλος δεν κατονομάζεται ρητά.",
           "album": {
             "title": "",
             "year": 1968,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -513,8 +423,6 @@
               "link": "https://www.youtube.com/watch?v=SCjgWOumi8k",
               "year": 1968,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/SCjgWOumi8k/mqdefault.jpg"
             }
           ]
@@ -526,20 +434,17 @@
       "english_title": "Real Abstractions: The Application of Theory in the Modern World",
       "source": "Frieze, 125, 2009",
       "section": "Κουλτούρα",
-      "note": "Ξεκινά από συμπόσιο για dance music και θεωρία (UEL).",
       "music": [
         {
           "artist": "Burial",
           "genre": "Dubstep",
           "themes": [],
-          "note": "Ο «απρόσωπος» μουσικός που αποκάλυψαν τα ταμπλόιντ· παράδειγμα ψυχοβιογραφικής αναγωγής.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         }
@@ -550,20 +455,17 @@
       "english_title": "Running on Empty",
       "source": "",
       "section": "Κουλτούρα",
-      "note": "",
       "music": [
         {
           "artist": " Leyland Kirby",
           "genre": "Electronic",
           "themes": [],
-          "note": "",
           "album": {
             "title": "The Death of Rave",
             "year": 1986,
             "image": "https://i.ytimg.com/vi/do-2HPWhzRw/mqdefault.jpg",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -571,8 +473,6 @@
               "link": "https://www.youtube.com/watch?v=do-2HPWhzRw",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/do-2HPWhzRw/mqdefault.jpg"
             }
           ]
@@ -584,7 +484,6 @@
       "english_title": "Another Grey World: Darkstar, James Blake, Kanye West, Drake & Party Hauntology",
       "source": "Ghosts of My Life: Writings on Depression, Hauntology and Lost Futures, 2014",
       "section": "Κουλτούρα",
-      "note": "Διαβάστηκε από αντίγραφο του κεφαλαίου (xenogothic.com). Αναφέρονται επίσης ο παραγωγός Martin Hannett και η Hyperdub, από την οποία απομακρύνθηκαν οι Darkstar.",
       "music": [
         {
           "artist": "Darkstar",
@@ -593,14 +492,12 @@
             "Hauntology",
             "Lost futures"
           ],
-          "note": "Κεντρικό θέμα: το North ως «άλλος ένας γκρίζος κόσμος» μετά την κρίση του 2008.",
           "album": {
             "title": "North",
             "year": 2010,
             "image": "https://i.ytimg.com/vi/fn2d83esnzQ/mqdefault.jpg",
             "genre": "Electronic / Post-dubstep",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -608,8 +505,6 @@
               "link": "https://www.youtube.com/watch?v=fn2d83esnzQ",
               "year": 2010,
               "lyrics_link": "",
-              "note": "Διασκευή του κομματιού των Human League.",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/fn2d83esnzQ/mqdefault.jpg"
             }
           ]
@@ -618,14 +513,12 @@
           "artist": "Darkstar",
           "genre": "Electronic / Post-dubstep",
           "themes": [],
-          "note": "Παλαιότερο single τους στη Hyperdub.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -633,8 +526,6 @@
               "link": "https://www.youtube.com/watch?v=5d7nUgy4_Jc",
               "year": 2009,
               "lyrics_link": "",
-              "note": "Single (Hyperdub).",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/5d7nUgy4_Jc/mqdefault.jpg"
             }
           ]
@@ -643,14 +534,12 @@
           "artist": "Brian Eno",
           "genre": "Ambient / Art rock",
           "themes": [],
-          "note": "Το North σαν το καταπράσινο δάσος του Another Green World έγινε στάχτη.",
           "album": {
             "title": "Another Green World",
             "year": 1975,
             "image": "https://i.ytimg.com/vi/bNwhtnaoVZU/mqdefault.jpg",
             "genre": "Ambient / Art rock",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -658,8 +547,6 @@
               "link": "https://www.youtube.com/watch?v=bNwhtnaoVZU",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/bNwhtnaoVZU/mqdefault.jpg"
             },
             {
@@ -667,8 +554,6 @@
               "link": "https://www.youtube.com/watch?v=D9CEpxQq0ls",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/D9CEpxQq0ls/mqdefault.jpg"
             },
             {
@@ -676,8 +561,6 @@
               "link": "https://www.youtube.com/watch?v=AZKch8dZ61w",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/AZKch8dZ61w/mqdefault.jpg"
             },
             {
@@ -685,8 +568,6 @@
               "link": "https://www.youtube.com/watch?v=OH4oeGU_o1U",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/OH4oeGU_o1U/mqdefault.jpg"
             },
             {
@@ -694,8 +575,6 @@
               "link": "https://www.youtube.com/watch?v=2Tqy6be0Juc",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/2Tqy6be0Juc/mqdefault.jpg"
             },
             {
@@ -703,8 +582,6 @@
               "link": "https://www.youtube.com/watch?v=KY1Xxl9ZyfM",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/KY1Xxl9ZyfM/mqdefault.jpg"
             },
             {
@@ -712,8 +589,6 @@
               "link": "https://www.youtube.com/watch?v=X1GH9WN92s0",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/X1GH9WN92s0/mqdefault.jpg"
             },
             {
@@ -721,8 +596,6 @@
               "link": "https://www.youtube.com/watch?v=2n3_bLgx4l8",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/2n3_bLgx4l8/mqdefault.jpg"
             },
             {
@@ -730,8 +603,6 @@
               "link": "https://www.youtube.com/watch?v=Rzkbu0pA71o",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/Rzkbu0pA71o/mqdefault.jpg"
             },
             {
@@ -739,8 +610,6 @@
               "link": "https://www.youtube.com/watch?v=Xkwi8N7Ghw8",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/Xkwi8N7Ghw8/mqdefault.jpg"
             },
             {
@@ -748,8 +617,6 @@
               "link": "https://www.youtube.com/watch?v=DyLn_uFXBFw",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/DyLn_uFXBFw/mqdefault.jpg"
             },
             {
@@ -757,8 +624,6 @@
               "link": "https://www.youtube.com/watch?v=JCNdsm3YLAg",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/JCNdsm3YLAg/mqdefault.jpg"
             },
             {
@@ -766,8 +631,6 @@
               "link": "https://www.youtube.com/watch?v=WQjrTh33gUs",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/WQjrTh33gUs/mqdefault.jpg"
             },
             {
@@ -775,8 +638,6 @@
               "link": "https://www.youtube.com/watch?v=QqjF3xTpuaw",
               "year": 1975,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/QqjF3xTpuaw/mqdefault.jpg"
             }
           ]
@@ -785,14 +646,12 @@
           "artist": "Joy Division",
           "genre": "Post-punk",
           "themes": [],
-          "note": "Σύγκριση με τον ψυχρό κόσμο των Unknown Pleasures / Closer.",
           "album": {
             "title": "Unknown Pleasures",
             "year": 1979,
             "image": "https://i.ytimg.com/vi/TJ8rjndjJ8g/mqdefault.jpg",
             "genre": "Post-punk",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -800,8 +659,6 @@
               "link": "https://www.youtube.com/watch?v=TJ8rjndjJ8g",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/TJ8rjndjJ8g/mqdefault.jpg"
             },
             {
@@ -809,8 +666,6 @@
               "link": "https://www.youtube.com/watch?v=nFgfQcCmbs0",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/nFgfQcCmbs0/mqdefault.jpg"
             },
             {
@@ -818,8 +673,6 @@
               "link": "https://www.youtube.com/watch?v=10qIQjYmsNM",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/10qIQjYmsNM/mqdefault.jpg"
             },
             {
@@ -827,8 +680,6 @@
               "link": "https://www.youtube.com/watch?v=C3jp5YKrSrg",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/C3jp5YKrSrg/mqdefault.jpg"
             },
             {
@@ -836,8 +687,6 @@
               "link": "https://www.youtube.com/watch?v=lBykvBKMeec",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/lBykvBKMeec/mqdefault.jpg"
             },
             {
@@ -845,8 +694,6 @@
               "link": "https://www.youtube.com/watch?v=4KyakbA43cI",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/4KyakbA43cI/mqdefault.jpg"
             },
             {
@@ -854,8 +701,6 @@
               "link": "https://www.youtube.com/watch?v=dxDzCk7POOM",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/dxDzCk7POOM/mqdefault.jpg"
             },
             {
@@ -863,8 +708,6 @@
               "link": "https://www.youtube.com/watch?v=yIkP_l-HJvE",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/yIkP_l-HJvE/mqdefault.jpg"
             },
             {
@@ -872,8 +715,6 @@
               "link": "https://www.youtube.com/watch?v=9QLrW6E1W9M",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/9QLrW6E1W9M/mqdefault.jpg"
             },
             {
@@ -881,8 +722,6 @@
               "link": "https://www.youtube.com/watch?v=HlD3K51q8MU",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/HlD3K51q8MU/mqdefault.jpg"
             }
           ]
@@ -891,14 +730,12 @@
           "artist": "Joy Division",
           "genre": "Post-punk",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Closer",
             "year": 1980,
             "image": "https://i.ytimg.com/vi/iq_1sW0-3Ic/mqdefault.jpg",
             "genre": "Post-punk",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -906,8 +743,6 @@
               "link": "https://www.youtube.com/watch?v=iq_1sW0-3Ic",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/iq_1sW0-3Ic/mqdefault.jpg"
             },
             {
@@ -915,8 +750,6 @@
               "link": "https://www.youtube.com/watch?v=y2dOn5L1jPU",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/y2dOn5L1jPU/mqdefault.jpg"
             },
             {
@@ -924,8 +757,6 @@
               "link": "https://www.youtube.com/watch?v=EnZqDJ1QNvE",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/EnZqDJ1QNvE/mqdefault.jpg"
             },
             {
@@ -933,8 +764,6 @@
               "link": "https://www.youtube.com/watch?v=X_s3FBfmydo",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/X_s3FBfmydo/mqdefault.jpg"
             },
             {
@@ -942,8 +771,6 @@
               "link": "https://www.youtube.com/watch?v=keB6csaUyXU",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/keB6csaUyXU/mqdefault.jpg"
             },
             {
@@ -951,8 +778,6 @@
               "link": "https://www.youtube.com/watch?v=1OcItcKy5vY",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/1OcItcKy5vY/mqdefault.jpg"
             },
             {
@@ -960,8 +785,6 @@
               "link": "https://www.youtube.com/watch?v=qQRrENPOwiI",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/qQRrENPOwiI/mqdefault.jpg"
             },
             {
@@ -969,8 +792,6 @@
               "link": "https://www.youtube.com/watch?v=eyqWdoTwGHw",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/eyqWdoTwGHw/mqdefault.jpg"
             },
             {
@@ -978,8 +799,6 @@
               "link": "https://www.youtube.com/watch?v=vUhiu4XcY9s",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/vUhiu4XcY9s/mqdefault.jpg"
             }
           ]
@@ -988,14 +807,12 @@
           "artist": "Joy Division",
           "genre": "Post-punk",
           "themes": [],
-          "note": "",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1003,8 +820,6 @@
               "link": "https://www.youtube.com/watch?v=G7c3ESLr5oE",
               "year": 1980,
               "lyrics_link": "",
-              "note": "Single.",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/G7c3ESLr5oE/mqdefault.jpg"
             }
           ]
@@ -1013,14 +828,12 @@
           "artist": "The Cure",
           "genre": "Post-punk / Gothic rock",
           "themes": [],
-          "note": "Το γκρίζο της πρώιμης τριλογίας τους.",
           "album": {
             "title": "Faith",
             "year": 1981,
             "image": "https://i.ytimg.com/vi/oeKo0dm4Wak/mqdefault.jpg",
             "genre": "Post-punk / Gothic rock",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1028,8 +841,6 @@
               "link": "https://www.youtube.com/watch?v=oeKo0dm4Wak",
               "year": 1981,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/oeKo0dm4Wak/mqdefault.jpg"
             }
           ]
@@ -1038,14 +849,12 @@
           "artist": "The Cure",
           "genre": "Post-punk / Gothic rock",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Seventeen Seconds",
             "year": 1980,
             "image": "https://i.ytimg.com/vi/K1pIcF2E1LM/mqdefault.jpg",
             "genre": "Post-punk / Gothic rock",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1053,8 +862,6 @@
               "link": "https://www.youtube.com/watch?v=K1pIcF2E1LM",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/K1pIcF2E1LM/mqdefault.jpg"
             },
             {
@@ -1062,8 +869,6 @@
               "link": "https://www.youtube.com/watch?v=zJ5iy2RRrR4",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/zJ5iy2RRrR4/mqdefault.jpg"
             },
             {
@@ -1071,8 +876,6 @@
               "link": "https://www.youtube.com/watch?v=GgVTmLz2GW0",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/GgVTmLz2GW0/mqdefault.jpg"
             },
             {
@@ -1080,8 +883,6 @@
               "link": "https://www.youtube.com/watch?v=JNy_hCQTQVg",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/JNy_hCQTQVg/mqdefault.jpg"
             },
             {
@@ -1089,8 +890,6 @@
               "link": "https://www.youtube.com/watch?v=-16W16D0HMo",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/-16W16D0HMo/mqdefault.jpg"
             },
             {
@@ -1098,8 +897,6 @@
               "link": "https://www.youtube.com/watch?v=LPvanmL9fYc",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/LPvanmL9fYc/mqdefault.jpg"
             },
             {
@@ -1107,8 +904,6 @@
               "link": "https://www.youtube.com/watch?v=SbAxbmAHgx4",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/SbAxbmAHgx4/mqdefault.jpg"
             },
             {
@@ -1116,8 +911,6 @@
               "link": "https://www.youtube.com/watch?v=MXGd2jqDhos",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/MXGd2jqDhos/mqdefault.jpg"
             },
             {
@@ -1125,8 +918,6 @@
               "link": "https://www.youtube.com/watch?v=cYvOfCo8nbE",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/cYvOfCo8nbE/mqdefault.jpg"
             },
             {
@@ -1134,8 +925,6 @@
               "link": "https://www.youtube.com/watch?v=NRI5fDAtw5s",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/NRI5fDAtw5s/mqdefault.jpg"
             }
           ]
@@ -1144,14 +933,12 @@
           "artist": "The Cure",
           "genre": "Post-punk / Gothic rock",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Pornography",
             "year": 1982,
             "image": "https://i.ytimg.com/vi/pHs9aEXGKPg/mqdefault.jpg",
             "genre": "Post-punk / Gothic rock",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1159,8 +946,6 @@
               "link": "https://www.youtube.com/watch?v=pHs9aEXGKPg",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/pHs9aEXGKPg/mqdefault.jpg"
             },
             {
@@ -1168,8 +953,6 @@
               "link": "https://www.youtube.com/watch?v=qSI2Nxjp3gs",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/qSI2Nxjp3gs/mqdefault.jpg"
             },
             {
@@ -1177,8 +960,6 @@
               "link": "https://www.youtube.com/watch?v=usnwN2Z5RGk",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/usnwN2Z5RGk/mqdefault.jpg"
             },
             {
@@ -1186,8 +967,6 @@
               "link": "https://www.youtube.com/watch?v=BYFDRFv5g2Q",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/BYFDRFv5g2Q/mqdefault.jpg"
             },
             {
@@ -1195,8 +974,6 @@
               "link": "https://www.youtube.com/watch?v=pbrqsNgRa9Y",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/pbrqsNgRa9Y/mqdefault.jpg"
             },
             {
@@ -1204,8 +981,6 @@
               "link": "https://www.youtube.com/watch?v=SHsrOXiP15A",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/SHsrOXiP15A/mqdefault.jpg"
             },
             {
@@ -1213,8 +988,6 @@
               "link": "https://www.youtube.com/watch?v=v_jm9Ga-U0w",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/v_jm9Ga-U0w/mqdefault.jpg"
             },
             {
@@ -1222,8 +995,6 @@
               "link": "https://www.youtube.com/watch?v=YSiSJejKl-M",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/YSiSJejKl-M/mqdefault.jpg"
             }
           ]
@@ -1232,14 +1003,12 @@
           "artist": "Radiohead",
           "genre": "Alternative rock",
           "themes": [],
-          "note": "Τους άκουγαν οι Darkstar στην ηχογράφηση του North.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -1247,14 +1016,12 @@
           "artist": "Burial",
           "genre": "Dubstep",
           "themes": [],
-          "note": "Επιρροή σε Darkstar και James Blake· η «κρυφή θλίψη» πίσω από την ευφορία.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -1262,23 +1029,19 @@
           "artist": "The Human League",
           "genre": "Synth-pop",
           "themes": [],
-          "note": "Το πρωτότυπο «Gold» που διασκεύασαν οι Darkstar.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
               "title": "Gold",
               "link": "",
               "year": null,
-              "lyrics_link": "",
-              "note": "Άλμπουμ/έτος του πρωτότυπου να επιβεβαιωθούν.",
-              "demo": false
+              "lyrics_link": ""
             }
           ]
         },
@@ -1286,14 +1049,12 @@
           "artist": "Orchestral Manoeuvres in the Dark",
           "genre": "Synth-pop",
           "themes": [],
-          "note": "Το πρώτο τους άλμπουμ το άκουγαν οι Darkstar στην ηχογράφηση.",
           "album": {
             "title": "Orchestral Manoeuvres in the Dark",
             "year": 1980,
             "image": "https://i.ytimg.com/vi/IRqfQcHI6EQ/mqdefault.jpg",
             "genre": "Synth-pop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1301,8 +1062,6 @@
               "link": "https://www.youtube.com/watch?v=IRqfQcHI6EQ",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/IRqfQcHI6EQ/mqdefault.jpg"
             },
             {
@@ -1310,8 +1069,6 @@
               "link": "https://www.youtube.com/watch?v=s0oGOVDMZOo",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/s0oGOVDMZOo/mqdefault.jpg"
             },
             {
@@ -1319,8 +1076,6 @@
               "link": "https://www.youtube.com/watch?v=Lfs2ZKPlU0Y",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/Lfs2ZKPlU0Y/mqdefault.jpg"
             },
             {
@@ -1328,8 +1083,6 @@
               "link": "https://www.youtube.com/watch?v=SJpX-wNgZ00",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/SJpX-wNgZ00/mqdefault.jpg"
             },
             {
@@ -1337,8 +1090,6 @@
               "link": "https://www.youtube.com/watch?v=z_oVRJ088BE",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/z_oVRJ088BE/mqdefault.jpg"
             },
             {
@@ -1346,8 +1097,6 @@
               "link": "https://www.youtube.com/watch?v=6P4ELM0nB9M",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/6P4ELM0nB9M/mqdefault.jpg"
             },
             {
@@ -1355,8 +1104,6 @@
               "link": "https://www.youtube.com/watch?v=M2irYat2wf4",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/M2irYat2wf4/mqdefault.jpg"
             },
             {
@@ -1364,8 +1111,6 @@
               "link": "https://www.youtube.com/watch?v=Jq3k1OTZjWY",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/Jq3k1OTZjWY/mqdefault.jpg"
             },
             {
@@ -1373,8 +1118,6 @@
               "link": "https://www.youtube.com/watch?v=VVaDw5zU9do",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/VVaDw5zU9do/mqdefault.jpg"
             },
             {
@@ -1382,8 +1125,6 @@
               "link": "https://www.youtube.com/watch?v=1YXu7vRJ5tA",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/1YXu7vRJ5tA/mqdefault.jpg"
             }
           ]
@@ -1392,14 +1133,12 @@
           "artist": "New Order",
           "genre": "Synth-pop / Post-punk",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Movement",
             "year": 1981,
             "image": "https://i.ytimg.com/vi/qGHDPbDYJdY/mqdefault.jpg",
             "genre": "Synth-pop / Post-punk",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1407,8 +1146,6 @@
               "link": "https://www.youtube.com/watch?v=qGHDPbDYJdY",
               "year": 1981,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/qGHDPbDYJdY/mqdefault.jpg"
             },
             {
@@ -1416,8 +1153,6 @@
               "link": "https://www.youtube.com/watch?v=2gpAv-S3avE",
               "year": 1981,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/2gpAv-S3avE/mqdefault.jpg"
             },
             {
@@ -1425,8 +1160,6 @@
               "link": "https://www.youtube.com/watch?v=992LC5cwxOw",
               "year": 1981,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/992LC5cwxOw/mqdefault.jpg"
             },
             {
@@ -1434,8 +1167,6 @@
               "link": "https://www.youtube.com/watch?v=jR1u_SsneNs",
               "year": 1981,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/jR1u_SsneNs/mqdefault.jpg"
             },
             {
@@ -1443,8 +1174,6 @@
               "link": "https://www.youtube.com/watch?v=Z6Th0P0Y24o",
               "year": 1981,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/Z6Th0P0Y24o/mqdefault.jpg"
             },
             {
@@ -1452,8 +1181,6 @@
               "link": "https://www.youtube.com/watch?v=QctavC281es",
               "year": 1981,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/QctavC281es/mqdefault.jpg"
             },
             {
@@ -1461,8 +1188,6 @@
               "link": "https://www.youtube.com/watch?v=-cRALur57P4",
               "year": 1981,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/-cRALur57P4/mqdefault.jpg"
             },
             {
@@ -1470,8 +1195,6 @@
               "link": "https://www.youtube.com/watch?v=UNwFlESWHnE",
               "year": 1981,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/UNwFlESWHnE/mqdefault.jpg"
             }
           ]
@@ -1480,14 +1203,12 @@
           "artist": "New Order",
           "genre": "Synth-pop / Post-punk",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Power, Corruption & Lies",
             "year": 1983,
             "image": "https://i.ytimg.com/vi/gG9fEaITgCk/mqdefault.jpg",
             "genre": "Synth-pop / Post-punk",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1495,8 +1216,6 @@
               "link": "https://www.youtube.com/watch?v=gG9fEaITgCk",
               "year": 1983,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/gG9fEaITgCk/mqdefault.jpg"
             },
             {
@@ -1504,8 +1223,6 @@
               "link": "https://www.youtube.com/watch?v=KhA4gbgFG4Y",
               "year": 1983,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/KhA4gbgFG4Y/mqdefault.jpg"
             },
             {
@@ -1513,8 +1230,6 @@
               "link": "https://www.youtube.com/watch?v=A3Pm1f4koNc",
               "year": 1983,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/A3Pm1f4koNc/mqdefault.jpg"
             },
             {
@@ -1522,8 +1237,6 @@
               "link": "https://www.youtube.com/watch?v=lEmhfcoMiDo",
               "year": 1983,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/lEmhfcoMiDo/mqdefault.jpg"
             },
             {
@@ -1531,8 +1244,6 @@
               "link": "https://www.youtube.com/watch?v=MEl0Chq36lc",
               "year": 1983,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/MEl0Chq36lc/mqdefault.jpg"
             },
             {
@@ -1540,8 +1251,6 @@
               "link": "https://www.youtube.com/watch?v=st-XfDSg6NY",
               "year": 1983,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/st-XfDSg6NY/mqdefault.jpg"
             },
             {
@@ -1549,8 +1258,6 @@
               "link": "https://www.youtube.com/watch?v=sIZeIeBbIKI",
               "year": 1983,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/sIZeIeBbIKI/mqdefault.jpg"
             },
             {
@@ -1558,8 +1265,6 @@
               "link": "https://www.youtube.com/watch?v=2zpYieracgw",
               "year": 1983,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/2zpYieracgw/mqdefault.jpg"
             }
           ]
@@ -1568,14 +1273,12 @@
           "artist": "New Order",
           "genre": "Synth-pop / Post-punk",
           "themes": [],
-          "note": "",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1583,8 +1286,6 @@
               "link": "https://www.youtube.com/watch?v=yHT_rLNEj84",
               "year": 1983,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/yHT_rLNEj84/mqdefault.jpg"
             },
             {
@@ -1592,8 +1293,6 @@
               "link": "https://www.youtube.com/watch?v=GVTmBGM-jl4",
               "year": 1981,
               "lyrics_link": "",
-              "note": "B-side του «Ceremony».",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/GVTmBGM-jl4/mqdefault.jpg"
             }
           ]
@@ -1602,14 +1301,12 @@
           "artist": "Kanye West",
           "genre": "Hip hop / R&B",
           "themes": [],
-          "note": "Το North μοιάζει με το 808s χωρίς τη γυαλάδα· ο Kanye θαυμαστής του Blake.",
           "album": {
             "title": "808s & Heartbreak",
             "year": 2008,
             "image": "https://i.ytimg.com/vi/d9BMPmfxaoM/mqdefault.jpg",
             "genre": "Hip hop / R&B",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1617,8 +1314,6 @@
               "link": "https://www.youtube.com/watch?v=d9BMPmfxaoM",
               "year": 2008,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/d9BMPmfxaoM/mqdefault.jpg"
             },
             {
@@ -1626,8 +1321,6 @@
               "link": "https://www.youtube.com/watch?v=OeCdG0Mzrkw",
               "year": 2008,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/OeCdG0Mzrkw/mqdefault.jpg"
             }
           ]
@@ -1636,14 +1329,12 @@
           "artist": "Kanye West",
           "genre": "Hip hop",
           "themes": [],
-          "note": "",
           "album": {
             "title": "My Beautiful Dark Twisted Fantasy",
             "year": 2010,
             "image": "https://i.ytimg.com/vi/UTH1VNHLjng/mqdefault.jpg",
             "genre": "Hip hop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1651,8 +1342,6 @@
               "link": "https://www.youtube.com/watch?v=UTH1VNHLjng",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/UTH1VNHLjng/mqdefault.jpg"
             },
             {
@@ -1660,8 +1349,6 @@
               "link": "https://www.youtube.com/watch?v=miJAfs7jhak",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/miJAfs7jhak/mqdefault.jpg"
             },
             {
@@ -1669,8 +1356,6 @@
               "link": "https://www.youtube.com/watch?v=k8JflBNovLE",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/k8JflBNovLE/mqdefault.jpg"
             },
             {
@@ -1678,8 +1363,6 @@
               "link": "https://www.youtube.com/watch?v=WHxRd_va950",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/WHxRd_va950/mqdefault.jpg"
             },
             {
@@ -1687,8 +1370,6 @@
               "link": "https://www.youtube.com/watch?v=DTq4XEliPag",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/DTq4XEliPag/mqdefault.jpg"
             },
             {
@@ -1696,8 +1377,6 @@
               "link": "https://www.youtube.com/watch?v=pS6HRKZQLFA",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/pS6HRKZQLFA/mqdefault.jpg"
             },
             {
@@ -1705,8 +1384,6 @@
               "link": "https://www.youtube.com/watch?v=0o9HzQ3zAcE",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/0o9HzQ3zAcE/mqdefault.jpg"
             },
             {
@@ -1714,8 +1391,6 @@
               "link": "https://www.youtube.com/watch?v=sk3rpYkiHe8",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/sk3rpYkiHe8/mqdefault.jpg"
             },
             {
@@ -1723,8 +1398,6 @@
               "link": "https://www.youtube.com/watch?v=VhEoCOWUtcU",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/VhEoCOWUtcU/mqdefault.jpg"
             },
             {
@@ -1732,8 +1405,6 @@
               "link": "https://www.youtube.com/watch?v=tJKNcI6jC6A",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/tJKNcI6jC6A/mqdefault.jpg"
             },
             {
@@ -1741,8 +1412,6 @@
               "link": "https://www.youtube.com/watch?v=6mp72xUirfs",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/6mp72xUirfs/mqdefault.jpg"
             },
             {
@@ -1750,8 +1419,6 @@
               "link": "https://www.youtube.com/watch?v=1nawiZsuFI8",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/1nawiZsuFI8/mqdefault.jpg"
             },
             {
@@ -1759,8 +1426,6 @@
               "link": "https://www.youtube.com/watch?v=6vEgMQuJn1A",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/6vEgMQuJn1A/mqdefault.jpg"
             }
           ]
@@ -1769,14 +1434,12 @@
           "artist": "Drake",
           "genre": "Hip hop / R&B",
           "themes": [],
-          "note": "Η μελαγχολία μέσα στο ίδιο το πάρτι.",
           "album": {
             "title": "Take Care",
             "year": 2011,
             "image": "https://i.ytimg.com/vi/JDb3ZZD4bA0/mqdefault.jpg",
             "genre": "Hip hop / R&B",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1784,8 +1447,6 @@
               "link": "https://www.youtube.com/watch?v=JDb3ZZD4bA0",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/JDb3ZZD4bA0/mqdefault.jpg"
             }
           ]
@@ -1794,14 +1455,12 @@
           "artist": "James Blake",
           "genre": "Electronic / Post-dubstep",
           "themes": [],
-          "note": "Η μετάβαση από το dubstep στο τραγούδι.",
           "album": {
             "title": "James Blake",
             "year": 2011,
             "image": "https://i.ytimg.com/vi/0O-1knMx54k/mqdefault.jpg",
             "genre": "Electronic / Post-dubstep",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1809,8 +1468,6 @@
               "link": "https://www.youtube.com/watch?v=0O-1knMx54k",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/0O-1knMx54k/mqdefault.jpg"
             },
             {
@@ -1818,8 +1475,6 @@
               "link": "https://www.youtube.com/watch?v=F98lMA1p_IE",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/F98lMA1p_IE/mqdefault.jpg"
             },
             {
@@ -1827,8 +1482,6 @@
               "link": "https://www.youtube.com/watch?v=BZSoMagoqtI",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/BZSoMagoqtI/mqdefault.jpg"
             },
             {
@@ -1836,8 +1489,6 @@
               "link": "https://www.youtube.com/watch?v=a_nn5p36atk",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/a_nn5p36atk/mqdefault.jpg"
             },
             {
@@ -1845,8 +1496,6 @@
               "link": "https://www.youtube.com/watch?v=qizKSsfwots",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/qizKSsfwots/mqdefault.jpg"
             },
             {
@@ -1854,8 +1503,6 @@
               "link": "https://www.youtube.com/watch?v=oOT2-OTebx0",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/oOT2-OTebx0/mqdefault.jpg"
             },
             {
@@ -1863,8 +1510,6 @@
               "link": "https://www.youtube.com/watch?v=MGkfwphzyA4",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/MGkfwphzyA4/mqdefault.jpg"
             },
             {
@@ -1872,8 +1517,6 @@
               "link": "https://www.youtube.com/watch?v=AXEnnfZNkk4",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/AXEnnfZNkk4/mqdefault.jpg"
             },
             {
@@ -1881,8 +1524,6 @@
               "link": "https://www.youtube.com/watch?v=KbvYyNkzNKM",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/KbvYyNkzNKM/mqdefault.jpg"
             }
           ]
@@ -1891,14 +1532,12 @@
           "artist": "James Blake",
           "genre": "Electronic / Post-dubstep",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Overgrown",
             "year": 2013,
             "image": "https://i.ytimg.com/vi/xpKF0KmuDp0/mqdefault.jpg",
             "genre": "Electronic / Post-dubstep",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -1906,8 +1545,6 @@
               "link": "https://www.youtube.com/watch?v=xpKF0KmuDp0",
               "year": 2013,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/xpKF0KmuDp0/mqdefault.jpg"
             },
             {
@@ -1915,8 +1552,6 @@
               "link": "https://www.youtube.com/watch?v=cDohRTUpW_E",
               "year": 2013,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/cDohRTUpW_E/mqdefault.jpg"
             },
             {
@@ -1924,8 +1559,6 @@
               "link": "https://www.youtube.com/watch?v=0JdGPwBXqfs",
               "year": 2013,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/0JdGPwBXqfs/mqdefault.jpg"
             },
             {
@@ -1933,8 +1566,6 @@
               "link": "https://www.youtube.com/watch?v=FLb6CVyqtK4",
               "year": 2013,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/FLb6CVyqtK4/mqdefault.jpg"
             },
             {
@@ -1942,8 +1573,6 @@
               "link": "https://www.youtube.com/watch?v=4texipD7faM",
               "year": 2013,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/4texipD7faM/mqdefault.jpg"
             },
             {
@@ -1951,8 +1580,6 @@
               "link": "https://www.youtube.com/watch?v=Vi3_ultQxCI",
               "year": 2013,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/Vi3_ultQxCI/mqdefault.jpg"
             },
             {
@@ -1960,8 +1587,6 @@
               "link": "https://www.youtube.com/watch?v=zZnaLUySEcY",
               "year": 2013,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/zZnaLUySEcY/mqdefault.jpg"
             },
             {
@@ -1969,8 +1594,6 @@
               "link": "https://www.youtube.com/watch?v=3sXlYO3UwuI",
               "year": 2013,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/3sXlYO3UwuI/mqdefault.jpg"
             },
             {
@@ -1978,8 +1601,6 @@
               "link": "https://www.youtube.com/watch?v=jsI53Q9Ghfk",
               "year": 2013,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/jsI53Q9Ghfk/mqdefault.jpg"
             },
             {
@@ -1987,8 +1608,6 @@
               "link": "https://www.youtube.com/watch?v=WcTp1jtcDb8",
               "year": 2013,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/WcTp1jtcDb8/mqdefault.jpg"
             }
           ]
@@ -1997,14 +1616,12 @@
           "artist": "James Blake",
           "genre": "Electronic / Post-dubstep",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Klavierwerke (EP)",
             "year": 2010,
             "image": "https://i.ytimg.com/vi/UBsJ09RhqZw/mqdefault.jpg",
             "genre": "Electronic / Post-dubstep",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2012,8 +1629,6 @@
               "link": "https://www.youtube.com/watch?v=UBsJ09RhqZw",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/UBsJ09RhqZw/mqdefault.jpg"
             }
           ]
@@ -2022,14 +1637,12 @@
           "artist": "Cher",
           "genre": "Pop",
           "themes": [],
-          "note": "Εκλαΐκευσε το Auto-Tune ως εφέ.",
           "album": {
             "title": "Believe",
             "year": 1998,
             "image": "https://i.ytimg.com/vi/5Uu3kCEEc98/mqdefault.jpg",
             "genre": "Pop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2037,8 +1650,6 @@
               "link": "https://www.youtube.com/watch?v=5Uu3kCEEc98",
               "year": 1998,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/5Uu3kCEEc98/mqdefault.jpg"
             }
           ]
@@ -2047,14 +1658,12 @@
           "artist": "Britney Spears",
           "genre": "Pop",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Blackout",
             "year": 2007,
             "image": "https://i.ytimg.com/vi/DV_dyGcOFUw/mqdefault.jpg",
             "genre": "Pop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2062,8 +1671,6 @@
               "link": "https://www.youtube.com/watch?v=DV_dyGcOFUw",
               "year": 2007,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/DV_dyGcOFUw/mqdefault.jpg"
             }
           ]
@@ -2072,14 +1679,12 @@
           "artist": "Suicide",
           "genre": "Synth-punk",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Suicide",
             "year": 1977,
             "image": "https://i.ytimg.com/vi/Ugyp4CZF8rU/mqdefault.jpg",
             "genre": "Synth-punk",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2087,8 +1692,6 @@
               "link": "https://www.youtube.com/watch?v=Ugyp4CZF8rU",
               "year": 1977,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/Ugyp4CZF8rU/mqdefault.jpg"
             }
           ]
@@ -2097,14 +1700,12 @@
           "artist": "Steve Winwood",
           "genre": "Rock / Soul",
           "themes": [],
-          "note": "Σύγκριση με τον ήχο του Blake.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2112,14 +1713,12 @@
           "artist": "Swans",
           "genre": "No wave / Post-punk",
           "themes": [],
-          "note": "«Πρώιμοι Swans» ως σύγκριση για ένα επιβραδυμένο κομμάτι.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2127,14 +1726,12 @@
           "artist": "Katy Perry",
           "genre": "Pop",
           "themes": [],
-          "note": "Club pop της εποχής.",
           "album": {
             "title": "Teenage Dream",
             "year": 2010,
             "image": "https://i.ytimg.com/vi/gKK53xZYhds/mqdefault.jpg",
             "genre": "Pop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2142,8 +1739,6 @@
               "link": "https://www.youtube.com/watch?v=gKK53xZYhds",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/gKK53xZYhds/mqdefault.jpg"
             }
           ]
@@ -2152,14 +1747,12 @@
           "artist": "David Guetta",
           "genre": "EDM",
           "themes": [],
-          "note": "",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2167,8 +1760,6 @@
               "link": "https://www.youtube.com/watch?v=5dbEhBKGOtY",
               "year": null,
               "lyrics_link": "",
-              "note": "Έτος/άλμπουμ να επιβεβαιωθούν.",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/5dbEhBKGOtY/mqdefault.jpg"
             }
           ]
@@ -2177,14 +1768,12 @@
           "artist": "Kaoma",
           "genre": "Lambada / Latin pop",
           "themes": [],
-          "note": "Δείγμα στο «On the Floor».",
           "album": {
             "title": "Worldbeat",
             "year": 1989,
             "image": "https://i.ytimg.com/vi/iyLdoQGBchQ/mqdefault.jpg",
             "genre": "Lambada / Latin pop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2192,8 +1781,6 @@
               "link": "https://www.youtube.com/watch?v=iyLdoQGBchQ",
               "year": 1989,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/iyLdoQGBchQ/mqdefault.jpg"
             }
           ]
@@ -2202,14 +1789,12 @@
           "artist": "Jennifer Lopez",
           "genre": "Pop / Dance",
           "themes": [],
-          "note": "Sample της «Lambada».",
           "album": {
             "title": "Love?",
             "year": 2011,
             "image": "https://i.ytimg.com/vi/t4H_Zoh7G5A/mqdefault.jpg",
             "genre": "Pop / Dance",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2217,8 +1802,6 @@
               "link": "https://www.youtube.com/watch?v=t4H_Zoh7G5A",
               "year": 2011,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/t4H_Zoh7G5A/mqdefault.jpg"
             }
           ]
@@ -2227,14 +1810,12 @@
           "artist": "Black Eyed Peas",
           "genre": "Pop / Hip hop",
           "themes": [],
-          "note": "Club pop με Auto-Tune.",
           "album": {
             "title": "The E.N.D.",
             "year": 2009,
             "image": "https://i.ytimg.com/vi/uSD4vsh1zDA/mqdefault.jpg",
             "genre": "Pop / Hip hop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2242,8 +1823,6 @@
               "link": "https://www.youtube.com/watch?v=uSD4vsh1zDA",
               "year": 2009,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/uSD4vsh1zDA/mqdefault.jpg"
             }
           ]
@@ -2252,14 +1831,12 @@
           "artist": "Black Eyed Peas",
           "genre": "Pop / Hip hop",
           "themes": [],
-          "note": "Sample του «(I've Had) The Time of My Life».",
           "album": {
             "title": "The Beginning",
             "year": 2010,
             "image": "https://i.ytimg.com/vi/JwQZQygg3Lk/mqdefault.jpg",
             "genre": "Pop / Hip hop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2267,8 +1844,6 @@
               "link": "https://www.youtube.com/watch?v=JwQZQygg3Lk",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/JwQZQygg3Lk/mqdefault.jpg"
             }
           ]
@@ -2277,14 +1852,12 @@
           "artist": "will.i.am",
           "genre": "Pop / Hip hop",
           "themes": [],
-          "note": "Ως παραγωγός club pop και χρήστης Auto-Tune.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2292,14 +1865,12 @@
           "artist": "Jay-Z & Alicia Keys",
           "genre": "Hip hop",
           "themes": [],
-          "note": "",
           "album": {
             "title": "The Blueprint 3",
             "year": 2009,
             "image": "https://i.ytimg.com/vi/vk6014HuxcE/mqdefault.jpg",
             "genre": "Hip hop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2307,8 +1878,6 @@
               "link": "https://www.youtube.com/watch?v=vk6014HuxcE",
               "year": 2009,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/vk6014HuxcE/mqdefault.jpg"
             }
           ]
@@ -2317,14 +1886,12 @@
           "artist": "Kesha",
           "genre": "Pop",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Animal",
             "year": 2010,
             "image": "https://i.ytimg.com/vi/iP6XpLQM2Cs/mqdefault.jpg",
             "genre": "Pop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2332,8 +1899,6 @@
               "link": "https://www.youtube.com/watch?v=iP6XpLQM2Cs",
               "year": 2009,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/iP6XpLQM2Cs/mqdefault.jpg"
             }
           ]
@@ -2342,14 +1907,12 @@
           "artist": "Flo Rida",
           "genre": "Hip hop / Dance",
           "themes": [],
-          "note": "Στο κείμενο με τον στίχο του ρεφρέν· επίσημος τίτλος «Club Can't Handle Me».",
           "album": {
             "title": "Only One Flo (Part 1)",
             "year": 2010,
             "image": "https://i.ytimg.com/vi/e80g1I8LQco/mqdefault.jpg",
             "genre": "Hip hop / Dance",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2357,8 +1920,6 @@
               "link": "https://www.youtube.com/watch?v=e80g1I8LQco",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/e80g1I8LQco/mqdefault.jpg"
             }
           ]
@@ -2367,14 +1928,12 @@
           "artist": "Pitbull",
           "genre": "Pop / Hip hop",
           "themes": [],
-          "note": "Ανάμεσα στους παραγωγούς club pop.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2382,14 +1941,12 @@
           "artist": "Calvin Harris",
           "genre": "EDM",
           "themes": [],
-          "note": "Ανάμεσα στους παραγωγούς club pop.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2397,14 +1954,12 @@
           "artist": "Lady Gaga & Beyoncé",
           "genre": "Pop",
           "themes": [],
-          "note": "",
           "album": {
             "title": "The Fame Monster",
             "year": 2009,
             "image": "https://i.ytimg.com/vi/wchpkshc_I0/mqdefault.jpg",
             "genre": "Pop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2412,8 +1967,6 @@
               "link": "https://www.youtube.com/watch?v=wchpkshc_I0",
               "year": 2009,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/wchpkshc_I0/mqdefault.jpg"
             }
           ]
@@ -2422,14 +1975,12 @@
           "artist": "Bill Medley & Jennifer Warnes",
           "genre": "Pop",
           "themes": [],
-          "note": "Από το Dirty Dancing· sample στο «The Time (Dirty Bit)».",
           "album": {
             "title": "Dirty Dancing (soundtrack)",
             "year": 1987,
             "image": "https://i.ytimg.com/vi/4BQLE_RrTSU/mqdefault.jpg",
             "genre": "Pop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2437,8 +1988,6 @@
               "link": "https://www.youtube.com/watch?v=4BQLE_RrTSU",
               "year": 1987,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/4BQLE_RrTSU/mqdefault.jpg"
             }
           ]
@@ -2447,14 +1996,12 @@
           "artist": "Sparky's Magic Piano",
           "genre": "Παιδικός δίσκος",
           "themes": [],
-          "note": "Αναλογία για τη «μηχανική μελαγχολία». Ταύτιση: ο παιδικός δίσκος του 1947.",
           "album": {
             "title": "",
             "year": 1947,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2462,14 +2009,12 @@
           "artist": "-",
           "genre": "Ταινία",
           "themes": [],
-          "note": "",
           "album": {
             "title": "",
             "year": 2001,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2477,8 +2022,6 @@
               "link": "https://www.youtube.com/watch?v=BROvLBcFfWQ",
               "year": 2001,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/BROvLBcFfWQ/mqdefault.jpg"
             }
           ]
@@ -2487,14 +2030,12 @@
           "artist": "-",
           "genre": "Ταινία",
           "themes": [],
-          "note": "",
           "album": {
             "title": "",
             "year": 2010,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2502,8 +2043,6 @@
               "link": "https://www.youtube.com/watch?v=tSvEgE5OnqM",
               "year": 2010,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/tSvEgE5OnqM/mqdefault.jpg"
             }
           ]
@@ -2512,14 +2051,12 @@
           "artist": "-",
           "genre": "Ταινία",
           "themes": [],
-          "note": "Υπαινιγμός μέσω της «Gold Room του Overlook Hotel»· ο τίτλος δεν κατονομάζεται.",
           "album": {
             "title": "",
             "year": 1980,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2527,8 +2064,6 @@
               "link": "https://www.youtube.com/watch?v=5a-MS-lB8gM",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/5a-MS-lB8gM/mqdefault.jpg"
             }
           ]
@@ -2540,7 +2075,6 @@
       "english_title": "No Romance Without Finance",
       "source": "Bamn, 9.11.2015",
       "section": "Κουλτούρα",
-      "note": "Αναφέρονται και τα είδη disco, house, techno, rave, garage, gangster rap.",
       "music": [
         {
           "artist": "Gwen Guthrie",
@@ -2548,14 +2082,12 @@
           "themes": [
             "Class"
           ],
-          "note": "Κεντρικό παράδειγμα: τραγούδι για την ανάγκη ασφάλειας μέσα στην αβεβαιότητα.",
           "album": {
             "title": "Good to Go Lover",
             "year": 1986,
             "image": "https://i.ytimg.com/vi/9m7KgiFupxA/mqdefault.jpg",
             "genre": "R&B / Boogie",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2563,8 +2095,6 @@
               "link": "https://www.youtube.com/watch?v=9m7KgiFupxA",
               "year": 1986,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/9m7KgiFupxA/mqdefault.jpg"
             }
           ]
@@ -2573,14 +2103,12 @@
           "artist": "TLC",
           "genre": "R&B",
           "themes": [],
-          "note": "Ανεξάρτητες οικονομικά γυναίκες κρίνουν άνεργους άντρες· ο Fisher το υπερασπίζεται.",
           "album": {
             "title": "FanMail",
             "year": 1999,
             "image": "https://i.ytimg.com/vi/FrLequ6dUdM/mqdefault.jpg",
             "genre": "R&B",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2588,8 +2116,6 @@
               "link": "https://www.youtube.com/watch?v=FrLequ6dUdM",
               "year": 1999,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/FrLequ6dUdM/mqdefault.jpg"
             }
           ]
@@ -2598,14 +2124,12 @@
           "artist": "Destiny's Child",
           "genre": "R&B",
           "themes": [],
-          "note": "Μαζί με το «No Scrubs».",
           "album": {
             "title": "The Writing's on the Wall",
             "year": 1999,
             "image": "https://i.ytimg.com/vi/NiF6-0UTqtc/mqdefault.jpg",
             "genre": "R&B",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2613,8 +2137,6 @@
               "link": "https://www.youtube.com/watch?v=NiF6-0UTqtc",
               "year": 1999,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/NiF6-0UTqtc/mqdefault.jpg"
             }
           ]
@@ -2623,14 +2145,12 @@
           "artist": "The O'Jays",
           "genre": "Soul",
           "themes": [],
-          "note": "Μέσω Peter Shapiro: η νέα διάθεση καχυποψίας των early '70s.",
           "album": {
             "title": "Back Stabbers",
             "year": 1972,
             "image": "https://i.ytimg.com/vi/_CdpXPv_5t8/mqdefault.jpg",
             "genre": "Soul",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2638,8 +2158,6 @@
               "link": "https://www.youtube.com/watch?v=_CdpXPv_5t8",
               "year": 1972,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/_CdpXPv_5t8/mqdefault.jpg"
             }
           ]
@@ -2648,14 +2166,12 @@
           "artist": "The Undisputed Truth",
           "genre": "Psychedelic soul",
           "themes": [],
-          "note": "Μέσω Shapiro, για την εικόνα του smiley. (Στο κείμενο: «Undisputable Truth».)",
           "album": {
             "title": "The Undisputed Truth",
             "year": 1971,
             "image": "https://i.ytimg.com/vi/qd9zCTPahqk/mqdefault.jpg",
             "genre": "Psychedelic soul",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2663,8 +2179,6 @@
               "link": "https://www.youtube.com/watch?v=qd9zCTPahqk",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/qd9zCTPahqk/mqdefault.jpg"
             }
           ]
@@ -2673,14 +2187,12 @@
           "artist": "Sly & The Family Stone",
           "genre": "Funk / Soul",
           "themes": [],
-          "note": "Μέσω Greil Marcus: το τέλος της αισιοδοξίας των '60s.",
           "album": {
             "title": "There's a Riot Goin' On",
             "year": 1971,
             "image": "https://i.ytimg.com/vi/5HLfsvErIC0/mqdefault.jpg",
             "genre": "Funk / Soul",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2688,8 +2200,6 @@
               "link": "https://www.youtube.com/watch?v=5HLfsvErIC0",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/5HLfsvErIC0/mqdefault.jpg"
             }
           ]
@@ -2698,14 +2208,12 @@
           "artist": "The Temptations",
           "genre": "Soul / Psychedelic soul",
           "themes": [],
-          "note": "Μέσω Marcus: η πικρή, παρανοϊκή στιγμή των early '70s.",
           "album": {
             "title": "All Directions",
             "year": 1972,
             "image": "https://i.ytimg.com/vi/71l85z2bXAs/mqdefault.jpg",
             "genre": "Soul / Psychedelic soul",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2713,8 +2221,6 @@
               "link": "https://www.youtube.com/watch?v=71l85z2bXAs",
               "year": 1972,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/71l85z2bXAs/mqdefault.jpg"
             }
           ]
@@ -2723,14 +2229,12 @@
           "artist": "Chic",
           "genre": "Disco",
           "themes": [],
-          "note": "Ο Nile Rodgers, βασικός παραγωγός και πρώην έφηβος Black Panther.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2738,14 +2242,12 @@
           "artist": "Miles Davis",
           "genre": "Jazz",
           "themes": [],
-          "note": "Ο Stuart Hall συνεπαρμένος από τον Davis τη δεκαετία του '50.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2753,14 +2255,12 @@
           "artist": "2Pac",
           "genre": "Hip hop / Gangster rap",
           "themes": [],
-          "note": "Πλούσιοι, επιτυχημένοι, κι όμως δολοφονήθηκαν.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2768,14 +2268,12 @@
           "artist": "The Notorious B.I.G.",
           "genre": "Hip hop / Gangster rap",
           "themes": [],
-          "note": "Μαζί με τον Tupac (στο κείμενο: «Biggie Smalls»).",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         }
@@ -2786,20 +2284,17 @@
       "english_title": "Is Pop Undead?",
       "source": "k-punk, 31.1.2006",
       "section": "Κουλτούρα",
-      "note": "Αναφέρονται New Pop, indie, grime, hip hop, R&B. Οι δύο υπότιτλοι είναι στίχοι χωρίς απόδοση στο κείμενο· η ταύτιση έγινε από αναζήτηση στίχων.",
       "music": [
         {
           "artist": "Arctic Monkeys",
           "genre": "Indie rock",
           "themes": [],
-          "note": "Το «ταχύτερα πουλημένο ντεμπούτο» και η κατάταξη του NME. Ο τίτλος δεν δίνεται· ταύτιση: το ντεμπούτο.",
           "album": {
             "title": "Whatever People Say I Am, That's What I'm Not",
             "year": 2006,
             "image": "https://i.ytimg.com/vi/Zw4WjFKZfI0/mqdefault.jpg",
             "genre": "Indie rock",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -2807,8 +2302,6 @@
               "link": "https://www.youtube.com/watch?v=Zw4WjFKZfI0",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/Zw4WjFKZfI0/mqdefault.jpg"
             },
             {
@@ -2816,8 +2309,6 @@
               "link": "https://www.youtube.com/watch?v=pK7egZaT3hs",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/pK7egZaT3hs/mqdefault.jpg"
             },
             {
@@ -2825,8 +2316,6 @@
               "link": "https://www.youtube.com/watch?v=rMIGONn-Gxk",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/rMIGONn-Gxk/mqdefault.jpg"
             },
             {
@@ -2834,8 +2323,6 @@
               "link": "https://www.youtube.com/watch?v=25xNOeXvQLY",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/25xNOeXvQLY/mqdefault.jpg"
             },
             {
@@ -2843,8 +2330,6 @@
               "link": "https://www.youtube.com/watch?v=cfetybygLkk",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/cfetybygLkk/mqdefault.jpg"
             },
             {
@@ -2852,8 +2337,6 @@
               "link": "https://www.youtube.com/watch?v=OfG4UfH38Cs",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/OfG4UfH38Cs/mqdefault.jpg"
             },
             {
@@ -2861,8 +2344,6 @@
               "link": "https://www.youtube.com/watch?v=a62FZZa3fjE",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/a62FZZa3fjE/mqdefault.jpg"
             },
             {
@@ -2870,8 +2351,6 @@
               "link": "https://www.youtube.com/watch?v=u8PjGQLO9mI",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/u8PjGQLO9mI/mqdefault.jpg"
             },
             {
@@ -2879,8 +2358,6 @@
               "link": "https://www.youtube.com/watch?v=dO368WjwyFs",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/dO368WjwyFs/mqdefault.jpg"
             },
             {
@@ -2888,8 +2365,6 @@
               "link": "https://www.youtube.com/watch?v=53y82WWjea0",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/53y82WWjea0/mqdefault.jpg"
             },
             {
@@ -2897,8 +2372,6 @@
               "link": "https://www.youtube.com/watch?v=EqkBRVukQmE",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/EqkBRVukQmE/mqdefault.jpg"
             },
             {
@@ -2906,8 +2379,6 @@
               "link": "https://www.youtube.com/watch?v=H8bNHRVwzyA",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/H8bNHRVwzyA/mqdefault.jpg"
             },
             {
@@ -2915,8 +2386,6 @@
               "link": "https://www.youtube.com/watch?v=zMupng6KQeE",
               "year": 2006,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/zMupng6KQeE/mqdefault.jpg"
             }
           ]
@@ -2925,14 +2394,12 @@
           "artist": "James Blunt",
           "genre": "Pop / Soft rock",
           "themes": [],
-          "note": "Παράδειγμα της «Νέας Αυθεντικότητας».",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2940,14 +2407,12 @@
           "artist": "Coldplay",
           "genre": "Alternative rock",
           "themes": [],
-          "note": "Οι αγαπημένοι του NME σε αντίθεση με τον Blunt.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2955,14 +2420,12 @@
           "artist": "Rachel Stevens",
           "genre": "Pop",
           "themes": [],
-          "note": "Παράδειγμα «new New Pop».",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2970,14 +2433,12 @@
           "artist": "Girls Aloud",
           "genre": "Pop",
           "themes": [],
-          "note": "Παράδειγμα «new New Pop».",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -2985,14 +2446,12 @@
           "artist": "Jack Johnson",
           "genre": "Soft rock",
           "themes": [],
-          "note": "Μαζί με τον Blunt στη «Νέα Αυθεντικότητα».",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3000,14 +2459,12 @@
           "artist": "Pete Doherty",
           "genre": "Indie rock",
           "themes": [],
-          "note": "Αναφέρεται μόνο ως «Doherty».",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3015,14 +2472,12 @@
           "artist": "The Birthday Party",
           "genre": "Post-punk",
           "themes": [],
-          "note": "Μπάντα που ορίστηκε απέναντι στη New Pop.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3030,14 +2485,12 @@
           "artist": "Roxy Music",
           "genre": "Art rock",
           "themes": [],
-          "note": "Στίχος ως υπότιτλος. Ταύτιση από στίχους.",
           "album": {
             "title": "Flesh + Blood",
             "year": 1980,
             "image": "https://i.ytimg.com/vi/vXOgQN1a7bE/mqdefault.jpg",
             "genre": "Art rock",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3045,8 +2498,6 @@
               "link": "https://www.youtube.com/watch?v=vXOgQN1a7bE",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/vXOgQN1a7bE/mqdefault.jpg"
             }
           ]
@@ -3055,14 +2506,12 @@
           "artist": "The Fall",
           "genre": "Post-punk",
           "themes": [],
-          "note": "Στίχος ως υπότιτλος. Ταύτιση από στίχους.",
           "album": {
             "title": "Hex Enduction Hour",
             "year": 1982,
             "image": "https://i.ytimg.com/vi/DAqrFhGT4tQ/mqdefault.jpg",
             "genre": "Post-punk",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3070,8 +2519,6 @@
               "link": "https://www.youtube.com/watch?v=DAqrFhGT4tQ",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/DAqrFhGT4tQ/mqdefault.jpg"
             }
           ]
@@ -3083,7 +2530,6 @@
       "english_title": "Going Overground: The Jam Between Populism and Popular Modernism",
       "source": "Post-Punk Then and Now, 2016",
       "section": "Κουλτούρα",
-      "note": "Διαβάστηκε η αρχική εκδοχή στο k-punk (2014). Αναφέρονται Mod, Britpop, Northern Soul, Brit-funk, Red Wedge.",
       "music": [
         {
           "artist": "The Jam",
@@ -3092,14 +2538,12 @@
             "Popular modernism",
             "Class"
           ],
-          "note": "Κεντρικό θέμα: οι αντιφάσεις του τίτλου.",
           "album": {
             "title": "All Mod Cons",
             "year": 1978,
             "image": "https://i.ytimg.com/vi/UChgYxZ0_so/mqdefault.jpg",
             "genre": "Mod revival / Post-punk",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3107,8 +2551,6 @@
               "link": "https://www.youtube.com/watch?v=UChgYxZ0_so",
               "year": 1978,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/UChgYxZ0_so/mqdefault.jpg"
             },
             {
@@ -3116,8 +2558,6 @@
               "link": "https://www.youtube.com/watch?v=R57qzdafRoU",
               "year": 1978,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/R57qzdafRoU/mqdefault.jpg"
             },
             {
@@ -3125,8 +2565,6 @@
               "link": "https://www.youtube.com/watch?v=j3u1LsoiL18",
               "year": 1978,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/j3u1LsoiL18/mqdefault.jpg"
             },
             {
@@ -3134,8 +2572,6 @@
               "link": "https://www.youtube.com/watch?v=5wRGnbqZBeE",
               "year": 1978,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/5wRGnbqZBeE/mqdefault.jpg"
             },
             {
@@ -3143,8 +2579,6 @@
               "link": "https://www.youtube.com/watch?v=Zve5DJn_9R8",
               "year": 1978,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/Zve5DJn_9R8/mqdefault.jpg"
             },
             {
@@ -3152,8 +2586,6 @@
               "link": "https://www.youtube.com/watch?v=b6pO2XkK88I",
               "year": 1978,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/b6pO2XkK88I/mqdefault.jpg"
             },
             {
@@ -3161,8 +2593,6 @@
               "link": "https://www.youtube.com/watch?v=4A6GeBiHp1A",
               "year": 1978,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/4A6GeBiHp1A/mqdefault.jpg"
             },
             {
@@ -3170,8 +2600,6 @@
               "link": "https://www.youtube.com/watch?v=KJiRsy7SBac",
               "year": 1978,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/KJiRsy7SBac/mqdefault.jpg"
             },
             {
@@ -3179,8 +2607,6 @@
               "link": "https://www.youtube.com/watch?v=H7mOmYa--x0",
               "year": 1978,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/H7mOmYa--x0/mqdefault.jpg"
             },
             {
@@ -3188,8 +2614,6 @@
               "link": "https://www.youtube.com/watch?v=YPqcR2SHwko",
               "year": 1978,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/YPqcR2SHwko/mqdefault.jpg"
             },
             {
@@ -3197,8 +2621,6 @@
               "link": "https://www.youtube.com/watch?v=ZMhQNusfft8",
               "year": 1978,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/ZMhQNusfft8/mqdefault.jpg"
             },
             {
@@ -3206,8 +2628,6 @@
               "link": "https://www.youtube.com/watch?v=rKcc_I9NXvM",
               "year": 1978,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/rKcc_I9NXvM/mqdefault.jpg"
             }
           ]
@@ -3216,14 +2636,12 @@
           "artist": "The Jam",
           "genre": "Mod revival / Post-punk",
           "themes": [],
-          "note": "Διαμαρτυρία και ταξική πάλη· του άρεσε του Cameron.",
           "album": {
             "title": "Setting Sons",
             "year": 1979,
             "image": "https://i.ytimg.com/vi/qmWWgGn9plU/mqdefault.jpg",
             "genre": "Mod revival / Post-punk",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3231,8 +2649,6 @@
               "link": "https://www.youtube.com/watch?v=qmWWgGn9plU",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/qmWWgGn9plU/mqdefault.jpg"
             }
           ]
@@ -3241,14 +2657,12 @@
           "artist": "The Jam",
           "genre": "Mod revival / Post-punk",
           "themes": [],
-          "note": "Ύμνος της απόσυρσης από τη δημόσια ζωή.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3256,8 +2670,6 @@
               "link": "https://www.youtube.com/watch?v=1qj6GNy1GqY",
               "year": 1980,
               "lyrics_link": "",
-              "note": "Single.",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/1qj6GNy1GqY/mqdefault.jpg"
             },
             {
@@ -3265,8 +2677,6 @@
               "link": "https://www.youtube.com/watch?v=16kPFwX7jck",
               "year": 1979,
               "lyrics_link": "",
-              "note": "Single.",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/16kPFwX7jck/mqdefault.jpg"
             },
             {
@@ -3274,8 +2684,6 @@
               "link": "https://www.youtube.com/watch?v=v9glU6WzsdM",
               "year": 1981,
               "lyrics_link": "",
-              "note": "Single.",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/v9glU6WzsdM/mqdefault.jpg"
             }
           ]
@@ -3284,14 +2692,12 @@
           "artist": "The Jam",
           "genre": "Mod revival / Post-punk",
           "themes": [],
-          "note": "Single που συζητά «σε τι χρησιμεύει η ποπ».",
           "album": {
             "title": "Sound Affects",
             "year": 1980,
             "image": "https://i.ytimg.com/vi/3R1E095oPeM/mqdefault.jpg",
             "genre": "Mod revival / Post-punk",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3299,8 +2705,6 @@
               "link": "https://www.youtube.com/watch?v=3R1E095oPeM",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/3R1E095oPeM/mqdefault.jpg"
             }
           ]
@@ -3309,14 +2713,12 @@
           "artist": "The Jam",
           "genre": "Mod revival / Post-punk",
           "themes": [],
-          "note": "Motown απόηχοι και η παρακμή της θατσερικής εποχής· νούμερο ένα στο Top Forty.",
           "album": {
             "title": "The Gift",
             "year": 1982,
             "image": "https://i.ytimg.com/vi/3Ht3XFw4x1I/mqdefault.jpg",
             "genre": "Mod revival / Post-punk",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3324,8 +2726,6 @@
               "link": "https://www.youtube.com/watch?v=3Ht3XFw4x1I",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/3Ht3XFw4x1I/mqdefault.jpg"
             },
             {
@@ -3333,8 +2733,6 @@
               "link": "https://www.youtube.com/watch?v=-yV_-Jm80gw",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/-yV_-Jm80gw/mqdefault.jpg"
             }
           ]
@@ -3343,14 +2741,12 @@
           "artist": "Paul Weller",
           "genre": "Mod / Rock",
           "themes": [],
-          "note": "Ο «Modfather»· η μετέπειτα «dad-rock» φάση.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3358,14 +2754,12 @@
           "artist": "Gang of Four",
           "genre": "Post-punk",
           "themes": [],
-          "note": "Λιγότερο ενδιαφέροντες πολιτικά από τους Jam.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3373,14 +2767,12 @@
           "artist": "The Who",
           "genre": "Mod / Rock",
           "themes": [],
-          "note": "Προπομποί στην αυτοκαταστροφική ένταση των Jam.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3388,8 +2780,6 @@
               "link": "https://www.youtube.com/watch?v=voMja9C-coI",
               "year": 1965,
               "lyrics_link": "",
-              "note": "Single.",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/voMja9C-coI/mqdefault.jpg"
             }
           ]
@@ -3398,14 +2788,12 @@
           "artist": "The Kinks",
           "genre": "Rock",
           "themes": [],
-          "note": "Γενεαλογία της βρετανικής ποπ που «διαλύει» τις τάξεις.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3413,14 +2801,12 @@
           "artist": "Joy Division",
           "genre": "Post-punk",
           "themes": [],
-          "note": "Σύγκριση με τους στίχους του Weller (και ο Ian Curtis).",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3428,14 +2814,12 @@
           "artist": "The Beatles",
           "genre": "Rock / Pop",
           "themes": [],
-          "note": "Οι Jam επανεξετάζουν το «Taxman».",
           "album": {
             "title": "Revolver",
             "year": 1966,
             "image": "https://i.ytimg.com/vi/l0zaebtU-CA/mqdefault.jpg",
             "genre": "Rock / Pop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3443,8 +2827,6 @@
               "link": "https://www.youtube.com/watch?v=l0zaebtU-CA",
               "year": 1966,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/l0zaebtU-CA/mqdefault.jpg"
             }
           ]
@@ -3453,14 +2835,12 @@
           "artist": "The Supremes",
           "genre": "Motown / Soul",
           "themes": [],
-          "note": "Ο Motown απόηχος στο «Town Called Malice».",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3468,14 +2848,12 @@
           "artist": "Blur",
           "genre": "Britpop",
           "themes": [],
-          "note": "Η δυάδα της Britpop.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3483,14 +2861,12 @@
           "artist": "Oasis",
           "genre": "Britpop",
           "themes": [],
-          "note": "Η δυάδα της Britpop.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3498,14 +2874,12 @@
           "artist": "-",
           "genre": "Σειρά/TV",
           "themes": [],
-          "note": "Εκεί ο Fisher είδε πρώτη φορά τους Jam.",
           "album": {
             "title": "",
             "year": 1964,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3513,8 +2887,6 @@
               "link": "https://www.youtube.com/watch?v=fylk9ZvJVnc",
               "year": 1964,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/fylk9ZvJVnc/mqdefault.jpg"
             }
           ]
@@ -3523,14 +2895,12 @@
           "artist": "-",
           "genre": "Σειρά/TV",
           "themes": [],
-          "note": "Reality που ο Fisher βλέπει και απεχθάνεται.",
           "album": {
             "title": "",
             "year": 2004,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3538,8 +2908,6 @@
               "link": "https://www.youtube.com/watch?v=DBsjjNgO9t4",
               "year": 2004,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/DBsjjNgO9t4/mqdefault.jpg"
             }
           ]
@@ -3548,14 +2916,12 @@
           "artist": "-",
           "genre": "Ταινία",
           "themes": [],
-          "note": "Ντοκιμαντέρ του John Akomfrah (το soundtrack βασίζεται σε Miles Davis).",
           "album": {
             "title": "",
             "year": 2013,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3563,8 +2929,6 @@
               "link": "https://www.youtube.com/watch?v=MA-og9_-Yro",
               "year": 2013,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/MA-og9_-Yro/mqdefault.jpg"
             }
           ]
@@ -3576,20 +2940,17 @@
       "english_title": "Autonomy in the UK",
       "source": "Wire, 335, 2012",
       "section": "Κουλτούρα",
-      "note": "Αναφέρονται grime, dancehall, dubstep, reggae, post-punk. Το playlist της διαδήλωσης της 9/12 (Dan Hancox) δεν έχει τίτλους κομματιών.",
       "music": [
         {
           "artist": "Lethal Bizzle",
           "genre": "Grime",
           "themes": [],
-          "note": "Στο playlist της διαδήλωσης της 9ης Δεκεμβρίου (στο κείμενο: «Lethal B»).",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3597,14 +2958,12 @@
           "artist": "Elephant Man",
           "genre": "Dancehall",
           "themes": [],
-          "note": "Στο ίδιο playlist.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3612,14 +2971,12 @@
           "artist": "Vybz Kartel",
           "genre": "Dancehall",
           "themes": [],
-          "note": "Στο ίδιο playlist.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3627,14 +2984,12 @@
           "artist": "Rihanna",
           "genre": "Pop / R&B",
           "themes": [],
-          "note": "Chart R&B στην ίδια διαδήλωση.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3642,14 +2997,12 @@
           "artist": "Nicki Minaj",
           "genre": "Hip hop",
           "themes": [],
-          "note": "Chart rap στην ίδια διαδήλωση.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3657,14 +3010,12 @@
           "artist": "Professor Green",
           "genre": "Hip hop / Grime",
           "themes": [],
-          "note": "Crossover από το grime· δήλωσε ότι οι ταραχές ήταν «εντελώς άσκοπες».",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3672,14 +3023,12 @@
           "artist": "Tinie Tempah",
           "genre": "Grime / Hip hop",
           "themes": [],
-          "note": "Crossover από το grime.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3687,14 +3036,12 @@
           "artist": "Wiley",
           "genre": "Grime",
           "themes": [],
-          "note": "Προέβλεψε ότι οι ταραχοποιοί θα κατέληγαν «στη φυλακή ή νεκροί».",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3702,14 +3049,12 @@
           "artist": "Scorcher",
           "genre": "Grime",
           "themes": [],
-          "note": "Το tweet του για τη γιαγιά του Cynthia Jarrett (Broadwater Farm 1985).",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3717,14 +3062,12 @@
           "artist": "Gang of Four",
           "genre": "Post-punk",
           "themes": [],
-          "note": "Post-punk δίσκος που μιλά ακόμη στο 2011.",
           "album": {
             "title": "Songs of the Free",
             "year": 1982,
             "image": "https://i.ytimg.com/vi/lu9P8JAmSQI/mqdefault.jpg",
             "genre": "Post-punk",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3732,8 +3075,6 @@
               "link": "https://www.youtube.com/watch?v=lu9P8JAmSQI",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/lu9P8JAmSQI/mqdefault.jpg"
             }
           ]
@@ -3742,14 +3083,12 @@
           "artist": "Mark Stewart & The Maffia",
           "genre": "Post-punk / Industrial dub",
           "themes": [],
-          "note": "Το ίδιο.",
           "album": {
             "title": "As the Veneer of Democracy Starts to Fade",
             "year": 1985,
             "image": "https://i.ytimg.com/vi/H5l6BdUviQE/mqdefault.jpg",
             "genre": "Post-punk / Industrial dub",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3757,8 +3096,6 @@
               "link": "https://www.youtube.com/watch?v=H5l6BdUviQE",
               "year": 1985,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/H5l6BdUviQE/mqdefault.jpg"
             }
           ]
@@ -3767,14 +3104,12 @@
           "artist": "Test Dept",
           "genre": "Industrial",
           "themes": [],
-          "note": "Το ίδιο.",
           "album": {
             "title": "The Unacceptable Face of Freedom",
             "year": 1986,
             "image": "https://i.ytimg.com/vi/ShCCIK5l_9s/mqdefault.jpg",
             "genre": "Industrial",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3782,8 +3117,6 @@
               "link": "https://www.youtube.com/watch?v=ShCCIK5l_9s",
               "year": 1986,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/ShCCIK5l_9s/mqdefault.jpg"
             }
           ]
@@ -3792,14 +3125,12 @@
           "artist": "Green Gartside (Scritti Politti)",
           "genre": "Post-punk / Pop",
           "themes": [],
-          "note": "Συζήτηση στο Off The Page της Wire.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3807,14 +3138,12 @@
           "artist": "U2",
           "genre": "Rock",
           "themes": [],
-          "note": "Headliners στο Glastonbury· το BBC αγνόησε τη διαμαρτυρία του Art Uncut.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3822,14 +3151,12 @@
           "artist": "Beyoncé",
           "genre": "Pop / R&B",
           "themes": [],
-          "note": "«Πολιτικές» χειρονομίες στο σετ του Glastonbury.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3837,14 +3164,12 @@
           "artist": "Underground Resistance",
           "genre": "Detroit techno",
           "themes": [],
-          "note": "«Πολιτική σαν το Electronic Warfare των UR» (μεταφορά).",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3852,8 +3177,6 @@
               "link": "https://www.youtube.com/watch?v=Fwc081G5-FM",
               "year": null,
               "lyrics_link": "",
-              "note": "Στο κείμενο ως μεταφορά· κυκλοφορία/έτος να επιβεβαιωθούν.",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/Fwc081G5-FM/mqdefault.jpg"
             }
           ]
@@ -3862,23 +3185,19 @@
           "artist": "-",
           "genre": "Σειρά/TV",
           "themes": [],
-          "note": "Το επεισόδιο «1974» και η σκηνή του πάρτι: μπάτσοι, δημοσιογράφοι, πλουτοκράτες.",
           "album": {
             "title": "",
             "year": 2009,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
               "title": "Red Riding - TV intro",
               "link": "",
               "year": 2009,
-              "lyrics_link": "",
-              "note": "",
-              "demo": false
+              "lyrics_link": ""
             }
           ]
         },
@@ -3886,14 +3205,12 @@
           "artist": "-",
           "genre": "Σειρά/TV",
           "themes": [],
-          "note": "Τα ηθικά ζητήματα των κρυφά ηχογραφημένων τηλεφωνημάτων (Hackgate).",
           "album": {
             "title": "",
             "year": 2002,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3901,8 +3218,6 @@
               "link": "https://www.youtube.com/watch?v=kcB3yQTvJkk",
               "year": 2002,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/kcB3yQTvJkk/mqdefault.jpg"
             }
           ]
@@ -3914,20 +3229,17 @@
       "english_title": "Militant Tendencies Feed Music",
       "source": "New Statesman, 29.3.2010",
       "section": "Κουλτούρα",
-      "note": "Το κείμενο δεν βρέθηκε ελεύθερα. Οι παρακάτω αναφορές προκύπτουν από αποσπάσματα και είναι πιθανώς ελλιπείς· χρειάζεται έλεγχος στο βιβλίο.",
       "music": [
         {
           "artist": "Public Enemy",
           "genre": "Hip hop",
           "themes": [],
-          "note": "Η αίσθηση «απαγωγής» στο πρώτο άκουσμα. (Από απόσπασμα.)",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3935,14 +3247,12 @@
           "artist": "Scritti Politti",
           "genre": "Post-punk / Pop",
           "themes": [],
-          "note": "Ο τίτλος της έκθεσης του Michael Wilkinson παραπέμπει στο κομμάτι. (Από απόσπασμα.)",
           "album": {
             "title": "Songs to Remember",
             "year": 1982,
             "image": "https://i.ytimg.com/vi/FNK9ug4AHR8/mqdefault.jpg",
             "genre": "Post-punk / Pop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -3950,8 +3260,6 @@
               "link": "https://www.youtube.com/watch?v=FNK9ug4AHR8",
               "year": 1982,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/FNK9ug4AHR8/mqdefault.jpg"
             }
           ]
@@ -3960,14 +3268,12 @@
           "artist": "Underground Resistance",
           "genre": "Detroit techno",
           "themes": [],
-          "note": "Μαζί με τους Public Enemy απέρριψαν τη μουσική ως διασκέδαση. (Από παράθεμα που αποδίδεται στον Fisher· να επιβεβαιωθεί.)",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         }
@@ -3978,20 +3284,17 @@
       "english_title": "Exiting the Vampire Castle",
       "source": "The North Star, 22.11.2013",
       "section": "Πολιτική",
-      "note": "Αναφέρεται και το stand-up show του Russell Brand «Messiah Complex».",
       "music": [
         {
           "artist": "Johnny Rotten (Sex Pistols)",
           "genre": "Punk",
           "themes": [],
-          "note": "Η συνέντευξη Brand–Paxman σαν τις βρισιές του Rotten στον Bill Grundy: επιβεβαίωσαν τα ταξικά στερεότυπα.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -3999,14 +3302,12 @@
           "artist": "-",
           "genre": "Σειρά/TV",
           "themes": [],
-          "note": "Η συνέντευξη του Russell Brand με τον Jeremy Paxman.",
           "album": {
             "title": "",
             "year": 1980,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4014,8 +3315,6 @@
               "link": "https://www.youtube.com/watch?v=iDfudM2ARKM",
               "year": 1980,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/iDfudM2ARKM/mqdefault.jpg"
             }
           ]
@@ -4024,14 +3323,12 @@
           "artist": "-",
           "genre": "Σειρά/TV",
           "themes": [],
-          "note": "Οι νεο-αναρχικοί το βλέπουν και γκρινιάζουν στο Twitter.",
           "album": {
             "title": "",
             "year": 1979,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4039,8 +3336,6 @@
               "link": "https://www.youtube.com/watch?v=73M4JDs6nII",
               "year": 1979,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/73M4JDs6nII/mqdefault.jpg"
             }
           ]
@@ -4049,14 +3344,12 @@
           "artist": "-",
           "genre": "Ταινία",
           "themes": [],
-          "note": "Ταινία του Akomfrah για την αξία των Cultural Studies (soundtrack: Miles Davis).",
           "album": {
             "title": "",
             "year": 2013,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4064,8 +3357,6 @@
               "link": "https://www.youtube.com/watch?v=MA-og9_-Yro",
               "year": 2013,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/MA-og9_-Yro/mqdefault.jpg"
             }
           ]
@@ -4077,20 +3368,17 @@
       "english_title": "Acid Communism (Unfinished Introduction)",
       "source": "2016",
       "section": "Επίλογος",
-      "note": "Αναφέρονται ψυχεδέλεια, psychedelic soul, dub, extended dance track, house, techno, jungle, και το Radio Alice (Μπολόνια).",
       "music": [
         {
           "artist": "Ike & Tina Turner",
           "genre": "Soul",
           "themes": [],
-          "note": "Ο Danny Baker το ακούει σε τρανζίστορ το 1966.",
           "album": {
             "title": "River Deep – Mountain High",
             "year": 1966,
             "image": "https://i.ytimg.com/vi/pWK7v0gIHLo/mqdefault.jpg",
             "genre": "Soul",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4098,8 +3386,6 @@
               "link": "https://www.youtube.com/watch?v=pWK7v0gIHLo",
               "year": 1966,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/pWK7v0gIHLo/mqdefault.jpg"
             }
           ]
@@ -4108,14 +3394,12 @@
           "artist": "The Hollies",
           "genre": "Pop / Beat",
           "themes": [],
-          "note": "Το αγαπημένο κομμάτι του Baker εκείνης της εποχής.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4123,8 +3407,6 @@
               "link": "https://www.youtube.com/watch?v=lVS12suo7XA",
               "year": 1966,
               "lyrics_link": "",
-              "note": "Single.",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/lVS12suo7XA/mqdefault.jpg"
             }
           ]
@@ -4135,14 +3417,12 @@
           "themes": [
             "Collective desire"
           ],
-          "note": "Κομμάτια που κοιτούν αφ' υψηλού τον καθημερινό μόχθο.",
           "album": {
             "title": "Face to Face",
             "year": 1966,
             "image": "https://i.ytimg.com/vi/TYIl6n_SRCI/mqdefault.jpg",
             "genre": "Rock / Pop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4150,8 +3430,6 @@
               "link": "https://www.youtube.com/watch?v=TYIl6n_SRCI",
               "year": 1966,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/TYIl6n_SRCI/mqdefault.jpg"
             }
           ]
@@ -4162,14 +3440,12 @@
           "themes": [
             "Collective desire"
           ],
-          "note": "",
           "album": {
             "title": "Revolver",
             "year": 1966,
             "image": "https://i.ytimg.com/vi/BT5j9OQ7Sh0/mqdefault.jpg",
             "genre": "Rock / Psychedelia",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4177,8 +3453,6 @@
               "link": "https://www.youtube.com/watch?v=BT5j9OQ7Sh0",
               "year": 1966,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/BT5j9OQ7Sh0/mqdefault.jpg"
             },
             {
@@ -4186,8 +3460,6 @@
               "link": "https://www.youtube.com/watch?v=pHNbHn3i9S4",
               "year": 1966,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/pHNbHn3i9S4/mqdefault.jpg"
             }
           ]
@@ -4196,14 +3468,12 @@
           "artist": "The Beatles",
           "genre": "Rock / Psychedelia",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Sgt. Pepper's Lonely Hearts Club Band",
             "year": 1967,
             "image": "https://i.ytimg.com/vi/UYeV7jLBXvA/mqdefault.jpg",
             "genre": "Rock / Psychedelia",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4211,8 +3481,6 @@
               "link": "https://www.youtube.com/watch?v=UYeV7jLBXvA",
               "year": 1967,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/UYeV7jLBXvA/mqdefault.jpg"
             }
           ]
@@ -4221,14 +3489,12 @@
           "artist": "The Beatles",
           "genre": "Beat / Pop",
           "themes": [],
-          "note": "Το «πρώτο άλμπουμ», λίγους μήνες πριν τη δολοφονία Κένεντι. Ο τίτλος δεν δίνεται· ταύτιση.",
           "album": {
             "title": "Please Please Me",
             "year": 1963,
             "image": "https://i.ytimg.com/vi/oxwAB3SECtc/mqdefault.jpg",
             "genre": "Beat / Pop",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4236,8 +3502,6 @@
               "link": "https://www.youtube.com/watch?v=oxwAB3SECtc",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/oxwAB3SECtc/mqdefault.jpg"
             },
             {
@@ -4245,8 +3509,6 @@
               "link": "https://www.youtube.com/watch?v=qhbcN3ew9z0",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/qhbcN3ew9z0/mqdefault.jpg"
             },
             {
@@ -4254,8 +3516,6 @@
               "link": "https://www.youtube.com/watch?v=b3zNKWyLfus",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/b3zNKWyLfus/mqdefault.jpg"
             },
             {
@@ -4263,8 +3523,6 @@
               "link": "https://www.youtube.com/watch?v=rJOhavaeJYk",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/rJOhavaeJYk/mqdefault.jpg"
             },
             {
@@ -4272,8 +3530,6 @@
               "link": "https://www.youtube.com/watch?v=Qr8OuW5JJgQ",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/Qr8OuW5JJgQ/mqdefault.jpg"
             },
             {
@@ -4281,8 +3537,6 @@
               "link": "https://www.youtube.com/watch?v=2ttGjtfQ7EA",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/2ttGjtfQ7EA/mqdefault.jpg"
             },
             {
@@ -4290,8 +3544,6 @@
               "link": "https://www.youtube.com/watch?v=czw8eqepir8",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/czw8eqepir8/mqdefault.jpg"
             },
             {
@@ -4299,8 +3551,6 @@
               "link": "https://www.youtube.com/watch?v=0pGOFX1D_jg",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/0pGOFX1D_jg/mqdefault.jpg"
             },
             {
@@ -4308,8 +3558,6 @@
               "link": "https://www.youtube.com/watch?v=MA5DkiVKSlM",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/MA5DkiVKSlM/mqdefault.jpg"
             },
             {
@@ -4317,8 +3565,6 @@
               "link": "https://www.youtube.com/watch?v=AWUTlM6hz0g",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/AWUTlM6hz0g/mqdefault.jpg"
             },
             {
@@ -4326,8 +3572,6 @@
               "link": "https://www.youtube.com/watch?v=uRQ7ecvU56k",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/uRQ7ecvU56k/mqdefault.jpg"
             },
             {
@@ -4335,8 +3579,6 @@
               "link": "https://www.youtube.com/watch?v=MkQ1eOcl5ug",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/MkQ1eOcl5ug/mqdefault.jpg"
             },
             {
@@ -4344,8 +3586,6 @@
               "link": "https://www.youtube.com/watch?v=vTsbYbN8VVI",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/vTsbYbN8VVI/mqdefault.jpg"
             },
             {
@@ -4353,8 +3593,6 @@
               "link": "https://www.youtube.com/watch?v=2RicaUqd9Hg",
               "year": 1963,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/2RicaUqd9Hg/mqdefault.jpg"
             }
           ]
@@ -4363,14 +3601,12 @@
           "artist": "Small Faces",
           "genre": "Mod / Psychedelia",
           "themes": [],
-          "note": "Μεταγενέστερο παράδειγμα της ίδιας ευαισθησίας.",
           "album": {
             "title": "Ogdens' Nut Gone Flake",
             "year": 1968,
             "image": "https://i.ytimg.com/vi/YHpDSjKEDzo/mqdefault.jpg",
             "genre": "Mod / Psychedelia",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4378,8 +3614,6 @@
               "link": "https://www.youtube.com/watch?v=YHpDSjKEDzo",
               "year": 1968,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/YHpDSjKEDzo/mqdefault.jpg"
             }
           ]
@@ -4388,14 +3622,12 @@
           "artist": "Pink Floyd",
           "genre": "Psychedelic rock",
           "themes": [],
-          "note": "Μεσοαστοί «αποστάτες της τάξης τους».",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4403,14 +3635,12 @@
           "artist": "John Foxx",
           "genre": "Synth-pop",
           "themes": [],
-          "note": "Σχόλιό του για το «Tomorrow Never Knows» (σημείωση 12).",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4418,14 +3648,12 @@
           "artist": "The Temptations",
           "genre": "Psychedelic soul",
           "themes": [],
-          "note": "Το ψυχεδελικό soul του Whitfield.",
           "album": {
             "title": "Psychedelic Shack",
             "year": 1970,
             "image": "https://i.ytimg.com/vi/j-VwHqSY8vU/mqdefault.jpg",
             "genre": "Psychedelic soul",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4433,8 +3661,6 @@
               "link": "https://www.youtube.com/watch?v=j-VwHqSY8vU",
               "year": 1969,
               "lyrics_link": "",
-              "note": "Single (Δεκ. 1969).",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/j-VwHqSY8vU/mqdefault.jpg"
             }
           ]
@@ -4443,14 +3669,12 @@
           "artist": "The Temptations",
           "genre": "Psychedelic soul",
           "themes": [],
-          "note": "",
           "album": {
             "title": "Cloud Nine",
             "year": 1969,
             "image": "https://i.ytimg.com/vi/cEOgTGlCw7Q/mqdefault.jpg",
             "genre": "Psychedelic soul",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4458,8 +3682,6 @@
               "link": "https://www.youtube.com/watch?v=cEOgTGlCw7Q",
               "year": 1968,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/cEOgTGlCw7Q/mqdefault.jpg"
             }
           ]
@@ -4468,14 +3690,12 @@
           "artist": "The Temptations",
           "genre": "Soul",
           "themes": [],
-          "note": "Η προ-ψυχεδελική εποχή τους.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4483,8 +3703,6 @@
               "link": "https://www.youtube.com/watch?v=zlCT2VZf7ag",
               "year": 1964,
               "lyrics_link": "",
-              "note": "Single.",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/zlCT2VZf7ag/mqdefault.jpg"
             }
           ]
@@ -4493,14 +3711,12 @@
           "artist": "Norman Whitfield",
           "genre": "Soul (παραγωγός)",
           "themes": [],
-          "note": "Διαμόρφωσε τον ψυχεδελικό ήχο των Temptations.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4508,14 +3724,12 @@
           "artist": "The Undisputed Truth",
           "genre": "Psychedelic soul",
           "themes": [],
-          "note": "Το «πειραματικό» γκρουπ στούντιο του Whitfield.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4523,14 +3737,12 @@
           "artist": "Sly & The Family Stone",
           "genre": "Funk / Soul",
           "themes": [],
-          "note": "Το πρότυπο για τον νέο ήχο των Temptations.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4538,14 +3750,12 @@
           "artist": "James Brown",
           "genre": "Funk / Soul",
           "themes": [],
-          "note": "Επιρροή στον ήχο αυτό.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4553,14 +3763,12 @@
           "artist": "Jimi Hendrix",
           "genre": "Psychedelic rock",
           "themes": [],
-          "note": "Επιρροή στον ήχο αυτό.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4568,14 +3776,12 @@
           "artist": "Lee \"Scratch\" Perry",
           "genre": "Dub / Reggae",
           "themes": [],
-          "note": "Το dub στην Τζαμάικα σε σύγκριση με τη δουλειά του Whitfield στο στούντιο.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4583,14 +3789,12 @@
           "artist": "Miles Davis",
           "genre": "Jazz",
           "themes": [],
-          "note": "Ο Stuart Hall άκουγε στον Davis κάτι που διαμόρφωσε την εικόνα του για την αριστερά.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4598,14 +3802,12 @@
           "artist": "Keith Jarrett",
           "genre": "Jazz",
           "themes": [],
-          "note": "Τον άκουγαν στη Μπολόνια του 1977.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4613,14 +3815,12 @@
           "artist": "Ramones",
           "genre": "Punk",
           "themes": [],
-          "note": "Τους άκουγαν στη Μπολόνια του 1977.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4628,14 +3828,12 @@
           "artist": "Tom Moulton",
           "genre": "Disco (παραγωγός)",
           "themes": [],
-          "note": "Από τους εφευρέτες του extended dance track.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4643,14 +3841,12 @@
           "artist": "Larry Levan",
           "genre": "Disco / Garage (DJ)",
           "themes": [],
-          "note": "Από τους εφευρέτες του extended dance track.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4658,14 +3854,12 @@
           "artist": "Walter Gibbons",
           "genre": "Disco (DJ)",
           "themes": [],
-          "note": "Από τους εφευρέτες του extended dance track.",
           "album": {
             "title": "",
             "year": null,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": []
         },
@@ -4673,14 +3867,12 @@
           "artist": "-",
           "genre": "Ταινία",
           "themes": [],
-          "note": "Εκεί (στην τοποθεσία) ο Foucault πήρε LSD· ταινία του Antonioni για την αντικουλτούρα (ο τίτλος δεν δίνεται ρητά).",
           "album": {
             "title": "",
             "year": 1970,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4688,8 +3880,6 @@
               "link": "https://www.youtube.com/watch?v=pJfmIIgMVa8",
               "year": 1970,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/pJfmIIgMVa8/mqdefault.jpg"
             }
           ]
@@ -4698,14 +3888,12 @@
           "artist": "-",
           "genre": "Σειρά/TV",
           "themes": [],
-          "note": "Η τηλεοπτική μεταφορά του Δεκ. 1966 αναλύεται εκτενώς (μουσική: Ravi Shankar, δεν αναφέρεται στο κείμενο).",
           "album": {
             "title": "",
             "year": 1966,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4713,8 +3901,6 @@
               "link": "https://www.youtube.com/watch?v=YJchrXgg1O0",
               "year": 1966,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/YJchrXgg1O0/mqdefault.jpg"
             }
           ]
@@ -4723,14 +3909,12 @@
           "artist": "-",
           "genre": "Σειρά/TV",
           "themes": [],
-          "note": "Μόνο ο χαρακτήρας Archie Bunker, σε παράθεμα του Jefferson Cowie· ο τίτλος της σειράς δεν αναφέρεται.",
           "album": {
             "title": "",
             "year": 1971,
             "image": "",
             "genre": "",
-            "themes": [],
-            "note": ""
+            "themes": []
           },
           "songs": [
             {
@@ -4738,8 +3922,6 @@
               "link": "https://www.youtube.com/watch?v=xfZPgDG1k04",
               "year": 1971,
               "lyrics_link": "",
-              "note": "",
-              "demo": false,
               "image": "https://i.ytimg.com/vi/xfZPgDG1k04/mqdefault.jpg"
             }
           ]

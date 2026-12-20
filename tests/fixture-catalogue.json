@@ -9,12 +9,12 @@
           "artist": "Test Artist",
           "album": { "title": "Provider Matrix", "year": 2000, "image": null },
           "songs": [
-            { "title": "Audio One", "link": "assets/demo-1.wav", "demo": true },
+            { "title": "Audio One", "link": "assets/test-1.wav" },
             { "title": "Cloud Long", "link": "https://soundcloud.com/test-artist/long-track?si=abc&utm_source=clipboard#t=0:05" },
             { "title": "Tube Track", "link": "https://www.youtube.com/watch?v=_gjHmEUiaxo" },
             { "title": "Cloud Short", "link": "https://soundcloud.com/test-artist/short-track" },
             { "title": "Cloud Missing", "link": "https://soundcloud.com/test-artist/unavailable-track" },
-            { "title": "Audio Two", "link": "assets/demo-2.wav", "demo": true },
+            { "title": "Audio Two", "link": "assets/test-2.wav" },
             { "title": "Cloud Error", "link": "https://soundcloud.com/test-artist/player-error-track" },
             { "title": "Cloud Private", "link": "https://soundcloud.com/test-artist/not-embeddable-track" },
             { "title": "Cloud Set", "link": "https://soundcloud.com/test-artist/sets/an-album" }
